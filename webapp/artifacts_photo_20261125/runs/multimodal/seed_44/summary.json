@@ -1,0 +1,12 @@
+{
+  "family": "multimodal",
+  "seed": 44,
+  "best_epoch": 9,
+  "epochs_executed": 44,
+  "validation_loss": 0.169863760471344,
+  "seconds": 2.681822300000931,
+  "trainable_parameters": 40225,
+  "protocol_sha256": "ef6c3e2f0b811ada432ad05cfb316d12ef45f3f48d475d77c5b9fd7385439a04",
+  "checkpoint_sha256": "1c646ee169dc9894795749cecde0aeaa75437a114eba43d19e0fdb2c3ef5edb4",
+  "history_sha256": "43b4949a2a8fba1b92e75ef68fba2dbeb4d8c96b92065b41e398715cd5d0e50a"
+}

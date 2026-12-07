@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "completed_at_utc": "2026-11-25T05:57:24.668071+00:00",
+  "setup_command": "python -X utf8 -m ml.rag_setup",
+  "model": "Qwen3-1.7B-Q8_0",
+  "model_bytes": 1834426016,
+  "model_sha256": "061b54daade076b5d3362dac252678d17da8c68f07560be70818cace6590cb1a",
+  "runtime_archive_sha256": "874ed805054650e1a39f32d644bb89efb0c7821d1b50fa7452296b7137e4eb79",
+  "manifest_sha256": "846070c9b31c5d15ecda1463458662d404da05aeb8e90e86e19cceaaf3a0a980",
+  "actual_runtime_devices": [
+    "Vulkan0 NVIDIA GeForce GTX1650",
+    "Vulkan1 Intel UHD Graphics"
+  ],
+  "checks": [
+    "4 invalid input guards reject before model startup",
+    "metadata does not invoke ensure_started",
+    "Windows JobObject kills owned child when handle closes",
+    "llama-server.exe --list-devices exit0",
+    "Pinned SHA256 and size verified for full downloaded GGUF and runtime archive"
+  ],
+  "earlier_failure": {
+    "scope": "initial runtime GitHub download",
+    "reason": "read timeout after35651584bytes; official HTTPRange tail3438757bytes fetched44.739s, recombined archive fullSHA matched pinned source; model completed independently; setup rerun reused both verified complete files"
+  },
+  "not_tested": [
+    "Fresh-machine Vulkan driver compatibility",
+    "Non-Windows setup",
+    "Generation quality covered separately in generator_verification.json"
+  ]
+}

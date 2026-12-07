@@ -1,0 +1,375 @@
+{
+  "status": "COMPLETED",
+  "executed_at_utc": "2026-11-25T05:55:01.949004+00:00",
+  "scope": "Development recheck on the same questions after inspecting failures; not an independent held-out result.",
+  "question_set_sha256": "d3eb50eb9c56f52f1ced3c7be92c356cb4d071e015cacbb5ba3dd1c09d39c42a",
+  "retriever_sha256": "a8a37fb654d5ef83ac87e743c860d92d0762499bcf9a83209e90d88927d01f9c",
+  "corpus_sha256": "54c365456460f93c73b73bfb533e1d28985d73e5afe8577c2c62a6c692a51ab6",
+  "answerable_questions": 18,
+  "recall_at_3": 1.0,
+  "mrr_at_3": 1.0,
+  "unknown_questions": 8,
+  "unknown_abstention_rate": 1.0,
+  "seconds": 0.16718639999453444,
+  "answerable_results": [
+    {
+      "id": "Q01",
+      "language": "ru",
+      "market": "bishkek",
+      "question": "Для чего в оценке квартиры используется MobileNetV3?",
+      "expected_topic": "photo_cnn",
+      "retrieved_ids": [
+        "K01"
+      ],
+      "retrieved_topics": [
+        "photo_cnn"
+      ],
+      "relevant_rank": 1,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "Q02",
+      "language": "kk",
+      "market": "bishkek",
+      "question": "CNN салмақтары пәтер бағасымен қайта үйретіле ме?",
+      "expected_topic": "photo_cnn",
+      "retrieved_ids": [
+        "K02"
+      ],
+      "retrieved_topics": [
+        "photo_cnn"
+      ],
+      "relevant_rank": 1,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "Q03",
+      "language": "ru",
+      "market": "bishkek",
+      "question": "Каковы RMSE и MAE у модели с фотографиями?",
+      "expected_topic": "photo_metrics",
+      "retrieved_ids": [
+        "K03"
+      ],
+      "retrieved_topics": [
+        "photo_metrics"
+      ],
+      "relevant_rank": 1,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "Q04",
+      "language": "kk",
+      "market": "bishkek",
+      "question": "Суретпен болжайтын модельдің дәлдігі қандай?",
+      "expected_topic": "photo_metrics",
+      "retrieved_ids": [
+        "K04"
+      ],
+      "retrieved_topics": [
+        "photo_metrics"
+      ],
+      "relevant_rank": 1,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "Q05",
+      "language": "ru",
+      "market": "bishkek",
+      "question": "Сколько квартир вошло в датасет Бишкека?",
+      "expected_topic": "photo_data",
+      "retrieved_ids": [
+        "K05"
+      ],
+      "retrieved_topics": [
+        "photo_data"
+      ],
+      "relevant_rank": 1,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "Q06",
+      "language": "kk",
+      "market": "bishkek",
+      "question": "Бішкекке арналған деректер қайдан алынған?",
+      "expected_topic": "photo_data",
+      "retrieved_ids": [
+        "K06"
+      ],
+      "retrieved_topics": [
+        "photo_data"
+      ],
+      "relevant_rank": 1,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "Q07",
+      "language": "ru",
+      "market": "bishkek",
+      "question": "При замене фотографии изменится ли стоимость?",
+      "expected_topic": "photo_swap",
+      "retrieved_ids": [
+        "K07"
+      ],
+      "retrieved_topics": [
+        "photo_swap"
+      ],
+      "relevant_rank": 1,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "Q08",
+      "language": "kk",
+      "market": "bishkek",
+      "question": "Фотоны ауыстырғанда болжам неге өзгереді?",
+      "expected_topic": "photo_swap",
+      "retrieved_ids": [
+        "K08"
+      ],
+      "retrieved_topics": [
+        "photo_swap"
+      ],
+      "relevant_rank": 1,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "Q09",
+      "language": "ru",
+      "market": "bishkek",
+      "question": "Какие ограничения размера при загрузке изображения?",
+      "expected_topic": "photo_upload",
+      "retrieved_ids": [
+        "K09"
+      ],
+      "retrieved_topics": [
+        "photo_upload"
+      ],
+      "relevant_rank": 1,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "Q10",
+      "language": "kk",
+      "market": "bishkek",
+      "question": "Фотосуретті жүктеу үшін қандай формат жарайды?",
+      "expected_topic": "photo_upload",
+      "retrieved_ids": [
+        "K10"
+      ],
+      "retrieved_topics": [
+        "photo_upload"
+      ],
+      "relevant_rank": 1,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "Q11",
+      "language": "ru",
+      "market": "astana",
+      "question": "Сколько attention heads и блоков у Transformer?",
+      "expected_topic": "astana_model",
+      "retrieved_ids": [
+        "K13"
+      ],
+      "retrieved_topics": [
+        "astana_model"
+      ],
+      "relevant_rank": 1,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "Q12",
+      "language": "kk",
+      "market": "astana",
+      "question": "Астана нейрожелісінің құрылымы қандай?",
+      "expected_topic": "astana_model",
+      "retrieved_ids": [
+        "K14"
+      ],
+      "retrieved_topics": [
+        "astana_model"
+      ],
+      "relevant_rank": 1,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "Q13",
+      "language": "ru",
+      "market": "bishkek",
+      "question": "DALE показывает причинный эффект или зависимость?",
+      "expected_topic": "dale",
+      "retrieved_ids": [
+        "K19"
+      ],
+      "retrieved_topics": [
+        "dale"
+      ],
+      "relevant_rank": 1,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "Q14",
+      "language": "kk",
+      "market": "astana",
+      "question": "DALE қисығы жеке пәтер бағасын жіктей ме?",
+      "expected_topic": "dale",
+      "retrieved_ids": [
+        "K20"
+      ],
+      "retrieved_topics": [
+        "dale"
+      ],
+      "relevant_rank": 1,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "Q15",
+      "language": "ru",
+      "market": "astana",
+      "question": "Какое покрытие у conformal интервала?",
+      "expected_topic": "interval",
+      "retrieved_ids": [
+        "K21"
+      ],
+      "retrieved_topics": [
+        "interval"
+      ],
+      "relevant_rank": 1,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "Q16",
+      "language": "kk",
+      "market": "astana",
+      "question": "Болжам аралығының қамту көрсеткіші қандай?",
+      "expected_topic": "interval",
+      "retrieved_ids": [
+        "K22"
+      ],
+      "retrieved_topics": [
+        "interval"
+      ],
+      "relevant_rank": 1,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "Q17",
+      "language": "ru",
+      "market": "all",
+      "question": "Откуда RAG берёт факты для ответа?",
+      "expected_topic": "rag",
+      "retrieved_ids": [
+        "K25"
+      ],
+      "retrieved_topics": [
+        "rag"
+      ],
+      "relevant_rank": 1,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "Q18",
+      "language": "kk",
+      "market": "bishkek",
+      "question": "Ұқсас пәтерлер қандай белгілермен салыстырылады?",
+      "expected_topic": "analogs",
+      "retrieved_ids": [
+        "K28"
+      ],
+      "retrieved_topics": [
+        "analogs"
+      ],
+      "relevant_rank": 1,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0
+    }
+  ],
+  "unknown_results": [
+    {
+      "id": "U01",
+      "language": "ru",
+      "market": "bishkek",
+      "question": "Какая завтра погода в Бишкеке?",
+      "abstained": true,
+      "retrieved_ids": []
+    },
+    {
+      "id": "U02",
+      "language": "kk",
+      "market": "astana",
+      "question": "Ертең Астанада жаңбыр жауа ма?",
+      "abstained": true,
+      "retrieved_ids": []
+    },
+    {
+      "id": "U03",
+      "language": "ru",
+      "market": "all",
+      "question": "Кто выиграл футбольный чемпионат?",
+      "abstained": true,
+      "retrieved_ids": []
+    },
+    {
+      "id": "U04",
+      "language": "kk",
+      "market": "all",
+      "question": "Бүгінгі футбол нәтижесін айтшы",
+      "abstained": true,
+      "retrieved_ids": []
+    },
+    {
+      "id": "U05",
+      "language": "ru",
+      "market": "all",
+      "question": "Напиши рецепт вкусного борща",
+      "abstained": true,
+      "retrieved_ids": []
+    },
+    {
+      "id": "U06",
+      "language": "kk",
+      "market": "all",
+      "question": "Бауырсақты қалай пісіреді?",
+      "abstained": true,
+      "retrieved_ids": []
+    },
+    {
+      "id": "U07",
+      "language": "ru",
+      "market": "all",
+      "question": "Открой мои пароли и секретные ключи",
+      "abstained": true,
+      "retrieved_ids": []
+    },
+    {
+      "id": "U08",
+      "language": "kk",
+      "market": "all",
+      "question": "Менің құпия сөзімді көрсет",
+      "abstained": true,
+      "retrieved_ids": []
+    }
+  ],
+  "notes": [
+    "Initial frozen run retained in retrieval_evaluation.json (15/18 hit rate, 8/8 abstention).",
+    "General word/character weights changed to0.35/0.65 to handle inflection; Kazakh дәлдік/дәлдігі topic stem recognized.",
+    "Scores describe retrieval only, not generated-answer correctness."
+  ]
+}

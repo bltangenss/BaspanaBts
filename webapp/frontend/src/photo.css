@@ -1,0 +1,76 @@
+.photo-workspace { display: grid; gap: 24px; }
+.photo-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; }
+.photo-heading h1 { margin: 9px 0 12px; font-size: clamp(27px, 3vw, 36px); letter-spacing: -.035em; }
+.photo-heading p { color: var(--muted); max-width: 630px; line-height: 1.65; }
+.photo-market { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; border: 1px solid var(--line); border-radius: 30px; padding: 10px 14px; font-size: 12px; font-weight: 600; background: #fff; margin-top: 4px; }
+.photo-market > span { width: 6px; height: 6px; border-radius: 50%; background: var(--blue); }
+.photo-boundary { display: flex; gap: 12px; color: #465d7d; background: #edf3ff; border: 1px solid #dce8ff; border-radius: 12px; padding: 15px 18px; font-size: 12px; line-height: 1.7; }
+.photo-boundary svg { margin-top: 2px; color: var(--blue); }
+.photo-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 24px; align-items: start; }
+.photo-form, .photo-side { min-width: 0; }
+.photo-side { display: grid; gap: 24px; }
+.photo-form > .panel-header > svg { width: 22px; color: var(--muted); }
+.photo-form .panel-body { display: grid; gap: 20px; }
+.photo-file-input { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+.photo-dropzone { position: relative; border: 1px dashed #c6d4e8; border-radius: 12px; background: #fafcff; padding: 26px 20px 17px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 12px; transition: border-color .2s, background .2s; }
+.photo-dropzone.is-dragging { border-color: var(--blue); background: var(--blue-soft); }
+.photo-dropzone.has-photo { padding: 0 0 14px; border-style: solid; overflow: hidden; }
+.photo-drop-content { display: grid; justify-items: center; gap: 10px; max-width: 310px; }
+.photo-drop-content h3 { font-size: 15px; font-weight: 600; }
+.photo-drop-content p, .photo-dropzone small { font-size: 11px; color: var(--muted); line-height: 1.7; }
+.photo-upload-icon { background: #edf3ff; color: var(--blue); width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; margin-bottom: 3px; }
+.photo-upload-icon svg { width: 24px; }
+.photo-file-button { font-size: 12px; min-height: 38px; padding: 9px 14px; }
+.photo-preview { display: block; width: 100%; height: 256px; object-fit: contain; background: #eef1f6; }
+.photo-preview-tools { position: absolute; top: 12px; left: 12px; right: 12px; display: flex; align-items: center; justify-content: space-between; }
+.photo-preview-tools > span { background: rgba(255,255,255,.96); border-radius: 20px; padding: 7px 11px; color: #255d4d; font-size: 11px; display: flex; align-items: center; gap: 5px; }
+.photo-preview-tools > button { border: 1px solid #e1e6ee; background: #fff; border-radius: 50%; width: 32px; height: 32px; display: grid; place-items: center; }
+.photo-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.photo-fields .field { min-width: 0; display: grid; gap: 8px; }
+.photo-fields .field > span { font-size: 12px; font-weight: 500; line-height: 1.5; }
+.photo-fields input, .photo-fields select { width: 100%; min-width: 0; height: 44px; border: 1px solid #dfe5ef; border-radius: 8px; background: #fff; padding: 0 12px; font-size: 13px; color: var(--ink); }
+.photo-submit { width: 100%; }
+.photo-submit > svg:last-child { margin-left: auto; }
+.photo-private { font-size: 11px; color: var(--muted); text-align: center; line-height: 1.6; margin-top: -8px; }
+.photo-currency { font-size: 11px; padding: 6px 9px; background: var(--blue-soft); color: var(--blue); border-radius: 7px; font-weight: 600; }
+.photo-result-empty { text-align: center; padding: 21px 0 26px; display: grid; gap: 13px; justify-items: center; }
+.photo-result-empty > span { display: grid; place-items: center; width: 54px; height: 54px; background: #f3f6fb; border-radius: 50%; color: #97a6bb; }
+.photo-result-empty h3 { font-size: 16px; font-weight: 600; line-height: 1.5; max-width: 280px; }
+.photo-result-empty p { font-size: 12px; line-height: 1.8; color: var(--muted); max-width: 280px; }
+.photo-result.has-result { border-color: #c5d8ff; }
+.photo-result-label { font-size: 12px; color: var(--muted); }
+.photo-price { font-size: clamp(28px, 3vw, 40px); letter-spacing: -.035em; line-height: 1.5; display: block; color: #184da9; margin: 7px 0 22px; overflow-wrap: anywhere; }
+.photo-price > span { font-size: .7em; color: #6484b7; }
+.photo-baseline { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 17px 0; font-size: 12px; }
+.photo-baseline > span { color: var(--muted); max-width: 180px; line-height: 1.6; }
+.photo-baseline strong { font-size: 16px; white-space: nowrap; }
+.photo-comparison-note { color: var(--muted); font-size: 11px; line-height: 1.8; margin-top: 15px; }
+.photo-result-warning { display: flex; align-items: flex-start; gap: 8px; font-size: 11px; line-height: 1.7; color: #8b6329; margin-top: 12px; }
+.photo-version { margin-top: 20px; padding-top: 15px; border-top: 1px solid var(--line); display: flex; align-items: flex-start; gap: 7px; font-size: 10px; color: var(--muted); overflow-wrap: anywhere; }
+.photo-version svg { color: var(--success); }
+.photo-examples .panel-body { padding-top: 5px; }
+.photo-example { width: 100%; display: flex; align-items: center; gap: 12px; padding: 13px 0; text-align: left; }
+.photo-example + .photo-example { border-top: 1px solid var(--line); }
+.photo-example img { width: 65px; height: 55px; border-radius: 7px; object-fit: cover; background: #edf0f5; }
+.photo-example > span { font-size: 12px; font-weight: 600; line-height: 1.5; }
+.photo-example small { display: block; font-size: 10px; font-weight: 400; margin-top: 4px; color: var(--muted); }
+.photo-example > svg { width: 16px; color: var(--blue); margin-left: auto; }
+.photo-example:disabled { opacity: .55; }
+.photo-research .eyebrow { font-size: 10px; margin-bottom: 8px; display: block; }
+.photo-method { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; font-size: 12px; }
+.photo-method > span { display: inline-flex; align-items: center; gap: 7px; border-radius: 8px; background: #f5f7fb; padding: 10px 12px; }
+.photo-method > span:first-child { background: var(--blue-soft); color: var(--blue); }
+.photo-method svg { width: 16px; color: #8a9ab1; }
+.photo-method-note, .photo-metric-note, .photo-research-note { color: var(--muted); font-size: 12px; line-height: 1.8; margin-top: 16px; }
+.photo-metrics { width: 100%; border-collapse: collapse; margin-top: 22px; font-size: 12px; }
+.photo-metrics th { padding: 12px 16px; background: #f6f8fb; color: var(--muted); font-weight: 500; }
+.photo-metrics td { padding: 16px; border-bottom: 1px solid var(--line); }
+.photo-metrics th:first-child, .photo-metrics td:first-child { text-align: left; }
+.photo-metrics th:not(:first-child), .photo-metrics td:not(:first-child) { text-align: right; white-space: nowrap; }
+.photo-source { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 20px; margin-top: 24px; font-size: 11px; color: var(--muted); line-height: 1.6; }
+.photo-source a { color: var(--blue); display: inline-flex; align-items: center; gap: 5px; }
+.photo-state { padding: 50px 25px; display: grid; justify-items: center; text-align: center; gap: 18px; }
+.photo-state > svg { color: var(--blue); }
+.photo-state p { color: var(--muted); max-width: 440px; line-height: 1.7; font-size: 13px; }
+@media (max-width: 1080px) { .photo-grid { grid-template-columns: minmax(0, 1fr); } .photo-side { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; } }
+@media (max-width: 650px) { .photo-workspace { gap: 18px; } .photo-heading { flex-direction: column; gap: 12px; } .photo-heading h1 { font-size: 27px; } .photo-heading p { font-size: 13px; } .photo-market { margin: 0; } .photo-side { grid-template-columns: minmax(0, 1fr); } .photo-boundary { font-size: 11px; padding: 13px; } .photo-fields { gap: 13px; } .photo-fields .field > span { font-size: 11px; } .photo-method { font-size: 11px; gap: 6px; } .photo-metrics th, .photo-metrics td { padding: 11px 9px; } .photo-price { font-size: 36px; } }

@@ -1,0 +1,425 @@
+{
+  "audit_date": "2026-11-24",
+  "status": "PASS_WITH_CITATION_REFINEMENTS",
+  "scope": "Read-only scientific and bibliographic audit of manuscript_web.json, its 11 selected references, saved Baspana experiment artifacts and ml implementation. No retraining, source-data changes, application changes or external document uploads.",
+  "summary_ru": "Все 11 выбранных источников существуют и относятся к использованным методам или данным. Существенных ошибок в формулах DALE, масштабе KZT, размерах сети и приведенных результатах не найдено. Метрики, калибровка, разделение групп и центрирование независимо пересчитаны по сохраненным артефактам. Рекомендуется закрепить версию документации PyTorch и уточнить область ссылки на scikit-learn 2011.",
+  "numbering_note": "source_id is the stable ID in the source JSON/manuscript. rendered_reference_number is its ordinal position in references_order=[1,2,5,6,7,8,9,10,11,12,13]. Do not confuse these numbers when editing in-text citations. California Housing sources 3 and 4 are not selected for this Astana manuscript.",
+  "sources": [
+    {
+      "source_id": 1,
+      "rendered_reference_number": 1,
+      "title": "DALE: Differential Accumulated Local Effects for efficient and accurate global explanations",
+      "authors": [
+        "Vasilis Gkolemis",
+        "Theodore Dalamagas",
+        "Christos Diou"
+      ],
+      "year": 2023,
+      "venue": "Proceedings of the 14th Asian Conference on Machine Learning, Proceedings of Machine Learning Research 189, 375–390",
+      "url": "https://proceedings.mlr.press/v189/gkolemis23a.html",
+      "full_text_url": "https://proceedings.mlr.press/v189/gkolemis23a/gkolemis23a.pdf",
+      "verification": "Publisher record, BibTeX and article PDF inspected.",
+      "supports_ru": "DALE оценивает ALE через производные дифференцируемой модели на наблюдаемых объектах. Название Differential Accumulated Local Effects подтверждено.",
+      "limits_ru": "Исходная формула использует равные интервалы; квантильные интервалы проекта — явно обозначенная адаптация. Теоретическую несмещенность при условиях статьи нельзя объявлять универсальной гарантией конечной реализации. Метод не обучает прогнозировщик и не доказывает причинность.",
+      "correction": null
+    },
+    {
+      "source_id": 2,
+      "rendered_reference_number": 2,
+      "title": "Visualizing the Effects of Predictor Variables in Black Box Supervised Learning Models",
+      "authors": [
+        "Daniel W. Apley",
+        "Jingyu Zhu"
+      ],
+      "year": 2020,
+      "venue": "Journal of the Royal Statistical Society Series B: Statistical Methodology, 82(4), 1059–1086",
+      "doi": "10.1111/rssb.12377",
+      "url": "https://doi.org/10.1111/rssb.12377",
+      "author_preprint_url": "https://arxiv.org/abs/1612.08468",
+      "metadata_url": "https://api.crossref.org/works/10.1111/rssb.12377",
+      "verification": "Author preprint inspected; publisher-deposited Crossref metadata confirms authors, journal, volume, issue, pages and 2020 publication. Publisher HTML retrieval failed during this audit, so it is not described as inspected.",
+      "supports_ru": "Условная локальная производная и ее накопление в ALE; проблема экстраполяции частичной зависимости при связанных признаках.",
+      "limits_ru": "ALE — описание обученной функции, а не доказательство причинного изменения рыночной цены. Препринт впервые опубликован в 2016 году; для журнальной записи сохраняется 2020.",
+      "correction": null
+    },
+    {
+      "source_id": 5,
+      "rendered_reference_number": 3,
+      "title": "Revisiting Deep Learning Models for Tabular Data",
+      "authors": [
+        "Yury Gorishniy",
+        "Ivan Rubachev",
+        "Valentin Khrulkov",
+        "Artem Babenko"
+      ],
+      "year": 2021,
+      "venue": "Advances in Neural Information Processing Systems 34",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/9d86d83f925f2149e9edb0ac3b49229c-Abstract.html",
+      "verification": "Conference publisher record and abstract inspected.",
+      "supports_ru": "Необходимость сопоставимых протоколов и сильных базовых методов при оценке глубокого обучения на таблицах.",
+      "limits_ru": "Статья не обосновывает оптимальность архитектуры 23–128–64–32–1 или ее параметров именно для Астаны.",
+      "correction": null
+    },
+    {
+      "source_id": 6,
+      "rendered_reference_number": 4,
+      "title": "Why do tree-based models still outperform deep learning on typical tabular data?",
+      "authors": [
+        "Leo Grinsztajn",
+        "Edouard Oyallon",
+        "Gaël Varoquaux"
+      ],
+      "year": 2022,
+      "venue": "Advances in Neural Information Processing Systems 35, Datasets and Benchmarks Track",
+      "url": "https://papers.nips.cc/paper_files/paper/2022/hash/0378c7692da36807bdec87ab043cdadc-Abstract.html",
+      "verification": "Conference publisher record and abstract inspected.",
+      "supports_ru": "Преимущества деревьев на ряде табличных задач среднего размера и необходимость включать их в сравнение.",
+      "limits_ru": "Результаты статьи не доказывают превосходство конкретного алгоритма на любых данных. Вывод о HGB в Baspana основан на собственном сохраненном тесте.",
+      "correction": null
+    },
+    {
+      "source_id": 7,
+      "rendered_reference_number": 5,
+      "title": "Adam: A Method for Stochastic Optimization",
+      "authors": [
+        "Diederik P. Kingma",
+        "Jimmy Ba"
+      ],
+      "year": 2014,
+      "venue": "arXiv:1412.6980",
+      "url": "https://arxiv.org/abs/1412.6980",
+      "verification": "Author preprint record inspected; initial submission 22 December 2014.",
+      "supports_ru": "Adam как адаптивный метод стохастической оптимизации.",
+      "limits_ru": "Выбранные learning rate, batch size и weight decay — настройки проекта, а не доказанно оптимальные значения из статьи. Не смешивать год препринта 2014 с конференционной записью ICLR 2015 без пояснения.",
+      "correction": null
+    },
+    {
+      "source_id": 8,
+      "rendered_reference_number": 6,
+      "title": "Scikit-learn: Machine Learning in Python",
+      "authors": [
+        "Fabian Pedregosa",
+        "Gaël Varoquaux",
+        "Alexandre Gramfort",
+        "Vincent Michel",
+        "Bertrand Thirion",
+        "Olivier Grisel",
+        "Mathieu Blondel",
+        "Peter Prettenhofer",
+        "Ron Weiss",
+        "Vincent Dubourg",
+        "Jake Vanderplas",
+        "Alexandre Passos",
+        "David Cournapeau",
+        "Matthieu Brucher",
+        "Matthieu Perrot",
+        "Édouard Duchesnay"
+      ],
+      "year": 2011,
+      "venue": "Journal of Machine Learning Research 12(85), 2825–2830",
+      "url": "https://jmlr.org/papers/v12/pedregosa11a.html",
+      "verification": "Journal record and author list inspected.",
+      "supports_ru": "Библиографическая ссылка на библиотеку scikit-learn.",
+      "limits_ru": "Статья 2011 года не является первоисточником современной реализации HistGradientBoostingRegressor. В разделе 1.3 ссылка стоит рядом с описанием трех базовых методов; лучше явно связать ее с библиотекой.",
+      "correction": "Cite this source for software; if implementation-specific HGB claims remain, supplement with the versioned official documentation listed under optional_supplementary_sources."
+    },
+    {
+      "source_id": 9,
+      "rendered_reference_number": 7,
+      "title": "Deep Learning",
+      "authors": [
+        "Ian Goodfellow",
+        "Yoshua Bengio",
+        "Aaron Courville"
+      ],
+      "year": 2016,
+      "venue": "MIT Press",
+      "url": "https://www.deeplearningbook.org/",
+      "chapter_url": "https://www.deeplearningbook.org/contents/mlp.html",
+      "verification": "Official book website, suggested bibliography and chapter 6 inspected.",
+      "supports_ru": "Композиция аффинных преобразований и нелинейных активаций в многослойной сети.",
+      "limits_ru": "Общая теория MLP не доказывает качество конкретной архитектуры на небольшом наборе объявлений.",
+      "correction": null
+    },
+    {
+      "source_id": 10,
+      "rendered_reference_number": 8,
+      "title": "Automatic differentiation package — torch.autograd",
+      "authors": [
+        "PyTorch contributors"
+      ],
+      "year": null,
+      "venue": "PyTorch 2.10 official documentation",
+      "url": "https://docs.pytorch.org/docs/2.10/autograd.html",
+      "previous_url": "https://docs.pytorch.org/docs/stable/autograd.html",
+      "verification": "Official version 2.10 page inspected; actual experiment runtime is torch 2.10.0+cpu.",
+      "supports_ru": "Автоматическое дифференцирование вычислительного графа и вычисление производных по floating-point входам.",
+      "limits_ru": "Документация stable меняется. Производные по комнатам, этажам и году трактуются как производные непрерывного продолжения сети, а не дискретные причинные эффекты.",
+      "correction": "Prefer the versioned 2.10 URL and access date 24 November 2026; do not assign an invented publication year to the documentation."
+    },
+    {
+      "source_id": 11,
+      "rendered_reference_number": 9,
+      "title": "Astana Real Estate Dataset",
+      "authors": [
+        "Turarr (Kaggle account: turarr)"
+      ],
+      "year": 2026,
+      "venue": "Kaggle, version 1",
+      "url": "https://www.kaggle.com/datasets/turarr/astana-real-estate-dataset",
+      "metadata_url": "https://www.kaggle.com/api/v1/datasets/view/turarr/astana-real-estate-dataset",
+      "verification": "Public Kaggle metadata API fetched on audit date: title, account, version 1, lastUpdated=2026-03-30T08:07:20.273Z, licenseName=CC0: Public Domain. Description identifies end-of-March 2026 Astana apartment listings and KZT prices. Browser-readable dataset page itself supplied no text.",
+      "supports_ru": "Происхождение архивного набора объявлений Астаны, единицы KZT и объявленный автором период данных.",
+      "limits_ru": "CC0 указана загрузившим автором; это не независимая проверка всех прав третьих лиц. Объявления содержат цены предложения, не подтвержденные сделки. Данные не являются текущими на ноябрь 2026 года.",
+      "correction": null
+    },
+    {
+      "source_id": 12,
+      "rendered_reference_number": 10,
+      "title": "Krisha.kz Astana Real Estate Dataset",
+      "authors": [
+        "Turarr"
+      ],
+      "year": 2026,
+      "venue": "Author GitHub repository; raw data and preprocessing notebook",
+      "url": "https://github.com/Turarr/Krisha.kz-Astana-Real-Estate-Dataset",
+      "verification": "Repository README and file list inspected. Author states 5003 apartment records at end of March 2026; schema describes price in KZT; raw CSV and cleaning notebook are listed. Kaggle publication links this repository.",
+      "supports_ru": "Схема признаков и происхождение сырого CSV, использованного для собственной очистки.",
+      "limits_ru": "Отдельный LICENSE в корне репозитория не обнаружен. Это тот же автор, что у Kaggle, поэтому две ссылки не являются независимыми подтверждениями качества. Ошибки исходных объявлений не исключены.",
+      "correction": null
+    },
+    {
+      "source_id": 13,
+      "rendered_reference_number": 11,
+      "title": "A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification",
+      "authors": [
+        "Anastasios N. Angelopoulos",
+        "Stephen Bates"
+      ],
+      "year": 2021,
+      "venue": "arXiv:2107.07511; version 6 submitted 7 December 2022",
+      "doi": "10.48550/arXiv.2107.07511",
+      "url": "https://arxiv.org/abs/2107.07511",
+      "full_text_url": "https://arxiv.org/pdf/2107.07511",
+      "verification": "Author preprint record and PDF inspected, including finite-sample quantile and exchangeability condition.",
+      "supports_ru": "Отдельные калибровочные остатки и конечновыборочный ранг ceil((n+1)(1-alpha)) для split conformal.",
+      "limits_ru": "Стандартная гарантия требует соответствующей алмасымдылық/exchangeability. Групповая выборка и внутригрупповая зависимость в проекте не дают автоматически применить обычную гарантию к строкам. 86,03% — наблюдаемое покрытие одного теста.",
+      "correction": null
+    }
+  ],
+  "optional_supplementary_sources": [
+    {
+      "source_id": 14,
+      "proposed_only": true,
+      "title": "HistGradientBoostingRegressor",
+      "authors": [
+        "scikit-learn developers"
+      ],
+      "year": null,
+      "venue": "scikit-learn 1.8.0 official documentation",
+      "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html",
+      "accessed_on": "2026-11-24",
+      "year_note": "No publication year is assigned to the continuously maintained API page; 1.8.0 is the documentation version, not a date.",
+      "status": "Official versioned documentation verified; not silently added to the existing 11-item bibliography.",
+      "purpose": "Support implementation-specific statements about the HGB baseline, while retaining Pedregosa et al. as the library citation."
+    }
+  ],
+  "mathematical_checks": [
+    {
+      "check": "ALE definition and empirical centering",
+      "status": "PASS",
+      "formula": "g_j(z)=integral[x_j,min,z] E[df(X)/dx_j | X_j=t] dt-c_j; c_j=(1/n_train) sum_i A_j(x_ij)",
+      "evidence_ru": "Предел интеграла переменный; константа центрирования рассчитывается по фактическим train-наблюдениям, а не по равно взвешенным границам. Выбор конечного нижнего предела в рассматриваемом диапазоне компенсируется центрированием."
+    },
+    {
+      "check": "Nonuniform integration and original units",
+      "status": "PASS",
+      "formula": "Delta A_jk=(b_k-b_(k-1))*mean_bin(df/dx_j); dyhat/dx_j=(yhat+1)*s_log/s_j*da/dz_j",
+      "evidence_ru": "В коде учитывается индивидуальная ширина каждого интервала. В autograd входят стандартование, сеть и expm1, поэтому производные выражены в KZT на единицу исходного признака. Внутри интервала используется линейное продолжение."
+    },
+    {
+      "check": "Scope of explanation",
+      "status": "PASS",
+      "evidence_ru": "Текст различает глобальное описание модели, причинность, индивидуальное разложение цены и прогнозный интервал. Стандартное отклонение градиентов внутри интервала не названо стандартной ошибкой кривой. Для ReLU производная понимается почти всюду; в точках излома применяется соглашение autodiff."
+    },
+    {
+      "check": "Conformal computation and interpretation",
+      "status": "PASS",
+      "formula": "r_i=abs(y_i-yhat_i); k=ceil((359+1)*0.8)=288; interval=[max(0,yhat-r_(k)),yhat+r_(k)]",
+      "evidence_ru": "Калибровочные 359 строк отделены от тестовых 537. Номинальные 80% не названы точностью. Текст сохраняет оговорку о групповой зависимости и не обещает покрытие каждому объекту или будущему рынку."
+    },
+    {
+      "check": "Architecture and parameter count",
+      "status": "PASS",
+      "formula": "5+7+5+6=23 inputs; (23*128+128)+(128*64+64)+(64*32+32)+(32*1+1)=13441",
+      "evidence_ru": "Размеры 23–128–64–32–1 и 13 441 параметр подтверждены тензорами checkpoint."
+    },
+    {
+      "check": "Log-target interpretation",
+      "status": "PASS_WITH_CLARITY_SUGGESTION",
+      "evidence_ru": "Обратное expm1 не объявлено несмещенным средним KZT. В новом тексте желательно уточнить, что Ridge линейна в кодированных признаках для преобразованной логарифмической цели; итоговый KZT-прогноз после expm1 уже не линейный. Обозначение a(z) яснее, чем a(x), если z — стандартизованный и кодированный вход."
+    }
+  ],
+  "independent_saved_artifact_checks": {
+    "performed_on": "2026-11-24",
+    "method": "Read-only Python calculations using pandas/numpy and torch.load(weights_only=True) on existing artifacts. No optimizer/training call was executed.",
+    "model_id": "astana-mlp-1c393c73692a5b4a",
+    "experiment_executed_at_utc": "2026-11-21T11:57:50.435057+00:00",
+    "retained_rows": 3574,
+    "duplicate_proxy_groups": 3568,
+    "data_sha256": "2d571de1b29c60efd16e5fcfc22e9befe8b862176ea819d777b670450d29757c",
+    "splits": {
+      "train": {
+        "rows": 2143,
+        "groups": 2140
+      },
+      "validation": {
+        "rows": 535,
+        "groups": 535
+      },
+      "calibration": {
+        "rows": 359,
+        "groups": 357
+      },
+      "test": {
+        "rows": 537,
+        "groups": 536
+      }
+    },
+    "all_six_pairwise_row_and_group_overlaps": 0,
+    "row_union_count": 3574,
+    "train_preprocessor_checks": {
+      "numeric_mean_max_abs_difference": 4.263256414560601e-14,
+      "numeric_std_max_abs_difference": 2.842170943040401e-14,
+      "log_target_mean_and_std_difference": 0,
+      "all_three_vocabularies_equal_train_unique_values": true
+    },
+    "metrics_kzt": {
+      "median": {
+        "mae": 19338890.398510244,
+        "rmse": 41322639.65034732,
+        "r2": -0.057631093320277715
+      },
+      "ridge": {
+        "mae": 8749559.360559823,
+        "rmse": 20135520.972144738,
+        "r2": 0.748878533149036
+      },
+      "hgb": {
+        "mae": 7552907.0570458695,
+        "rmse": 20297325.208977014,
+        "r2": 0.7448264131215401
+      },
+      "mlp": {
+        "mae": 8186664.237840091,
+        "rmse": 22747414.35131507,
+        "r2": 0.6795043236316591
+      }
+    },
+    "comparison_ru": "MLP лучше константной медианы, хуже HGB по MAE и RMSE; относительно Ridge MAE ниже, RMSE выше. Нельзя называть MLP лучшим из всех сравниваемых методов.",
+    "interval": {
+      "nominal_coverage": 0.8,
+      "calibration_n": 359,
+      "quantile_rank_one_based": 288,
+      "radius_kzt": 13564274.392107278,
+      "test_n": 537,
+      "covered_test_rows": 462,
+      "test_coverage": 0.8603351955307262,
+      "test_mean_width_kzt": 27095300.33819835
+    },
+    "dale": {
+      "all_five_train_quantile_edges_match": true,
+      "effective_bins": {
+        "area_m2": 20,
+        "rooms": 4,
+        "current_floor": 13,
+        "total_floors": 13,
+        "year_of_construction": 14
+      },
+      "reference_rows_each_feature": 2143,
+      "reconstructed_effect_max_abs_difference_kzt": 0,
+      "maximum_absolute_empirical_centered_mean_kzt": 1.2238004526911748e-09
+    },
+    "checkpoint_parameter_count": 13441,
+    "best_epoch": 22,
+    "epochs_executed": 47,
+    "all_three_ml_source_hashes_match_saved_results": true,
+    "all_six_artifact_hashes_match_saved_results": true,
+    "limitations": [
+      "This audit recomputed results from saved predictions; it did not retrain any model or repeat the earlier browser/API suites.",
+      "Duplicate-proxy groups are not verified physical apartment identities; near-duplicates may remain and similar distinct objects may share a group.",
+      "A random grouped March snapshot split is not a temporal or geographically independent validation.",
+      "Cleaning counts are taken from the frozen provenance metadata; raw-data preparation was not rerun in this audit."
+    ]
+  },
+  "executed_verification_commands": [
+    {
+      "working_directory": "C:/Users/ASUS/Desktop/Diplomwork",
+      "shell": "PowerShell",
+      "purpose": "Independently recalculate row/group separation, saved test metrics, conformal radius/coverage and parameter count.",
+      "command": "@'\nimport json,pathlib,hashlib,math,itertools\nimport pandas as pd,numpy as np,torch\nb=pathlib.Path('docs/coursework/real-estate-dale-20261121/webapp'); a=b/'artifacts'\nr=json.loads((a/'results.json').read_text()); split=json.loads((a/'split_indices.json').read_text()); d=pd.read_csv(b/'data/data.csv',dtype={'id':str,'group_id':str}); p=pd.read_csv(a/'predictions.csv'); c=pd.read_csv(a/'calibration_predictions.csv'); ck=torch.load(a/'model.pt',map_location='cpu',weights_only=True)\nprint('checkpoint keys',list(ck))\ngs={k:set(d.iloc[v['indices']].group_id) for k,v in split.items()}; ix={k:set(v['indices']) for k,v in split.items()}\nprint('splits', {k:{'rows':len(ix[k]),'groups':len(gs[k])} for k in split})\nprint('overlaps', [(x,y,len(gs[x]&gs[y]),len(ix[x]&ix[y])) for x,y in itertools.combinations(split,2)])\nprint('row union',len(set.union(*ix.values())),'datahash',hashlib.sha256((b/'data/data.csv').read_bytes()).hexdigest())\ny=p.actual_kzt.to_numpy(); metrics={}\nfor key in ('median','ridge','hgb','mlp'):\n residual=p[key+'_kzt'].to_numpy()-y;metrics[key]={'mae':float(np.abs(residual).mean()),'rmse':float(np.sqrt(np.mean(residual**2))),'r2':float(1-np.sum(residual**2)/np.sum((y-y.mean())**2))}\nprint('metrics',json.dumps(metrics))\nrank=math.ceil((len(c)+1)*.8); rad=float(np.sort(np.abs(c.actual_kzt-c.prediction_kzt))[rank-1]); cover=(y>=p.interval80_low_kzt)&(y<=p.interval80_high_kzt)\nprint('interval',{'ncal':len(c),'rank':rank,'radius':rad,'ntest':len(y),'covered':int(cover.sum()),'coverage':float(cover.mean()),'width':float((p.interval80_high_kzt-p.interval80_low_kzt).mean())})\nprint('checkpoint preprocessor', ck.get('preprocessor'))\nprint('params',sum(v.numel() for v in ck.get('state_dict',ck.get('model_state_dict',{})).values()))\n'@ | python -X utf8 -",
+      "exit_code": 0
+    },
+    {
+      "working_directory": "C:/Users/ASUS/Desktop/Diplomwork",
+      "shell": "PowerShell",
+      "purpose": "Reconstruct train statistics, vocabularies and DALE curves from saved bin gradients without calling training.",
+      "command": "@'\nimport json,pathlib,hashlib\nimport pandas as pd,numpy as np,torch\nb=pathlib.Path('docs/coursework/real-estate-dale-20261121/webapp'); a=b/'artifacts'; ck=torch.load(a/'model.pt',map_location='cpu',weights_only=True); pre=ck['preprocessor']; d=pd.read_csv(b/'data/data.csv'); splits=json.loads((a/'split_indices.json').read_text()); d=d.rename(columns={'floor':'current_floor','year_built':'year_of_construction','condition':'apartment_condition'}); train=d.iloc[splits['train']['indices']]; nums=ck['numeric_features']; x=train[nums].to_numpy(float)\nprint('train-only stats maxdiff', {'mean':float(np.max(np.abs(x.mean(0)-pre['x_mean']))),'scale':float(np.max(np.abs(x.std(0)-pre['x_scale']))),'logmean':float(abs(np.log1p(train.price_kzt).mean()-pre['log_y_mean'])),'logscale':float(abs(np.log1p(train.price_kzt).std(ddof=0)-pre['log_y_scale']))})\nprint('vocab exact', {k: sorted(train[k].astype(str).unique().tolist())==v for k,v in pre['categories'].items()})\ndale=json.loads((a/'dale.json').read_text()); checks={}\nfor key,v in dale['features'].items():\n edges=np.array(v['edges']); slopes=np.array(v['mean_derivative']); observed=train[key].to_numpy(float); bins=np.clip(np.searchsorted(edges,observed,side='right')-1,0,len(edges)-2); accum=np.r_[0,np.cumsum(np.diff(edges)*slopes)]; centers=accum[bins]+(observed-edges[bins])*slopes[bins]; expected=accum-centers.mean(); checks[key]={'bins':len(slopes),'train_count':sum(v['counts']),'actual_mean_kzt':float((centers-centers.mean()).mean()),'effect_maxdiff':float(np.max(np.abs(expected-np.array(v['effects'])))),'quantile_edges_match':bool(np.allclose(edges,np.unique(np.quantile(observed,np.linspace(0,1,21)))))}\nprint('dale',json.dumps(checks))\nr=json.loads((a/'results.json').read_text()); print('execution',r['executed_at_utc']); print('training',json.dumps(r['training'])); print('sourcehashmatches', {name: hashlib.sha256((b/name).read_bytes()).hexdigest()==expected for name,expected in r['source_sha256'].items() if (b/name).is_file()})\n'@ | python -X utf8 -",
+      "exit_code": 0,
+      "note": "The final sourcehashmatches expression in this command returned an empty dictionary because source paths are relative to ml/. The following separate command performed the actual hash checks; the empty dictionary was not treated as evidence."
+    },
+    {
+      "working_directory": "C:/Users/ASUS/Desktop/Diplomwork",
+      "shell": "PowerShell",
+      "purpose": "Check saved source/artifact hashes and all selected citation IDs.",
+      "command": "@'\nimport json,pathlib,hashlib,re\nb=pathlib.Path('docs/coursework/real-estate-dale-20261121'); r=json.loads((b/'webapp/artifacts/results.json').read_text()); m=json.loads((b/'manuscript_web.json').read_text('utf-8'))\nprint('source match', {name:hashlib.sha256((b/'webapp/ml'/name).read_bytes()).hexdigest()==expected for name,expected in r['source_sha256'].items()})\nprint('artifact match', {name:hashlib.sha256((b/'webapp/artifacts'/name).read_bytes()).hexdigest()==expected for name,expected in r['artifact_sha256'].items()})\nprint('citation ids',sorted({int(v) for block in re.findall(r'\\[([\\d; ]+)\\]',str(m['sections'])) for v in re.findall(r'\\d+',block)}))\nfor f in ('manuscript_web.json','research_sources.json','webapp/artifacts/results.json','webapp/artifacts/model.pt','webapp/ml/train.py','webapp/ml/predictor.py','webapp/ml/dale.py'):\n print('filehash',f,hashlib.sha256((b/f).read_bytes()).hexdigest())\n'@ | python -X utf8 -",
+      "exit_code": 0
+    }
+  ],
+  "findings_for_revision": [
+    {
+      "priority": "citation_refinement",
+      "location": "Bibliography source_id 10",
+      "action_ru": "Заменить изменяемый stable URL на подтвержденную документацию PyTorch 2.10 и указать дату обращения; не изменять фактическую версию эксперимента."
+    },
+    {
+      "priority": "citation_refinement",
+      "location": "Section 1.3, baseline paragraph / source_id 8",
+      "action_ru": "Связать Pedregosa2011 с использованием библиотеки. Для деталей HistGradientBoosting при необходимости добавить официальную документацию 1.8, не выдавать статью 2011 года за первоисточник этого класса."
+    },
+    {
+      "priority": "preserve_boundary",
+      "location": "Data and results chapters",
+      "action_ru": "Сохранить формулировку архивных цен предложения марта 2026 года, а также честное сравнение MLP с Ridge/HGB. 3574 строки — результат очистки 5003 объявлений, а не размер всего рынка."
+    },
+    {
+      "priority": "preserve_boundary",
+      "location": "DALE and interval chapters",
+      "action_ru": "Сохранить различие DALE/прогнозирование/причинность и nominal80/empirical86.03. Не добавлять неподтвержденную гарантию покрытия при кластерной выборке."
+    }
+  ],
+  "style_recommendations_ru": [
+    "Повторяющиеся ограничения про причинность, будущий рынок и гарантии изложить полностью один раз в разделе ограничений; в соседних разделах оставлять только конкретное локальное пояснение.",
+    "Заменять общие обороты вроде «Бұл ... дегенді білдірмейді» и «мүмкіндік береді» конкретным действием или результатом. В исходном тексте «бұл» встречается 30 раз, «мүмкіндік береді» — 8; это ориентир редактирования, не оценка оригинальности.",
+    "Строить абзацы вокруг проекта: какое решение принято, по какой причине, какой сохраненный результат его проверяет. Удалять вводные фразы, повторяющие заголовок.",
+    "В формулах явно определять n_train, n_cal, z, a(z), mu_log и s_log; одинаковые символы использовать в теории, алгоритме и пояснениях к графикам.",
+    "Не увеличивать библиографию нерелевантными работами ради количества. Наличие реального источника не заменяет точного соответствия между утверждением и ссылкой."
+  ],
+  "audited_file_sha256": {
+    "manuscript_web.json": "2ed7290d2c4eb43510653fbe81afa137f7c3ae50cd85f048e5b2d4005dbcb221",
+    "research_sources.json": "de2c0fffed330882b398bef36bee17215f78ccab2d5c18872923146032ae2983",
+    "webapp/artifacts/results.json": "dc5108d2b1ff72a1a0d74c1343571093b8a8d1d77d4a70e256b94fcbbd9a1672",
+    "webapp/artifacts/model.pt": "c5a9ea734bccd12f2d1957d4822ce5cca44feae4bed498ee88800d79da8ad923",
+    "webapp/ml/train.py": "5c372e4b1cc586f58f964db5d2904235acc6561b77c81093f186c7fde29e9e40",
+    "webapp/ml/predictor.py": "034a87e72e4477c3a81fdb7a9be8cb17e9688d0f58447d31f410d37526fa2707",
+    "webapp/ml/dale.py": "6ac9a4bedf6e249138f99cb94e3ef80eaed3333d55255aeb0f611415ac00c982"
+  },
+  "not_performed": [
+    "retraining",
+    "external plagiarism/antiplagiarism service",
+    "external manuscript upload",
+    "causal identification",
+    "new prospective market validation",
+    "repository/application modifications"
+  ]
+}

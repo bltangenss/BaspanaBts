@@ -1,0 +1,49 @@
+{
+  "dataset": "Bishkek apartment photo cohort",
+  "city": "Bishkek",
+  "country": "Kyrgyzstan",
+  "currency": "USD",
+  "target": "asking_price_not_transaction",
+  "source_url": "https://huggingface.co/datasets/raimbekovm/bishkek-real-estate",
+  "revision": "1e2df194144ce70989a5bb174a589ebe941cb90d",
+  "license": "CC-BY-4.0 declared by dataset author; underlying listing-photo rights retained by owners",
+  "period": "December 2025 – January 2026",
+  "source_sha256": "87588a8a63b2282e665dcf6a020fb1c02d104371263c3e79f32e642a1592e8b0",
+  "records_sha256": "f7b94793ab05f8e5c87ad446f72b1043449bba61719994a5501e2c177157ae9e",
+  "rows": 1797,
+  "groups": 1767,
+  "split_counts": {
+    "train": 1255,
+    "validation": 269,
+    "test": 273
+  },
+  "filters_rejections": {
+    "canonical duplicate": 64,
+    "no photos": 969,
+    "could not convert string to float: ''": 119,
+    "physical or price bounds": 9,
+    "rental period present": 1
+  },
+  "download_failures": [
+    {
+      "failed_id": "cc4513cc4c36976a",
+      "reason": "ValueError"
+    },
+    {
+      "failed_id": "35fe944962458226",
+      "reason": "ValueError"
+    },
+    {
+      "failed_id": "ff03ff73928d66ff",
+      "reason": "ValueError"
+    }
+  ],
+  "downloaded_bytes": 299428293,
+  "duplicate_method": "canonical listing IDs, exact original and decoded-pixel hashes; dHash Hamming<=3 connected components",
+  "limitations": [
+    "Photos are listing images and may include exteriors, plans or agency graphics; no manually verified room labels.",
+    "Perceptual grouping is heuristic; undetected duplicate properties may remain.",
+    "Only first photo and deterministic subset; not a full-market sample.",
+    "No Kazakhstan/Astana generalization or currency conversion is claimed."
+  ]
+}

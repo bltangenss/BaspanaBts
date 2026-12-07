@@ -1,0 +1,165 @@
+{
+  "dataset": "Astana apartment asking prices, author snapshot end March 2026",
+  "selected_source": "turarr/astana-real-estate-dataset",
+  "author": "Turarr",
+  "source_type": "public observational apartment listings, not synthetic and not completed sale prices",
+  "source_page": "https://www.kaggle.com/datasets/turarr/astana-real-estate-dataset",
+  "metadata_url": "https://www.kaggle.com/api/v1/datasets/view/turarr/astana-real-estate-dataset",
+  "download_url": "https://www.kaggle.com/api/v1/datasets/download/turarr/astana-real-estate-dataset",
+  "source_version": 1,
+  "source_last_updated": "2026-03-30T08:07:20.273Z",
+  "source_snapshot": "end of March 2026, author statement; exact per-record collection timestamps unavailable",
+  "retrieved_date_local": "2026-11-21",
+  "license_declared_on_kaggle": "CC0: Public Domain",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "author_repository": "https://github.com/Turarr/Krisha.kz-Astana-Real-Estate-Dataset",
+  "raw_download_url": "https://raw.githubusercontent.com/Turarr/Krisha.kz-Astana-Real-Estate-Dataset/main/krisha_data_raw.csv",
+  "raw_license_note": "Kaggle publication declares CC0 and links the same author repository. Raw repository has no standalone LICENSE file observed. The original raw fields are used to avoid the author processed-file imputation and district mapping error; this difference is disclosed.",
+  "raw_rows": 5003,
+  "retained_rows": 3574,
+  "group_count": 3568,
+  "raw_sha256": "79c518f9ec37272c5052ea9936d3020030f4d02cccfb749fb92487fbfdf70676",
+  "kaggle_zip_sha256": "bdc71c0fa8367faf5ee75f6896a44f3bff09822b1d41b2ddb5d68e85154e33a4",
+  "sanitized_sha256": "2d571de1b29c60efd16e5fcfc22e9befe8b862176ea819d777b670450d29757c",
+  "columns": [
+    "id",
+    "source_row_id",
+    "group_id",
+    "city",
+    "district",
+    "area_m2",
+    "rooms",
+    "floor",
+    "total_floors",
+    "year_built",
+    "building_type",
+    "condition",
+    "price_kzt"
+  ],
+  "numeric_features": [
+    "area_m2",
+    "rooms",
+    "floor",
+    "total_floors",
+    "year_built"
+  ],
+  "categorical_features": [
+    "district",
+    "building_type",
+    "condition"
+  ],
+  "target": {
+    "column": "price_kzt",
+    "unit": "KZT",
+    "meaning": "exact seller asking amount in an archived listing; not verified sale/transaction price",
+    "currency_evidence": "Author dataset metadata explicitly says KZT; raw price strings contain the tenge sign. Lower-bound от prices are excluded."
+  },
+  "filters_frozen_before_split": true,
+  "filter_stages": [
+    {
+      "rule": "exact asking prices only: exclude original price beginning with от",
+      "input_rows": 5003,
+      "excluded_rows": 554,
+      "retained_rows": 4449
+    },
+    {
+      "rule": "require parsed finite numeric fields area/rooms/floor/total_floors/year/price; no numerical imputation",
+      "input_rows": 4449,
+      "excluded_rows": 187,
+      "retained_rows": 4262
+    },
+    {
+      "rule": "price_kzt between 1000000 and 1000000000 inclusive: declared supported target range",
+      "input_rows": 4262,
+      "excluded_rows": 1,
+      "retained_rows": 4261
+    },
+    {
+      "rule": "area_m2 between 10 and 500 inclusive",
+      "input_rows": 4261,
+      "excluded_rows": 3,
+      "retained_rows": 4258
+    },
+    {
+      "rule": "rooms integer in [1,10]",
+      "input_rows": 4258,
+      "excluded_rows": 0,
+      "retained_rows": 4258
+    },
+    {
+      "rule": "floor integer in [1,60], total_floors integer in [1,70], floor<=total_floors",
+      "input_rows": 4258,
+      "excluded_rows": 0,
+      "retained_rows": 4258
+    },
+    {
+      "rule": "year_built integer in [1900,2026]; later planned construction is out of selected scope",
+      "input_rows": 4258,
+      "excluded_rows": 14,
+      "retained_rows": 4244
+    },
+    {
+      "rule": "one row per identical source listing URL hash; deterministic first source occurrence",
+      "input_rows": 4244,
+      "excluded_rows": 661,
+      "retained_rows": 3583
+    },
+    {
+      "rule": "drop repeated exact selected model features plus target, retaining first source row",
+      "input_rows": 3583,
+      "excluded_rows": 9,
+      "retained_rows": 3574
+    }
+  ],
+  "total_excluded_rows": 1429,
+  "group_policy": "Connected identity equivalent here to exact selected feature fingerprint because each repeated URL has identical selected fields. Groups merge different listing IDs with identical 8 model inputs excluding target. Conservative duplicate proxy, not verified ownership/property identity. All rows of one group must stay in one split.",
+  "ids": "id=listing- plus first20 SHA256 hex of source URL; URL and address are omitted; source_row_id is source row order within raw hash/version. group_id hashes normalized selected model fields without target.",
+  "unknown_policy": "Missing building_type and condition preserved as explicit Не указано category. Missing essential numeric rows excluded; no all-data mean/median/mode imputation. District is the exact original Город string; Астана alone means district unspecified.",
+  "district_categories": {
+    "Астана, Нура р-н": 984,
+    "Астана, Есильский р-н": 924,
+    "Астана, Алматы р-н": 637,
+    "Астана, Сарыарка р-н": 382,
+    "Астана, Сарайшык р-н": 359,
+    "Астана, р-н Байконур": 167,
+    "Астана": 121
+  },
+  "quality_counts": {
+    "raw_duplicate_urls": 829,
+    "raw_title_floor_parse_missing": 739,
+    "raw_building_type_missing": 265,
+    "raw_condition_missing": 2865,
+    "retained_numeric_missing": 0
+  },
+  "excluded_sensitive_fields": [
+    "url",
+    "title",
+    "address",
+    "street",
+    "telephone/Телефон",
+    "residential_complex",
+    "district_lat",
+    "district_lon",
+    "apartment_lat",
+    "apartment_lon",
+    "security",
+    "all other unselected raw descriptive columns"
+  ],
+  "target_leak_fields_excluded": [
+    "price_per_m2",
+    "price_usd",
+    "price_category"
+  ],
+  "upstream_corrections": [
+    "Use original Город values; do not inherit the notebook replacement of Сарайшык with Сарыарка.",
+    "Extract floor/total_floors from title and exclude missing values; do not inherit full-dataset median filling.",
+    "Use original Тип дома with explicit unknown; do not inherit full-dataset mode filling."
+  ],
+  "limitations": [
+    "No independently verified transaction values or dates per listing.",
+    "Published data and their claimed origin are not independently verified against Krisha listings.",
+    "No live scraping or protected site access was used.",
+    "Snapshot estimates do not establish future-market accuracy.",
+    "Some different properties may share identical selected features; conservative groups reduce leakage but cannot eliminate unobserved near-duplicate identity."
+  ]
+}

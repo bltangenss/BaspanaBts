@@ -1,0 +1,16 @@
+[
+  {
+    "id": 10,
+    "year": null,
+    "venue": "PyTorch 2.10 official documentation. Қаралған күні: 24.11.2026",
+    "url": "https://docs.pytorch.org/docs/2.10/autograd.html"
+  },
+  {
+    "id": 14,
+    "authors": "scikit-learn developers.",
+    "title": "HistGradientBoostingRegressor",
+    "year": null,
+    "venue": "scikit-learn 1.8.0 official documentation. Қаралған күні: 24.11.2026",
+    "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html"
+  }
+]

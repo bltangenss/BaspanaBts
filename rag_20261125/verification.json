@@ -1,0 +1,543 @@
+{
+  "status": "PASS",
+  "scope": "Completed local Baspana extractive RAG assistant; bounded implementation and executed checks only",
+  "api_full": {
+    "status": "PASS",
+    "command": "python -X utf8 -m unittest discover -s tests -p \"test_*.py\" -v",
+    "tests": 60,
+    "skipped": 0,
+    "seconds": 10.014,
+    "note": "After final retrieval and CNN negation guard; later style-propagation/schema-fallback changes covered by focused API run"
+  },
+  "api_final_focused": {
+    "status": "PASS",
+    "command": "python -X utf8 -m unittest discover -s tests -p test_rag_api.py -v",
+    "tests": 10,
+    "seconds": 1.039
+  },
+  "retrieval": {
+    "status": "PASS",
+    "recorded_at_utc": "2026-11-25T06:01:56.021009+00:00",
+    "tests": {
+      "command": "python -X utf8 -m unittest discover -s tests -p test_rag_retrieval.py -v",
+      "passed": 9,
+      "failed": 0,
+      "seconds": 0.371
+    },
+    "source_sha256": {
+      "webapp/ml/rag_corpus.py": "be72cdc5bed60d7169014b8073c593b4afdf31fe92e03b5b60b59010d8aacc4b",
+      "webapp/ml/rag_retrieval.py": "7814ce929909a7277a165cd3b1976a03afe1dab0932d7234cf55183391b9a461",
+      "webapp/tests/test_rag_retrieval.py": "24d38bb04614cf71fc93bc1914ddfa2595443a699dcba0eb0ab28dbe5dabfc6f",
+      "webapp/artifacts_rag_20261125/corpus.json": "54c365456460f93c73b73bfb533e1d28985d73e5afe8577c2c62a6c692a51ab6",
+      "webapp/artifacts_rag_20261125/retrieval_manifest.json": "5c08e187079d296b082de1feb42cca46b917bb9e56b4a2be2dacdd339ce2223a"
+    },
+    "corpus": {
+      "documents": 28,
+      "languages": [
+        "kk",
+        "ru"
+      ],
+      "hashed_input_files": 13,
+      "private_history_or_raw_text_used": false,
+      "method": "word and character TF-IDF, weights0.35/0.65; shared domain-word stem canonicalization and topic eligibility; not neural embeddings"
+    },
+    "analogs": {
+      "astana_train_rows": 2143,
+      "bishkek_train_rows": 1255,
+      "features": [
+        "area_m2",
+        "rooms",
+        "floor",
+        "total_floors"
+      ],
+      "distance": "root mean squared differences divided by train-only IQR; price excluded",
+      "forbidden_splits": [
+        "validation",
+        "calibration",
+        "test"
+      ],
+      "id_and_group_disjointness_checked": true,
+      "no_photo_for_astana": true,
+      "exact_image_checksum_and_path_guard": true
+    },
+    "evaluation": {
+      "initial_frozen": {
+        "answerable": 18,
+        "hit_at_3": 15,
+        "recall_at_3": 0.8333333333333334,
+        "mrr_at_3": 0.8333333333333334,
+        "unknown_abstained": 8,
+        "unknown_total": 8,
+        "file": "retrieval_evaluation.json"
+      },
+      "development_recheck": {
+        "answerable": 18,
+        "hit_at_3": 18,
+        "recall_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "unknown_abstained": 8,
+        "unknown_total": 8,
+        "file": "retrieval_development_recheck.json",
+        "independent": false,
+        "latest_sha256": "067228a133e524b04a536a3ced65569b9cdc1bd35bc61cfb325632a6314d3f33"
+      },
+      "interpretation": "Small authored project acceptance set, not a general NLP benchmark. Three Kazakh inflection misses motivated general character-weight enhancement and a Kazakh stem fix. Initial source preserved byte-identical in retrieval_initial.py."
+    },
+    "limits": [
+      "Lexical matching can miss paraphrases without shared words or character ngrams",
+      "Retrieval scores are not probabilities",
+      "No assertion about generated-answer quality from retrieval metrics",
+      "Numeric analogs use only4features, not a market valuation or visual similarity model"
+    ],
+    "additional_integration_correction": {
+      "query_unchanged": "Фото моделі қандай деректермен оқытылған?",
+      "before": "Topic recognized but zero/low exact word overlap; combinedscore0.05431 below0.055",
+      "fix": "Canonicalize common domain stems identically in corpus/query, not query-specific rewrite; preserve threshold",
+      "regression": "Exact query plus three other Kazakh data inflections and plain unrounded high-KZT sourceprice test; 9/9 finalPASS",
+      "prior_source": "retrieval_before_stems.py",
+      "prior_development_result": "retrieval_development_recheck_before_stems.json"
+    }
+  },
+  "generator_setup": {
+    "status": "PASS",
+    "completed_at_utc": "2026-11-25T05:57:24.668071+00:00",
+    "setup_command": "python -X utf8 -m ml.rag_setup",
+    "model": "Qwen3-1.7B-Q8_0",
+    "model_bytes": 1834426016,
+    "model_sha256": "061b54daade076b5d3362dac252678d17da8c68f07560be70818cace6590cb1a",
+    "runtime_archive_sha256": "874ed805054650e1a39f32d644bb89efb0c7821d1b50fa7452296b7137e4eb79",
+    "manifest_sha256": "846070c9b31c5d15ecda1463458662d404da05aeb8e90e86e19cceaaf3a0a980",
+    "actual_runtime_devices": [
+      "Vulkan0 NVIDIA GeForce GTX1650",
+      "Vulkan1 Intel UHD Graphics"
+    ],
+    "checks": [
+      "4 invalid input guards reject before model startup",
+      "metadata does not invoke ensure_started",
+      "Windows JobObject kills owned child when handle closes",
+      "llama-server.exe --list-devices exit0",
+      "Pinned SHA256 and size verified for full downloaded GGUF and runtime archive"
+    ],
+    "earlier_failure": {
+      "scope": "initial runtime GitHub download",
+      "reason": "read timeout after35651584bytes; official HTTPRange tail3438757bytes fetched44.739s, recombined archive fullSHA matched pinned source; model completed independently; setup rerun reused both verified complete files"
+    },
+    "not_tested": [
+      "Fresh-machine Vulkan driver compatibility",
+      "Non-Windows setup",
+      "Generation quality covered separately in generator_verification.json"
+    ]
+  },
+  "secret_scan": {
+    "command": "python scripts/check_secrets.py --no-report",
+    "status": "PASS",
+    "candidate_files": 5165,
+    "findings": 0,
+    "scope": "git-candidates; high-confidence patterns, not a comprehensive security audit"
+  },
+  "preservation_before": {
+    "at_utc": "2026-11-25T05:49:23.517972+00:00",
+    "history": {
+      "rows": 6,
+      "saved_rows": 2,
+      "row_sha256": "ab0726364e5c768728b991f177423e271275dd956845107be16ff2aa89eb37a6"
+    },
+    "sha256": {
+      "webapp/active_model.json": "eebab6573d1c943cbf3520a58e15fde98f7e9ec31c00e0676380d9b4680adde8",
+      "webapp/artifacts_photo_20261125/bundle.json": "8dba181f76cacb79387562870f2b1f74ed7ebdbf54b0f5d3e54d0d3152df440e",
+      "webapp/artifacts_photo_20261125/model.pt": "935fa45f7974f9fa92c08391d6a13157870aeb88851d5ede6e01ca67a7f38285",
+      "webapp/artifacts_photo_20261125/encoder.pt": "8833cab22e4776d95d567bc5a55e24cdb8a3ac1d47d4b376a915b66c3174b797",
+      "webapp/data/photo_bishkek/records.json": "f7b94793ab05f8e5c87ad446f72b1043449bba61719994a5501e2c177157ae9e",
+      "releases/Baspana_Photo_CNN_20261125_v2.zip": "ae57a649429eb8b28151e72652f3fc6ec7bd8d282d603dde1b02f04c5f29a523"
+    }
+  },
+  "guides": [
+    "README_RAG_RU.txt",
+    "RAG_TUSINDIRME_KK.txt"
+  ],
+  "not_tested": [
+    "Fresh-machine installation",
+    "Other GPUs/platforms",
+    "General held-out RAG factuality",
+    "Public deployment",
+    "Unrelated AsBoljam regression"
+  ],
+  "completed_at_utc": "2026-11-25T06:28:10.469306+00:00",
+  "generator_source_freeze": {
+    "status": "PASS",
+    "source_sha256": {
+      "rag_generation.py": "e847a1ca15616b3c6becf9a7b79c2a6650f14a7334554c119e873ef2cc9aa88b",
+      "rag_setup.py": "de15cf23195f516a16196ba662663a5b5599f1b13b59abe96ce63dccda33473d"
+    },
+    "qa_evidence": "generator_verification.json",
+    "analog_evidence": "generator_analog_verification.json",
+    "scope": "Final change raises only analog generation to512tokens; question-answer generation remains256tokens. Actual KKdefault65m²/2rooms/4of9 uses275completiontokens, complete JSON, all3sources, APIvalidationtrue. Six-question QA branch and other sampling parameters are unchanged. All owned generation processes closed before browser handoff.",
+    "style": "extractive",
+    "semantic_guarantee": "Returned sentences must be exact allowed source excerpts with canonical citations. This verifies source membership, not universal relevance/completeness or source truth.",
+    "kazakh_analog_evidence": "generator_analog_kk_verification.json"
+  },
+  "generator_evidence": {
+    "generator_verification.json": {
+      "status": "PASS",
+      "sha256": "96feac1dd632d3ea2a229d47fce4bd8a2f3abb20871f368abb579fe02cd258f4"
+    },
+    "generator_analog_verification.json": {
+      "status": "PASS",
+      "sha256": "73e059cc80d5646ce55184c67f5273c3c4a44ad96a254d01afb293ad55a8afae"
+    },
+    "generator_analog_kk_verification.json": {
+      "status": "PASS",
+      "sha256": "f4c4e9c8ec4fdd95339beacd65929bec10b658cb287d2e6916ba71aa10b02ada"
+    },
+    "generator_setup_verification.json": {
+      "status": "PASS",
+      "sha256": "a448af4a5c6a184fa2f1ca48f625a5c111c0069c42103b1b94a2a4cfe24053f1"
+    }
+  },
+  "browser": {
+    "status": "PASS",
+    "recorded_at_utc": "2026-11-25T06:21:48.075918+00:00",
+    "command": "node tests/rag_browser.mjs",
+    "exit_code": 0,
+    "browser_channel": "installed msedge headless, isolated context",
+    "browser_scenarios": 11,
+    "tests": [
+      {
+        "name": "Kazakh assistant has explicit separate city and currency, no Astana header",
+        "status": "PASS",
+        "milliseconds": 274
+      },
+      {
+        "name": "Russian translation and real generated answer with source citations",
+        "status": "PASS",
+        "milliseconds": 17428
+      },
+      {
+        "name": "Citation opens the actual retrieved evidence, not arbitrary model HTML",
+        "status": "PASS",
+        "milliseconds": 164
+      },
+      {
+        "name": "Editing a question clears the previous answer",
+        "status": "PASS",
+        "milliseconds": 144
+      },
+      {
+        "name": "Late actual generation cannot overwrite edited question",
+        "status": "PASS",
+        "milliseconds": 1709
+      },
+      {
+        "name": "Unrelated question reports insufficient evidence without invented sources",
+        "status": "PASS",
+        "milliseconds": 67
+      },
+      {
+        "name": "Market and language changes clear stale answers",
+        "status": "PASS",
+        "milliseconds": 76
+      },
+      {
+        "name": "Actual analogs use training-only Bishkek records, prices and photographs",
+        "status": "PASS",
+        "milliseconds": 7156
+      },
+      {
+        "name": "Mobile390 analog cards and sources have no horizontal overflow",
+        "status": "PASS",
+        "milliseconds": 604
+      },
+      {
+        "name": "Generation unavailable is explicit while actual retrieved analog cards remain visible",
+        "status": "PASS",
+        "milliseconds": 54
+      },
+      {
+        "name": "Kazakh generation and mobile question/source layout",
+        "status": "PASS",
+        "milliseconds": 3703
+      }
+    ],
+    "unexpected_console_or_page_errors": 0,
+    "actual_answers": [
+      {
+        "question": "Как CNN использует фотографию квартиры?",
+        "answer_mode": "generated",
+        "answer": "Фото-модель использует предварительно обученную MobileNetV3-Small (ImageNet). [K01]\n\nЭто transfer learning: ценовая часть обучена на парах фото/цена, вся CNN на квартирных ценах заново не обучалась. [K01]",
+        "source_ids": [
+          "K01"
+        ],
+        "generator": {
+          "model": "Qwen3-1.7B-Q8_0",
+          "elapsed_ms": 16611,
+          "style": "extractive"
+        }
+      },
+      {
+        "question": "Кто выиграл чемпионат мира по футболу в 2030 году?",
+        "answer_mode": "insufficient_evidence",
+        "answer": "В базе не найдено достаточно сведений для ответа на этот вопрос.",
+        "source_ids": [],
+        "generator": {
+          "model": null,
+          "elapsed_ms": 0
+        }
+      },
+      {
+        "question": "CNN суретті қалай пайдаланады?",
+        "answer_mode": "generated",
+        "answer": "Фото-модельде ImageNet арқылы алдын ала үйретілген MobileNetV3-Small қолданылады. [K02]\n\n40225 параметрі бар регрессиялық желі кескін белгілерін аудан, бөлме саны, қабат және үй қабаттарымен біріктіріп, USD бағасын есептейді. [K02]",
+        "source_ids": [
+          "K02"
+        ],
+        "generator": {
+          "model": "Qwen3-1.7B-Q8_0",
+          "elapsed_ms": 3533,
+          "style": "extractive"
+        }
+      }
+    ],
+    "analogs": {
+      "answer_mode": "generated",
+      "ids": [
+        "B-2f4341596421e305",
+        "B-84a96882487dea61",
+        "B-4ef4481251d0ca38"
+      ],
+      "prices": [
+        105000,
+        95000,
+        90480
+      ],
+      "summary": "Мұрағат хабарландыруы: 64 м², 2 бөлме, 9 қабатты үйдің 4-қабаты. [B-2f4341596421e305]\n\nМұрағат хабарландыруы: 68 м², 2 бөлме, 9 қабатты үйдің 4-қабаты. [B-84a96882487dea61]\n\nМұрағат хабарландыруы: 70 м², 2 бөлме, 9 қабатты үйдің 4-қабаты. [B-4ef4481251d0ca38]",
+      "generator": {
+        "model": "Qwen3-1.7B-Q8_0",
+        "elapsed_ms": 6701,
+        "style": "extractive"
+      },
+      "validation": {
+        "citations_and_numbers_checked": true,
+        "rejection_reason": null,
+        "semantic_entailment_guaranteed": false
+      }
+    },
+    "generator": {
+      "ready": true,
+      "model": "Qwen3-1.7B-Q8_0",
+      "loaded": false,
+      "backend": "llama.cpp / Vulkan"
+    },
+    "corpus": {
+      "documents": 28,
+      "method": "word_char_tfidf",
+      "sha256": "54c365456460f93c73b73bfb533e1d28985d73e5afe8577c2c62a6c692a51ab6"
+    },
+    "build": {
+      "status": "PASS",
+      "command": "npm run build",
+      "modules": 1751,
+      "vite_seconds": 3.75,
+      "javascript": "index-D701f8gh.js",
+      "stylesheet": "index-Coq5isJo.css"
+    },
+    "source_report": "webapp/.cache/rag-browser-2026-11-25T06-20-08-663Z/report.json",
+    "source_report_sha256": "8e5d1cbaf86a80b3b1a5cdb457c7e78d8e65cf82d66d65e0d207f01fffa15c08",
+    "source_and_build_sha256": {
+      "frontend/src/App.tsx": "708c68cbd350c26bb8e3341366df778409e4574ea45fbae16922b4ca72a6b32a",
+      "frontend/src/RagWorkspace.tsx": "fe50956d5781b0e8e2c1adcff6648dfda7a53c79aa554f466606bcd186ab46b0",
+      "frontend/src/rag.css": "db692bccee90df80f84e136844e19a5fb7b2224683af6206cd452b2d17d2bb73",
+      "tests/rag_browser.mjs": "dbd62bd7c4fde3e2e1b3feeaa94e3dffe2df2bf0e4577736006319816d50b43b",
+      "frontend/dist/index.html": "d66f57b4b21768d081171d0872d6eb0a445ca9dcb6106153dd2ad6f930bd3bbb",
+      "frontend/dist/assets/index-D701f8gh.js": "f36be8d45d14ee80a7cffb9424abf9dfe29c344ad1fea040ef116a256962389a",
+      "frontend/dist/assets/index-Coq5isJo.css": "b1a08225693be30fbf4bc5cc2f54619205c3d86b5caa85495ecccb350eda2283",
+      "rag_api.py": "de624133ba7a400851e0462d0eb905544c09106657e9b3966b8b8a7d30cca682",
+      "ml/rag_retrieval.py": "7814ce929909a7277a165cd3b1976a03afe1dab0932d7234cf55183391b9a461",
+      "ml/rag_generation.py": "e847a1ca15616b3c6becf9a7b79c2a6650f14a7334554c119e873ef2cc9aa88b",
+      "artifacts_rag_20261125/corpus.json": "54c365456460f93c73b73bfb533e1d28985d73e5afe8577c2c62a6c692a51ab6"
+    },
+    "screenshots": [
+      {
+        "path": "rag_20261125/assets/rag-answer-ru-1280.png",
+        "sha256": "51777cc9328586325a29179087f01fa6b91731acde8b9eecad8a7f80b3a13289",
+        "visual_review": "PASS; full PNG inspected, readable text and source citations, no horizontal overflow, clipping or overlay"
+      },
+      {
+        "path": "rag_20261125/assets/rag-analogs-kk-1280.png",
+        "sha256": "0df9d146f472d21643dd9a5f728b7c1e209afe9212002f7bd9dbaee125fc3200",
+        "visual_review": "PASS; full PNG inspected, readable text and source citations, no horizontal overflow, clipping or overlay"
+      },
+      {
+        "path": "rag_20261125/assets/rag-analogs-kk-390.png",
+        "sha256": "0b41c0f6a95f0af0966cdb91a3a3db0f565cf7ade8452a06e3d60a0c1d3d3f3d",
+        "visual_review": "PASS; full PNG inspected, readable text and source citations, no horizontal overflow, clipping or overlay"
+      },
+      {
+        "path": "rag_20261125/assets/rag-answer-kk-390.png",
+        "sha256": "42fb17c0bd5f4e035d6300e3c225ebfd38edadf6c4ab3a1ae36e87a7ed7dcb79",
+        "visual_review": "PASS; full PNG inspected, readable text and source citations, no horizontal overflow, clipping or overlay"
+      }
+    ],
+    "manual_answer_review": "RU exact sentences preserve pretrained CNN/not retrained on apartment prices and trained price head; KK exact sentences correctly name MobileNetV3 and40225-parameter fusion. KK analogs quote all three real train records. Extractive style explicitly visible.",
+    "earlier_attempts": [
+      {
+        "report": "webapp/.cache/rag-browser-2026-11-25T06-15-11-131Z/report.json",
+        "status": "FUNCTIONAL_PASS_INCOMPLETE_KK_ANALOG_GENERATION",
+        "passed_scenarios": 11,
+        "reason": "Original analog test checked cards but did not require real generated summary; actual KK3-source output exceeded256token bound and returned explicit evidence_only. Strengthened assertion to generated/extractive/all3IDs; generator agent raised analog-only cap512; full affected browser run passed."
+      },
+      {
+        "scope": "harness syntax preflight",
+        "reason": "Extra closing parenthesis corrected before first browser run; final node --check passed."
+      }
+    ],
+    "fault_injection": "One separate UI fallback scenario replays previously measured real analog records for identical65/2/4/9 input with summary:null and RAG_MODEL_UNAVAILABLE; no fabricated generation or inference claim. All Q&A and successful analogy scenarios used actual localLLM.",
+    "isolation": {
+      "server": "own127.0.0.1:8768",
+      "database": "temporary .cache SQLite",
+      "user_server_8765_touched": false,
+      "personal_history_touched": false,
+      "cleanup": "Edge/ownAPI closed; post-run CIM query found no llama-server.exe or Python command with8768"
+    },
+    "not_tested": [
+      "Public deployment",
+      "Fresh-machine setup",
+      "Open-ended question accuracy beyond stated scenarios",
+      "Astana analog browser generation (retriever/API tested separately by root)"
+    ]
+  },
+  "root_visual_review": {
+    "status": "PASS",
+    "screenshots": [
+      "rag_20261125/assets/rag-answer-ru-1280.png",
+      "rag_20261125/assets/rag-analogs-kk-1280.png",
+      "rag_20261125/assets/rag-analogs-kk-390.png",
+      "rag_20261125/assets/rag-answer-kk-390.png"
+    ],
+    "note": "All four complete PNGs inspected; readable bilingual text, citations and cards; no clipping/overlap or horizontal overflow."
+  },
+  "live_browser": {
+    "status": "PASS",
+    "url": "http://127.0.0.1:8765/#assistant",
+    "command": "python -X utf8 run.py --no-browser",
+    "session": 88738,
+    "pid": 8628,
+    "question": "CNN фотосуретті қалай пайдаланады?",
+    "language": "kk",
+    "market": "bishkek",
+    "model": "Qwen3-1.7B-Q8_0",
+    "style": "extractive",
+    "displayed_seconds": 20.9,
+    "source_ids": [
+      "K02"
+    ],
+    "observed_answer": "Фото-модельде ImageNet арқылы алдын ала үйретілген MobileNetV3-Small қолданылады. [K02]\n\n40225 параметрі бар регрессиялық желі кескін белгілерін аудан, бөлме саны, қабат және үй қабаттарымен біріктіріп, USD бағасын есептейді. [K02]",
+    "expanded_source_visibly_matched": true,
+    "tab_marked_deliverable": true,
+    "note": "CUA test-id wait timed out because that selector was absent; following AX observation confirmed completed actual answer. No repeated generation was submitted."
+  },
+  "preservation_after": {
+    "status": "PASS",
+    "after": {
+      "at_utc": "2026-11-25T06:26:51.621845+00:00",
+      "sha256": {
+        "webapp/active_model.json": "eebab6573d1c943cbf3520a58e15fde98f7e9ec31c00e0676380d9b4680adde8",
+        "webapp/artifacts_photo_20261125/bundle.json": "8dba181f76cacb79387562870f2b1f74ed7ebdbf54b0f5d3e54d0d3152df440e",
+        "webapp/artifacts_photo_20261125/model.pt": "935fa45f7974f9fa92c08391d6a13157870aeb88851d5ede6e01ca67a7f38285",
+        "webapp/artifacts_photo_20261125/encoder.pt": "8833cab22e4776d95d567bc5a55e24cdb8a3ac1d47d4b376a915b66c3174b797",
+        "webapp/data/photo_bishkek/records.json": "f7b94793ab05f8e5c87ad446f72b1043449bba61719994a5501e2c177157ae9e",
+        "releases/Baspana_Photo_CNN_20261125_v2.zip": "ae57a649429eb8b28151e72652f3fc6ec7bd8d282d603dde1b02f04c5f29a523"
+      },
+      "history": {
+        "rows": 6,
+        "saved_rows": 2,
+        "row_sha256": "ab0726364e5c768728b991f177423e271275dd956845107be16ff2aa89eb37a6"
+      }
+    },
+    "all_protected_artifacts_identical": true,
+    "history_identical": true,
+    "live_health": {
+      "status": "ready",
+      "model": "astana-ft-d26f1542605195dd"
+    },
+    "live_rag_meta": {
+      "ready": true,
+      "generator": {
+        "ready": true,
+        "model": "Qwen3-1.7B-Q8_0",
+        "loaded": true,
+        "backend": "llama.cpp / Vulkan"
+      },
+      "corpus": {
+        "documents": 28,
+        "method": "word_char_tfidf",
+        "sha256": "54c365456460f93c73b73bfb533e1d28985d73e5afe8577c2c62a6c692a51ab6"
+      },
+      "markets": [
+        {
+          "id": "bishkek",
+          "label_kk": "Бішкек",
+          "label_ru": "Бишкек",
+          "currency": "USD"
+        },
+        {
+          "id": "astana",
+          "label_kk": "Астана",
+          "label_ru": "Астана",
+          "currency": "KZT"
+        }
+      ],
+      "sample_questions": {
+        "kk": [
+          "Фото баға болжамына қалай қатысады?",
+          "Модельдің орташа қатесі қандай?",
+          "DALE нені түсіндіреді?"
+        ],
+        "ru": [
+          "Как фотография участвует в прогнозе цены?",
+          "Какая средняя ошибка у модели?",
+          "Что объясняет DALE?"
+        ]
+      }
+    },
+    "prior_harness_attempt": "Initial read-only check used nonexistent health.model_id; corrected to existing health.model. No application failure or mutation."
+  },
+  "source_sha256": {
+    "webapp/server.py": "cc2be288b17a175a55010034f71f74db89cb73260e7087cd7e3398261fe7f4df",
+    "webapp/rag_api.py": "de624133ba7a400851e0462d0eb905544c09106657e9b3966b8b8a7d30cca682",
+    "webapp/ml/rag_corpus.py": "be72cdc5bed60d7169014b8073c593b4afdf31fe92e03b5b60b59010d8aacc4b",
+    "webapp/ml/rag_retrieval.py": "7814ce929909a7277a165cd3b1976a03afe1dab0932d7234cf55183391b9a461",
+    "webapp/ml/rag_generation.py": "e847a1ca15616b3c6becf9a7b79c2a6650f14a7334554c119e873ef2cc9aa88b",
+    "webapp/ml/rag_setup.py": "de15cf23195f516a16196ba662663a5b5599f1b13b59abe96ce63dccda33473d",
+    "webapp/setup_rag.cmd": "eb64b9e612797fd843b55b2fc2be1d3e0965288cf04f8f13224c1ce7e2e3b5bc",
+    "webapp/frontend/src/App.tsx": "708c68cbd350c26bb8e3341366df778409e4574ea45fbae16922b4ca72a6b32a",
+    "webapp/frontend/src/RagWorkspace.tsx": "fe50956d5781b0e8e2c1adcff6648dfda7a53c79aa554f466606bcd186ab46b0",
+    "webapp/frontend/src/rag.css": "db692bccee90df80f84e136844e19a5fb7b2224683af6206cd452b2d17d2bb73",
+    "webapp/tests/test_rag_api.py": "25dc1c6c3235d8490cf7b2513aa757db287930b42a7c65551f6961b9640a9a73",
+    "webapp/tests/test_rag_retrieval.py": "24d38bb04614cf71fc93bc1914ddfa2595443a699dcba0eb0ab28dbe5dabfc6f",
+    "webapp/tests/rag_browser.mjs": "dbd62bd7c4fde3e2e1b3feeaa94e3dffe2df2bf0e4577736006319816d50b43b",
+    "webapp/artifacts_rag_20261125/corpus.json": "54c365456460f93c73b73bfb533e1d28985d73e5afe8577c2c62a6c692a51ab6",
+    "webapp/artifacts_rag_20261125/generator_manifest.json": "846070c9b31c5d15ecda1463458662d404da05aeb8e90e86e19cceaaf3a0a980",
+    "webapp/artifacts_rag_20261125/retrieval_manifest.json": "5c08e187079d296b082de1feb42cca46b917bb9e56b4a2be2dacdd339ce2223a"
+  },
+  "artifact_sha256": {
+    "rag_20261125/browser_verification.json": "861808a092bcfbe1c11ba7e8528fd937203c50a0542790109f6d843189dc7ea7",
+    "rag_20261125/README_RAG_RU.txt": "36d58be42cbd9d56d19c1310c025c88bf1c9a74e088b11c94629b383cc4ee4a1",
+    "rag_20261125/RAG_TUSINDIRME_KK.txt": "d06599585e1f572bcc06574af2039a83f0a753bc6355a0b157412c0ff963f097",
+    "rag_20261125/preservation_before.json": "72f16d377f22c4b9c742c51cac30fed85c4bd8a17091781f8a39fb8d85d65b1a",
+    "rag_20261125/preservation_after.json": "7ea49d49057879bf0c57b0845a63e772e8dfd58fd7dcc76d8e3e2ca5316abfa8"
+  },
+  "delivery": {
+    "local_implementation_complete": true,
+    "source_and_assets_match_tested_build": true,
+    "new_release_archive_built": false,
+    "prior_photo_release_unchanged": true,
+    "prior_docx_pdf_not_rebuilt": true,
+    "no_commit_push_publication": true
+  },
+  "interpretation": "Exact source sentences and canonical citations are constrained and checked. Relevance, completeness and source truth are not guaranteed. Retrieval rechecks use the same small development set; no broad held-out accuracy or grade claim.",
+  "ledger_diff_check": {
+    "command": "git diff --check -- templates/PROGRESS.md",
+    "exit_code": 0,
+    "note": "Only CRLF-to-LF advisory; no whitespace errors."
+  }
+}

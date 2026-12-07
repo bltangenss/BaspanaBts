@@ -1,0 +1,68 @@
+{
+  "rows": 8,
+  "reference": "first eight training records",
+  "checks": [
+    {
+      "feature": "area_m2",
+      "step": 0.034591997365555065,
+      "max_scaled_error": 4.354872981693067e-07,
+      "max_absolute_error_kzt_per_unit": 0.2245692505966872
+    },
+    {
+      "feature": "rooms",
+      "step": 0.0009168879312470469,
+      "max_scaled_error": 1.4632076805733688e-06,
+      "max_absolute_error_kzt_per_unit": 3.6525134653784335
+    },
+    {
+      "feature": "current_floor",
+      "step": 0.004280872896185505,
+      "max_scaled_error": 7.322020686860606e-07,
+      "max_absolute_error_kzt_per_unit": 0.10862632925272919
+    },
+    {
+      "feature": "total_floors",
+      "step": 0.004922062615864957,
+      "max_scaled_error": 2.0718268054147273e-05,
+      "max_absolute_error_kzt_per_unit": 0.9877033390803263
+    },
+    {
+      "feature": "year_of_construction",
+      "step": 0.010185241542524488,
+      "max_scaled_error": 0.00011462874493050479,
+      "max_absolute_error_kzt_per_unit": 44.64438630640507
+    },
+    {
+      "feature": "area_m2",
+      "step": 0.0034591997365555067,
+      "max_scaled_error": 4.340016570220167e-09,
+      "max_absolute_error_kzt_per_unit": 0.002245207433588803
+    },
+    {
+      "feature": "rooms",
+      "step": 9.16887931247047e-05,
+      "max_scaled_error": 1.4584808951740809e-08,
+      "max_absolute_error_kzt_per_unit": 0.036407142877578735
+    },
+    {
+      "feature": "current_floor",
+      "step": 0.0004280872896185505,
+      "max_scaled_error": 7.660387407873252e-09,
+      "max_absolute_error_kzt_per_unit": 0.0010448266984894872
+    },
+    {
+      "feature": "total_floors",
+      "step": 0.0004922062615864957,
+      "max_scaled_error": 2.0996096013569335e-07,
+      "max_absolute_error_kzt_per_unit": 0.009762743138708174
+    },
+    {
+      "feature": "year_of_construction",
+      "step": 0.001018524154252449,
+      "max_scaled_error": 1.142905067339551e-06,
+      "max_absolute_error_kzt_per_unit": 0.4465362587943673
+    }
+  ],
+  "max_scaled_error": 1.142905067339551e-06,
+  "integer_features": "continuous network extension only"
+}

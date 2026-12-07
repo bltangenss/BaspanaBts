@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-11-25T06:14:16.189738+00:00",
+  "question": "Кратко сравни эти похожие квартиры по указанным характеристикам и ценам объявлений.",
+  "features": {
+    "area_m2": 69,
+    "rooms": 3,
+    "floor": 1,
+    "total_floors": 2
+  },
+  "sources": [
+    {
+      "id": "B-94558b24d137ce5a",
+      "title": "Аналог Бишкека · 94558b24d137ce5a",
+      "text": "Архивное объявление: 65 м², 3 комнат, этаж 1 из 2. Цена предложения 160000 USD. Объект только из train. Это не подтверждённая сделка и не новая оценка.",
+      "source_type": "train_listing",
+      "source_ref": "webapp/data/photo_bishkek/records.json#id=94558b24d137ce5a",
+      "market": "bishkek",
+      "language": "ru",
+      "topic": "analogs",
+      "source_url": null
+    },
+    {
+      "id": "B-8c8a0440e46d91ab",
+      "title": "Аналог Бишкека · 8c8a0440e46d91ab",
+      "text": "Архивное объявление: 68 м², 3 комнат, этаж 1 из 3. Цена предложения 95000 USD. Объект только из train. Это не подтверждённая сделка и не новая оценка.",
+      "source_type": "train_listing",
+      "source_ref": "webapp/data/photo_bishkek/records.json#id=8c8a0440e46d91ab",
+      "market": "bishkek",
+      "language": "ru",
+      "topic": "analogs",
+      "source_url": null
+    },
+    {
+      "id": "B-eaf89dfa41c0fb9f",
+      "title": "Аналог Бишкека · eaf89dfa41c0fb9f",
+      "text": "Архивное объявление: 78 м², 3 комнат, этаж 2 из 2. Цена предложения 72000 USD. Объект только из train. Это не подтверждённая сделка и не новая оценка.",
+      "source_type": "train_listing",
+      "source_ref": "webapp/data/photo_bishkek/records.json#id=eaf89dfa41c0fb9f",
+      "market": "bishkek",
+      "language": "ru",
+      "topic": "analogs",
+      "source_url": null
+    }
+  ],
+  "response": {
+    "text": "Архивное объявление: 65 м², 3 комнат, этаж 1 из 2. [B-94558b24d137ce5a]\n\nАрхивное объявление: 68 м², 3 комнат, этаж 1 из 3. [B-8c8a0440e46d91ab]\n\nАрхивное объявление: 78 м², 3 комнат, этаж 2 из 2. [B-eaf89dfa41c0fb9f]",
+    "model": "Qwen3-1.7B-Q8_0",
+    "elapsed_ms": 18438,
+    "usage": {
+      "completion_tokens": 205,
+      "prompt_tokens": 465,
+      "total_tokens": 670,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "local": true,
+    "generated": true,
+    "backend": "llama.cpp / Vulkan",
+    "sources_provided": [
+      "B-94558b24d137ce5a",
+      "B-8c8a0440e46d91ab",
+      "B-eaf89dfa41c0fb9f"
+    ],
+    "style": "extractive",
+    "selected_excerpts": [
+      "Архивное объявление: 65 м², 3 комнат, этаж 1 из 2. [B-94558b24d137ce5a]",
+      "Архивное объявление: 68 м², 3 комнат, этаж 1 из 3. [B-8c8a0440e46d91ab]",
+      "Архивное объявление: 78 м², 3 комнат, этаж 2 из 2. [B-eaf89dfa41c0fb9f]"
+    ],
+    "raw_generation": "{\n  \"selections\": {\n    \"B-94558b24d137ce5a\": \"Архивное объявление: 65 м², 3 комнат, этаж 1 из 2. [B-94558b24d137ce5a]\",\n    \"B-8c8a0440e46d91ab\": \"Архивное объявление: 68 м², 3 комнат, этаж 1 из 3. [B-8c8a0440e46d91ab]\",\n    \"B-eaf89dfa41c0fb9f\": \"Архивное объявление: 78 м², 3 комнат, этаж 2 из 2. [B-eaf89dfa41c0fb9f]\"\n  }\n}",
+    "all_analog_sources_represented": true,
+    "constraint": "JSON-schema enum of complete source sentences; exact membership verified"
+  },
+  "all_three_sources_represented": true,
+  "scope": "Actual train-only numeric analog retrieval followed by actual constrained local neural selection",
+  "engine_closed": true,
+  "generator_source_sha256": "13215f0123dbea7584f5da0d57cf813643df0941dc70c966ded628cb006ae1f8",
+  "manual_review": {
+    "status": "PASS",
+    "reviewer": "generator agent",
+    "note": "Each of three exact excerpts describes a different retrieved train listing. Values65/68/78m², rooms and floors match their respective sources. The model selected attributes; asking prices remain present in the source cards. No unsupported cross-property claim is generated."
+  }
+}

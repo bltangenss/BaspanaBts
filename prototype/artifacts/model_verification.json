@@ -1,0 +1,60 @@
+{
+  "scope": "Standalone coursework numerical model and saved experiment only; no Predas integration",
+  "unit_and_artifact_tests": {
+    "command": "python -X utf8 -m unittest discover -s docs/coursework/real-estate-dale-20261121/prototype/tests -p test_*.py -v",
+    "executed_before_app_tests_were_added": true,
+    "run": 16,
+    "passed": 16,
+    "failed": 0,
+    "skipped": 0,
+    "unittest_elapsed_seconds": 0.131
+  },
+  "after_kazakh_plot_revision": {
+    "command": "python -X utf8 docs/coursework/real-estate-dale-20261121/prototype/tests/test_artifacts.py",
+    "run": 6,
+    "passed": 6,
+    "failed": 0,
+    "unittest_elapsed_seconds": 0.05,
+    "note": "These are six of the same sixteen checks, not six new tests."
+  },
+  "numerical_reproducibility": {
+    "training_runs": 2,
+    "same_seed": 42,
+    "exact_metrics_equal": true,
+    "exact_model_checkpoint_bytes_equal": true,
+    "exact_prediction_csv_bytes_equal": true,
+    "exact_dale_json_bytes_equal": true,
+    "exact_split_json_bytes_equal": true,
+    "details_file": "reproducibility_check.json"
+  },
+  "visual_review": {
+    "files": [
+      "learning_curve.png",
+      "model_comparison.png",
+      "prediction_scatter.png",
+      "dale_effects.png"
+    ],
+    "kazakh_glyphs_inspected": true,
+    "visible_clipping_or_overlap": false
+  },
+  "not_tested": [
+    "GPU training",
+    "other operating systems",
+    "future-period holdout",
+    "spatial holdout",
+    "current Kazakhstan property prices",
+    "predictive interval coverage"
+  ],
+  "portable_cache_revision": {
+    "default": "prototype/.cache/california",
+    "override": "--data-home PATH",
+    "run_api": "run(output, ..., data_home=Path(...))",
+    "loader_interception_checks_passed": 2,
+    "new_training_performed": false,
+    "artifact_test_command": "python -X utf8 docs/coursework/real-estate-dale-20261121/prototype/tests/test_artifacts.py",
+    "artifact_tests_passed": 6,
+    "artifact_tests_elapsed_seconds": 0.15,
+    "cli_help_command": "python -X utf8 docs/coursework/real-estate-dale-20261121/prototype/train.py --help",
+    "cli_help_exit_code": 0
+  }
+}

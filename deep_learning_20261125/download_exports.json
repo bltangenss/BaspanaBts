@@ -1,0 +1,47 @@
+{
+  "created_at_utc": "2026-11-24T20:41:32.288423+00:00",
+  "status": "PASS",
+  "source_main_archive_sha256": "386f8ac0776e6cb0e18e52ad7f38aab438dd1b2d9e09658416e276bd779924e6",
+  "source_main_archive": "Baspana_Deep_Learning_20261125.zip",
+  "archives": {
+    "dataset": {
+      "path": "releases/Baspana_Dataset_20261125.zip",
+      "bytes": 167395,
+      "sha256": "26128208446eb54b6169e3611a708370bf731b4c575088d4304e9b931c396684",
+      "payload_files": 6
+    },
+    "trained_model": {
+      "path": "releases/Baspana_Trained_Model_20261125.zip",
+      "bytes": 240849,
+      "sha256": "c8aaf4252e425718ff01a8fab3a238d138a76b4cb2618eaff6f1b113f48467c3",
+      "payload_files": 13
+    }
+  },
+  "not_tested": [
+    "Dependency installation on another computer"
+  ],
+  "smoke": {
+    "status": "PASS",
+    "model_id": "astana-ft-d26f1542605195dd",
+    "prediction_kzt": 43010448.11202123,
+    "illustrative_input_not_transaction": true,
+    "dataset_rows": 3574,
+    "dataset_groups": 3568,
+    "dataset_sha256": "2d571de1b29c60efd16e5fcfc22e9befe8b862176ea819d777b670450d29757c",
+    "verified_manifest_entries": {
+      "dataset": 6,
+      "trained_model": 13
+    },
+    "checks": [
+      "main manifest SHA256",
+      "exact payload bytes",
+      "standalone manifests",
+      "dataset schema/count/hash/provenance",
+      "model checkpoint identity",
+      "isolated exported predict.py",
+      "model ID/price/interval against frozen example",
+      "no database created"
+    ],
+    "training_or_test_evaluation_performed": false
+  }
+}

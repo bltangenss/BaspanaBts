@@ -1,0 +1,16 @@
+{
+  "encoder": "MobileNet_V3_Small_Weights.IMAGENET1K_V1",
+  "encoder_frozen": true,
+  "encoder_sha256": "8833cab22e4776d95d567bc5a55e24cdb8a3ac1d47d4b376a915b66c3174b797",
+  "embeddings_sha256": "4e15d98632563f2622b795011580b24919b506cdf131a426cfdbf098e4ed9c64",
+  "records_sha256": "f7b94793ab05f8e5c87ad446f72b1043449bba61719994a5501e2c177157ae9e",
+  "shape": [
+    1797,
+    576
+  ],
+  "seconds": 24.479637600001297,
+  "transforms": "RGB resize256 bilinear -> center crop224 -> ImageNet mean/std",
+  "price_labels_used": false,
+  "pretrained_source_url": "https://download.pytorch.org/models/mobilenet_v3_small-047dcff4.pth",
+  "pretrained_original_sha256": "047dcff4addef86ea5bc2eff13c9614dc11f47ab1160d0a71a25e7db994f4e1f"
+}

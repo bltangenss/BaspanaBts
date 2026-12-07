@@ -1,0 +1,517 @@
+{
+  "reviewed_on": "2026-11-25",
+  "status": "DESIGN_REVIEW_COMPLETE_TRAINED_RESULTS_NOT_YET_AUDITED",
+  "scope": "Independent scientific review, primary-source bibliography and requirements for the Baspana deep-learning extension. Only this new document is owned by the reviewer; models, data, application and old artifacts were not edited.",
+  "decision_ru": "Предложенная архитектура содержательно расширяет исследование глубокого обучения: обучаемые представления восьми признаков, многоголовое внимание, остаточные блоки и контролируемые абляции. Это компактная адаптация FT-Transformer, а не точное воспроизведение статьи и не доказательство превосходства над деревьями. Число слоев само по себе не является критерием качества.",
+  "primary_sources": [
+    {
+      "key": "ft_transformer_2021",
+      "existing_source_id": 5,
+      "title": "Revisiting Deep Learning Models for Tabular Data",
+      "authors": [
+        "Yury Gorishniy",
+        "Ivan Rubachev",
+        "Valentin Khrulkov",
+        "Artem Babenko"
+      ],
+      "year": 2021,
+      "venue": "Advances in Neural Information Processing Systems 34",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/9d86d83f925f2149e9edb0ac3b49229c-Abstract.html",
+      "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2021/file/9d86d83f925f2149e9edb0ac3b49229c-Paper.pdf",
+      "supplement_url": "https://proceedings.neurips.cc/paper_files/paper/2021/file/9d86d83f925f2149e9edb0ac3b49229c-Supplemental.pdf",
+      "official_code_url": "https://github.com/yandex-research/rtdl-revisiting-models",
+      "verified": "Publisher record, article, supplement and author repository inspected.",
+      "support_ru": "Обучаемые числовые и категориальные токены, Transformer над признаками одного объекта, CLS для прогноза и сильный residual-MLP baseline.",
+      "limits_ru": "Исходная работа не гарантирует превосходства на любом наборе. Ее детали отличаются: удаление первой нормализации первого блока, ReGLU, другая конфигурация размеров/регуляризации и ReLU в выходной голове. Называть реализацию FT-Transformer-inspired."
+    },
+    {
+      "key": "attention_2017",
+      "suggested_new_source_id": 15,
+      "title": "Attention Is All You Need",
+      "authors": [
+        "Ashish Vaswani",
+        "Noam Shazeer",
+        "Niki Parmar",
+        "Jakob Uszkoreit",
+        "Llion Jones",
+        "Aidan N. Gomez",
+        "Lukasz Kaiser",
+        "Illia Polosukhin"
+      ],
+      "year": 2017,
+      "venue": "arXiv:1706.03762",
+      "url": "https://arxiv.org/abs/1706.03762",
+      "verified": "Author preprint record inspected; original submission June 2017, current version revised August 2023.",
+      "support_ru": "Scaled dot-product attention, разделение на головы и соединение их выходов.",
+      "limits_ru": "Исходная задача статьи — обработка последовательностей. Ее результаты не подтверждают качество ценового прогноза и не превращают attention weights в причинные объяснения."
+    },
+    {
+      "key": "residual_2015",
+      "suggested_new_source_id": 16,
+      "title": "Deep Residual Learning for Image Recognition",
+      "authors": [
+        "Kaiming He",
+        "Xiangyu Zhang",
+        "Shaoqing Ren",
+        "Jian Sun"
+      ],
+      "year": 2015,
+      "venue": "arXiv:1512.03385",
+      "url": "https://arxiv.org/abs/1512.03385",
+      "verified": "Author preprint inspected. CVPR publisher URL returned 403 in this audit, so this record explicitly cites the 2015 preprint.",
+      "support_ru": "Остаточное представление блока h+F(h). Для табличной адаптации дополнительно использовать Gorishniy et al. 2021.",
+      "limits_ru": "Изображения и глубокие сверточные сети из статьи не являются экспериментом на квартирах Астаны. Наш residual MLP с LayerNorm/GELU не объявляется точной копией ResNet."
+    },
+    {
+      "key": "adamw_2019",
+      "suggested_new_source_id": 17,
+      "title": "Decoupled Weight Decay Regularization",
+      "authors": [
+        "Ilya Loshchilov",
+        "Frank Hutter"
+      ],
+      "year": 2019,
+      "venue": "ICLR 2019; arXiv:1711.05101, version 3",
+      "url": "https://arxiv.org/abs/1711.05101",
+      "verified": "Author preprint explicitly identifies ICLR 2019 publication; original preprint 2017. OpenReview currently requested browser verification and was not bypassed.",
+      "support_ru": "AdamW отделяет затухание весов от адаптивного градиентного шага; это не обычный Adam с добавлением L2 к градиенту.",
+      "limits_ru": "Выбранные здесь learning rate и decay — настройки заранее заданного протокола, не оптимальные значения, доказанные статьей."
+    },
+    {
+      "key": "gelu_2016",
+      "suggested_new_source_id": 18,
+      "title": "Gaussian Error Linear Units (GELUs)",
+      "authors": [
+        "Dan Hendrycks",
+        "Kevin Gimpel"
+      ],
+      "year": 2016,
+      "venue": "arXiv:1606.08415",
+      "url": "https://arxiv.org/abs/1606.08415",
+      "verified": "Author preprint record inspected; original 2016 submission and 2023 revised version distinguished.",
+      "support_ru": "GELU(x)=x*Phi(x), где Phi — функция распределения стандартного нормального закона.",
+      "limits_ru": "Не утверждать, что замена ReLU на GELU сама по себе гарантирует улучшение на этом наборе."
+    },
+    {
+      "key": "layernorm_2016",
+      "suggested_new_source_id": 19,
+      "title": "Layer Normalization",
+      "authors": [
+        "Jimmy Lei Ba",
+        "Jamie Ryan Kiros",
+        "Geoffrey E. Hinton"
+      ],
+      "year": 2016,
+      "venue": "arXiv:1607.06450",
+      "url": "https://arxiv.org/abs/1607.06450",
+      "verified": "Author preprint inspected.",
+      "support_ru": "Нормирование представления внутри отдельного объекта, без вычисления статистик по другим объектам пакета.",
+      "limits_ru": "В реализации LayerNorm применяется к последнему измерению d_token или ширине residual MLP. Не путать с train-only стандартованием исходных признаков."
+    },
+    {
+      "key": "dale_2023",
+      "existing_source_id": 1,
+      "title": "DALE: Differential Accumulated Local Effects for efficient and accurate global explanations",
+      "authors": [
+        "Vasilis Gkolemis",
+        "Theodore Dalamagas",
+        "Christos Diou"
+      ],
+      "year": 2023,
+      "venue": "Proceedings of Machine Learning Research 189, 375–390",
+      "url": "https://proceedings.mlr.press/v189/gkolemis23a.html",
+      "verified": "Publisher record and article previously verified; publisher page checked again for this design.",
+      "support_ru": "Глобальная оценка накопленного локального эффекта через первые производные дифференцируемого прогнозировщика.",
+      "limits_ru": "Для используемой DALE не требуется Hessian. Квантильные интервалы — адаптация реализации; сохраняются фактическая ширина интервала и эмпирическое центрирование. DALE не улучшает прогноз и не устанавливает причинность."
+    },
+    {
+      "key": "conformal_2021",
+      "existing_source_id": 13,
+      "title": "A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification",
+      "authors": [
+        "Anastasios N. Angelopoulos",
+        "Stephen Bates"
+      ],
+      "year": 2021,
+      "venue": "arXiv:2107.07511; version 6 revised 7 December 2022",
+      "url": "https://arxiv.org/abs/2107.07511",
+      "verified": "Author preprint record checked again; quantile/exchangeability derivation verified in the preceding audit.",
+      "support_ru": "Калибровка остаточного интервала после фиксации прогнозировщика.",
+      "limits_ru": "Условия обменности строк могут не выполняться при групповой выборке и зависимых объявлениях. Номинальные80% и фактическое покрытие различаются. Старое покрытие86,03% нельзя переносить на новую модель."
+    },
+    {
+      "key": "pytorch_2_10",
+      "existing_source_id": 10,
+      "title": "PyTorch 2.10 documentation: autograd, MultiheadAttention and AdamW",
+      "authors": [
+        "PyTorch contributors"
+      ],
+      "year": null,
+      "venue": "Official versioned API documentation",
+      "url": "https://docs.pytorch.org/docs/2.10/autograd.html",
+      "additional_urls": [
+        "https://docs.pytorch.org/docs/2.10/generated/torch.nn.MultiheadAttention.html",
+        "https://docs.pytorch.org/docs/2.10/generated/torch.optim.AdamW.html"
+      ],
+      "verified": "Official versioned pages inspected; existing runtime is torch2.10.0+cpu.",
+      "support_ru": "Автоматическое дифференцирование, форма batch_first и реализация AdamW.",
+      "limits_ru": "Документация подтверждает смысл API, но не качество обученной модели. Проверки градиентов и сериализации должны выполняться на фактическом checkpoint."
+    }
+  ],
+  "architecture_contract": {
+    "input": {
+      "encoded_columns": 23,
+      "numeric_features": 5,
+      "categorical_features": 3,
+      "category_sizes": [
+        7,
+        5,
+        6
+      ],
+      "feature_tokens": 8,
+      "cls_model_sequence_length": 9
+    },
+    "token_formulas": [
+      "z_j=(x_j-mu_j)/s_j",
+      "T_numeric_j=z_j*w_j+b_j",
+      "T_category_j=onehot_j@E_j+b_j"
+    ],
+    "token_requirements_ru": "Каждый исходный признак получает один обучаемый токен;18 dummy-столбцов не становятся18 отдельными признаками внимания. Нормировочные статистики и словари категорий берутся только изtrain. Токенизатор обучается совместно с сетью.",
+    "attention_formula": "Attention(Q,K,V)=softmax(QK^T/sqrt(d_head))*V; d_head=32/4=8",
+    "block_formulas": [
+      "U=T+Dropout(MHSA(LayerNorm(T)))",
+      "T_next=U+FFN(LayerNorm(U))",
+      "FFN(v)=Dropout(W2*Dropout(GELU(W1*v+b1))+b2)"
+    ],
+    "main_model": {
+      "family": "transformer3_cls",
+      "blocks": 3,
+      "d_token": 32,
+      "heads": 4,
+      "ffn_dim": 64,
+      "activation": "GELU",
+      "dropout": 0.1,
+      "pooling": "CLS",
+      "head": "Linear(LayerNorm(final_CLS))",
+      "parameter_count_inspected": 26753
+    },
+    "residual_model": {
+      "width": 96,
+      "blocks": 3,
+      "activation": "GELU",
+      "dropout": 0.1,
+      "normalization": "LayerNorm",
+      "parameter_count_inspected": 59041
+    },
+    "integrity_requirements": [
+      "Attention operates over tokens within one apartment; never across apartment rows. PyTorch MultiheadAttention must use batch_first=True for tensors shaped[B,tokens,d].",
+      "LayerNorm operates over the final representation axis. Predictions and gradients for a row must be independent of its batch companions and order at evaluation.",
+      "Inference and DALE use model.eval(); dropout is disabled, gradients remain enabled for DALE.",
+      "No attention-weight plot may be labelled causal feature importance or substituted for DALE.",
+      "Describe the implementation as FT-Transformer-inspired. It retains pre-normalization in the first block, usesGELU and a LayerNorm-linear head; these are declared deviations from the article."
+    ]
+  },
+  "experiment_protocol": {
+    "status_note": "Agreed design received from root/model agent before full training; executable protocol must be serialized and hashed before the full30-run experiment.",
+    "dataset": "Unchanged3574 sanitized March2026 Astana archived asking-price rows; KZT; not verified transactions or current market prices.",
+    "data_sha256": "2d571de1b29c60efd16e5fcfc22e9befe8b862176ea819d777b670450d29757c",
+    "split": {
+      "source": "Existing artifacts/split_indices.json; load exact indices, do not redraw for each seed",
+      "train_rows": 2143,
+      "validation_rows": 535,
+      "calibration_rows": 359,
+      "test_rows": 537,
+      "train_groups": 2140,
+      "validation_groups": 535,
+      "calibration_groups": 357,
+      "test_groups": 536
+    },
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "families": [
+      {
+        "name": "original_mlp",
+        "architecture": "23-128-64-32-1 ReLU",
+        "optimizer": "Adam",
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "patience": 25,
+        "purpose": "Exact old model/training recipe repeated over five seeds; archived old checkpoint remains separately identified."
+      },
+      {
+        "name": "residual_mlp",
+        "architecture": "width96,3 residual blocks,GELU,dropout0.1",
+        "optimizer": "AdamW",
+        "learning_rate": 0.001,
+        "weight_decay": 0.001,
+        "patience": 35,
+        "purpose": "Residual tabular neural baseline; family comparison includes training-recipe differences."
+      },
+      {
+        "name": "transformer3_cls",
+        "blocks": 3,
+        "pooling": "CLS",
+        "attention": true,
+        "optimizer": "AdamW",
+        "learning_rate": 0.0003,
+        "weight_decay": 0.001,
+        "patience": 35,
+        "purpose": "Predeclared primary deployed family."
+      },
+      {
+        "name": "transformer1_cls",
+        "blocks": 1,
+        "pooling": "CLS",
+        "attention": true,
+        "optimizer": "AdamW",
+        "learning_rate": 0.0003,
+        "weight_decay": 0.001,
+        "patience": 35,
+        "purpose": "Depth ablation; other transformer settings unchanged, parameter count differs."
+      },
+      {
+        "name": "transformer3_mean_attention",
+        "blocks": 3,
+        "pooling": "mean8featuretokens,noCLS",
+        "attention": true,
+        "optimizer": "AdamW",
+        "learning_rate": 0.0003,
+        "weight_decay": 0.001,
+        "patience": 35,
+        "parameter_count_inspected": 26721,
+        "purpose": "Matched pooling control for attention removal."
+      },
+      {
+        "name": "transformer3_mean_noattention",
+        "blocks": 3,
+        "pooling": "mean8featuretokens,noCLS",
+        "attention": false,
+        "optimizer": "AdamW",
+        "learning_rate": 0.0003,
+        "weight_decay": 0.001,
+        "patience": 35,
+        "parameter_count_inspected": 13857,
+        "purpose": "Remove self-attention while retaining tokenizer,FFN,pooling,head and training recipe."
+      }
+    ],
+    "planned_training_runs": 30,
+    "common_training": {
+      "max_epochs": 300,
+      "batch_size": 128,
+      "loss": "MSE of train-standardized log1p(KZT)",
+      "checkpoint_selection": "Smallest validation standardized-log MSE with minimum improvement1e-6",
+      "min_delta": 1e-06,
+      "scheduler": null,
+      "gradient_clipping": null,
+      "weight_decay_parameter_groups": "One group: all trainable parameters, including biases,LayerNorm and tokenizer. This differs from paper defaults.",
+      "gradient_norm_logging": "Before optimizer step; logging does not mean clipping."
+    },
+    "deployment_rule": {
+      "family": "transformer3_cls",
+      "selection": "Among its five best-epoch checkpoints choose the smallest validation standardized-log MSE; break exact ties by lower seed.",
+      "ensemble": false,
+      "other_family_metrics_affect_selection": false,
+      "test_metrics_affect_selection": false,
+      "note": "Choosing a fixed research family does not establish that it has the best test MAE or RMSE among all baselines."
+    },
+    "calibration_rule": "After the chosen checkpoint is frozen, use359 calibration absolute KZT residuals; rankceil((359+1)*0.8)=288. Recompute radius and empirical test coverage for this specific new checkpoint. Do not reuse old MLP radius or coverage.",
+    "reporting": [
+      "Report every completed run, seed, actual epochs,best epoch,parameter count,training time and train/validation curves; report failed/nonfinite runs explicitly rather than silently replacing their seeds.",
+      "For each family show all five testMAE/RMSE/R2 values and arithmetic mean plus sample standard deviation(ddof=1). These describe initialization/minibatch-order variation on one fixed split, not cross-validation or a confidence interval for future-market accuracy.",
+      "Report the validation-selected primary checkpoint separately from family mean±SD. Never present the best test seed as the deployed model unless it happened to be selected by the predeclared validation rule, and then retain the rule as the explanation.",
+      "Retain median,Ridge,HGB and archived MLP results on the identical test rows. Differences between general neural families are joint architecture/optimizer/regularization comparisons, not pure causal effects of architecture.",
+      "Attention-removal and depth contrasts are controlled within transformer recipes but are not parameter-count matched. Report this capacity difference.",
+      "No-self-attention with mean pooling and finalLayerNorm is not necessarily a strictly additive function of raw features. Call it no-self-attention, not no-interactions."
+    ],
+    "test_reuse_disclosure": "The old537-row test was already inspected during previous Baspana work. This extension must not claim a new blind test. Freezing the new protocol limits further adaptation, but it does not restore the original holdout's untouched status. A fresh dated external/temporal sample is still required for prospective confirmation.",
+    "prohibited_shortcuts": [
+      "Redrawing splits to improve results",
+      "Adding filters after observing test residuals",
+      "Selecting seed or architecture by test metrics",
+      "Using calibration residuals to select the model",
+      "Treating five random starts as five independent data samples",
+      "Promising a teacher grade or a fabricated accuracy/antiplagiarism percentage"
+    ]
+  },
+  "ablation_review": {
+    "invalid_design_rejected": "Disabling all attention while reading only a learned CLS token isolates the output from features. Such a model is a constant predictor and is not an informative no-attention comparison.",
+    "accepted_design": "Use two otherwise matched mean-pooling models, both with eight feature tokens and noCLS: attention3 versus noattention3. Keep the mainCLS3 model and itsCLS1 depth ablation separately.",
+    "interpretation": "Ablations test specific implementation components under this fixed recipe. A positive or negative difference on one reused split cannot establish a universal benefit of attention or depth."
+  },
+  "dale_contract": {
+    "reference": "All2143 training rows only; same training quantile edges and empirical-center definition as the existing system.",
+    "derivative_order": 1,
+    "hessian_required": false,
+    "full_chain": "raw numeric x -> train standardization z -> learned tokens -> attention/residual/FFN -> scalar standardized log prediction a -> expm1(mu_log+s_log*a)",
+    "derivative_formula": "d(yhat)/d(x_j)=(yhat+1)*s_log/s_j*d(a)/d(z_j)",
+    "nonuniform_integration": "A(b_k)-A(b_(k-1))=(b_k-b_(k-1))*mean(df/dx_j in bin k)",
+    "centering": "g(x_j)=A(x_j)-(1/n_train)*sum_i A(x_ij), with piecewise-linear interpolation within bins.",
+    "requirements": [
+      "Use gradients of the actual deployed checkpoint in originalKZT, not gradients of the log output, token embeddings, attention scores or the old MLP.",
+      "Do not detach/cast numeric inputs through NumPy inside the differentiable forward chain; categorical one-hot values are fixed for numeric partial derivatives.",
+      "For batched autograd, grad(sum(predictions),raw) is valid because each output depends only on its own row. Test that independence explicitly.",
+      "Use eval mode,float64 for the independent derivative check, and no no_grad context around the autograd path.",
+      "Check central finite differences for all five numeric inputs at several observed training rows using an internal continuous-input evaluation path; public integer validation should remain strict.",
+      "Use two finite-difference step scales, for example1e-4*s_j and5e-5*s_j. Check both absolute and scale-aware errors. Tiny absolute derivatives need an absolute tolerance; do not divide blindly by zero.",
+      "Repeat derivative and checkpoint-load equivalence checks after training. A random-initialization smoke test alone does not verify the final trained checkpoint.",
+      "Explain ordinal derivatives as continuous-network sensitivities. Empty bins remain unsupported rather than filled with invented zero gradients; within-bin gradientSD is not a predictive interval."
+    ]
+  },
+  "independent_pretraining_smoke": {
+    "status": "EXECUTED_PASS_FOR_RANDOM_INITIALIZATION_ONLY",
+    "executed_on": "2026-11-25",
+    "method": "Read-only Python -B calculation: existing train preprocessor and three fixed training rows at positions0,100,1000; freshly initialized networks with torch seed123; CPU2threads,float64,eval; no fitting. Autograd KZT gradients compared with central finite differences at both scales. Whole-batch predictions compared with concatenated smaller batches.",
+    "exit_code": 0,
+    "models": [
+      {
+        "name": "transformer3_cls",
+        "parameters": 26753,
+        "all_five_numeric_gradients_finite_and_nonzero": true,
+        "batch_output_max_abs_difference_kzt": 0.0,
+        "fd_scale_1e_4_max_abs_error": 0.00637573329731822,
+        "fd_scale_1e_4_max_scaled_error": 1.8040399088744012e-07,
+        "fd_scale_5e_5_max_abs_error": 0.000956033356487751,
+        "fd_scale_5e_5_max_scaled_error": 4.2704184129758065e-08
+      },
+      {
+        "name": "transformer3_mean_attention",
+        "parameters": 26721,
+        "all_five_numeric_gradients_finite_and_nonzero": true,
+        "batch_output_max_abs_difference_kzt": 0.0,
+        "fd_scale_1e_4_max_abs_error": 0.034898468758910894,
+        "fd_scale_1e_4_max_scaled_error": 3.6305627616982046e-08,
+        "fd_scale_5e_5_max_abs_error": 0.008164110593497753,
+        "fd_scale_5e_5_max_scaled_error": 9.011583409836175e-09
+      },
+      {
+        "name": "transformer3_mean_noattention",
+        "parameters": 13857,
+        "all_five_numeric_gradients_finite_and_nonzero": true,
+        "batch_output_max_abs_difference_kzt": 0.0,
+        "fd_scale_1e_4_max_abs_error": 0.022877225186675787,
+        "fd_scale_1e_4_max_scaled_error": 1.8749478989684937e-08,
+        "fd_scale_5e_5_max_abs_error": 0.005650222534313798,
+        "fd_scale_5e_5_max_scaled_error": 4.5788258952512636e-09
+      },
+      {
+        "name": "residual_mlp",
+        "parameters": 59041,
+        "all_five_numeric_gradients_finite_and_nonzero": true,
+        "batch_output_max_abs_difference_kzt": 0.0,
+        "fd_scale_1e_4_max_abs_error": 0.01280154287815094,
+        "fd_scale_1e_4_max_scaled_error": 9.968367150390468e-09,
+        "fd_scale_5e_5_max_abs_error": 0.003233242779970169,
+        "fd_scale_5e_5_max_scaled_error": 1.3264826490276657e-09
+      }
+    ],
+    "scaled_error_definition": "abs(finite_difference-autograd)/(1+abs(autograd))",
+    "not_tested_yet": [
+      "Final trained checkpoint gradients",
+      "Full30-run training result",
+      "Final calibration coverage",
+      "Final deployed web integration",
+      "Prospective external data"
+    ]
+  },
+  "kazakh_phrasing_for_report": {
+    "architecture": "Жұмыста FT-Transformer идеясына сүйенген ықшам желі зерттеледі. Бес сандық және үш санаттық белгі сегіз үйретілетін токенге түрленеді. Өзіндік назар тетігі бір пәтердің белгілері арасында ақпарат алмасады; басқа пәтерлер бір тізбекке біріктірілмейді.",
+    "adaptation": "Бұл бастапқы мақаланың дәл көшірмесі емес. Жобада токен өлшемі 32, назар басының саны 4, үш блок және GELU белсендіруі таңдалған. Нормалау мен шығыс қабатының айырмашылықтары іске асыру сипаттамасында ашық көрсетіледі.",
+    "deep_learning_merit": "Зерттеудің мазмұны қабат санын арттырумен шектелмейді: белгі ұсынуын үйрету, қалдық байланыстар, назар тетігі, оңтайландыру және олардың абляциялық салыстыруы бір есептеу құбырында қарастырылады.",
+    "ablation": "Назар тетігін тексеру үшін екі модель де сегіз токенді орташа алу арқылы біріктіреді. Бірінде өзіндік назар бар, екіншісінде ол алынып тасталған. Параметр саны бірдей емес, сондықтан айырма тек бірдей есептеу сыйымдылығындағы салыстыру деп түсіндірілмейді.",
+    "selection": "Қосымшаға енгізілетін негізгі модель алдын ала үш блокты CLS нұсқасы ретінде белгіленді. Оның бес іске қосылуының ішінен валидациялық стандартталған логарифмдік MSE ең аз болған салмақтар таңдалады. Тест көрсеткіштері бұл таңдауға қатыспайды.",
+    "seeds": "Әр конфигурация бес кездейсоқ бастапқы күймен орындалады. Орташа мән мен таңдама стандартты ауытқуы бір тұрақты бөлінудегі үйрету өзгергіштігін сипаттайды; олар кросс-валидация нәтижесі немесе болашақ нарық қатесінің сенімділік аралығы емес.",
+    "old_test": "Қолданылған тест бөлігі жобаның алдыңғы нұсқасында талданған. Сондықтан бұл тәжірибе жаңа соқыр тексеру ретінде ұсынылмайды. Алдын ала бекітілген хаттама қосымша бейімдеуді шектейді, ал уақыт бойынша тәуелсіз растау үшін жаңа дерек қажет.",
+    "family_comparison": "MLP, қалдық MLP және Transformer үшін үйрету тәртіптері толық бірдей емес. Олардың нәтижесі архитектура мен оңтайландыру конфигурациясының бірлескен салыстыруы ретінде беріледі. Назар мен тереңдік абляцияларында қалған Transformer тәртібі бірдей сақталады.",
+    "dale": "DALE жаңа таңдалған желінің бастапқы белгі мен теңге шкаласындағы бірінші туындыларынан есептеледі. Туынды тізбегіне стандарттау, токенизатор, назар блоктары және логарифмнен кері түрлендіру кіреді. Бұл есепке екінші туынды немесеГессе матрицасы қажет емес.",
+    "uncertainty": "Калибрлеу жаңа модель таңдалғаннан кейін бөлек 359 бақылаумен орындалады. Алдыңғы MLP үшін алынған 86,03% қамту жаңа Transformer нәтижесіне көшірілмейді; оның қамтуы қайта өлшенеді.",
+    "honest_conclusion": "Терең архитектураның күрделілігі оның базалық әдістерден міндетті түрде жақсы болатынын білдірмейді. Қорытындыда барлық конфигурацияның нақты метрикалары, есептеу шығыны және зерттеу шектеулері бірге көрсетіледі."
+  },
+  "final_audit_gate": [
+    "Verify frozen protocol and data/split hashes precede the recorded full runs; compare actual settings and number of completed runs against the contract.",
+    "Check all selected epochs and primary seed choice directly against validation histories, including deterministic tie-breaks.",
+    "Recompute all metrics and sampleSD from row-level predictions; do not copy summary values without checking.",
+    "Recompute selected checkpoint calibration rank/radius, empirical coverage and mean width; retain group-exchangeability caveat.",
+    "Load the exact deployed checkpoint; independently compare all-five-input KZT gradients with finite differences and reconstruct train DALE integration/centering.",
+    "Verify notebook, UI, report and manuscript identify the same selected model and do not present the archived model's metrics as new results.",
+    "Preserve immutable old valuations and their model/source provenance; changing the default model must not rewrite history."
+  ],
+  "pretraining_code_review": {
+    "status": "PASS_READY_FOR_FROZEN_MAIN_TRAINING",
+    "reviewed_on": "2026-11-25",
+    "files": [
+      "webapp/ml/deep_train.py",
+      "webapp/ml/deep_models.py"
+    ],
+    "checks": [
+      "train-only numeric and log-target statistics and category vocabularies",
+      "calibration/test numeric fields skipped by trainer",
+      "exact saved row/group split validated and hash-bound",
+      "predeclared primary-family seed selected by validation only",
+      "torch and DataLoader RNG plus AdamW optimizer state restored at epoch boundaries",
+      "completed history/checkpoint hashes verified on resume"
+    ],
+    "found_and_fixed_before_freeze": "Terminal-epoch interruption between last.pt and history.csv could leave stale CSV; finalization now reconstructs history and best.pt from the committed state, and completed resume verifies both hashes.",
+    "independent_test_command": "python -B -X utf8 -m unittest ml.tests.test_deep_models -v",
+    "test_result": {
+      "run": 15,
+      "passed": 15,
+      "failed": 0,
+      "unittest_seconds": 0.939,
+      "tool_wall_seconds": 6.3766898
+    },
+    "protocol_hash": "228745ff1218cc93ce464ce12393acd6950bceef5678589b8c7b7f60a7591685",
+    "future_audit_script": "audit_deep_results.py",
+    "future_audit_status": "Syntax checked only; not executed against final artifacts. Await parent results-ready message."
+  },
+  "supplemental_cv": {
+    "status": "IMPLEMENTED_TESTED_PROTOCOL_FROZEN_NOT_TRAINED",
+    "protocol_path": "webapp/artifacts_deep_20261125/cross_validation/protocol.json",
+    "protocol_hash": "0a8ad54c4efb5f1e7eb57257d3bb90b6fb396dca86740b97f4c81abbd697e1f1",
+    "pool_rows": 2678,
+    "pool_groups": 2675,
+    "outer_evaluation_rows": [
+      893,
+      893,
+      892
+    ],
+    "outer_evaluation_groups": [
+      892,
+      892,
+      891
+    ],
+    "inner_train_rows": [
+      1428,
+      1428,
+      1429
+    ],
+    "inner_validation_rows": [
+      357,
+      357,
+      357
+    ],
+    "inner_group_seeds": [
+      100,
+      101,
+      102
+    ],
+    "planned_neural_runs": 27,
+    "planned_hgb_runs": 3,
+    "test_command": "python -B -X utf8 -m unittest ml.tests.test_deep_cv -v",
+    "tests": {
+      "run": 8,
+      "passed": 8,
+      "failed": 0,
+      "unittest_seconds": 4.951
+    },
+    "plan_command": "python -B -X utf8 -m ml.deep_cv --plan",
+    "plan_exit_code": 0,
+    "training_started": false,
+    "result_contract": "results.json summary means and sampleSD across3 outer-fold averages after averaging neural seeds within each fold; pooledOOF reported separately",
+    "limitations": "Nested inner validation selects epochs only; no new hyperparameter search, no deployment selection, no original calibration/test numeric fields."
+  }
+}

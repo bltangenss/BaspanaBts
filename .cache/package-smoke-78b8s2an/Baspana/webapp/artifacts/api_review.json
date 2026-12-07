@@ -1,0 +1,85 @@
+{
+  "scope": "Focused independent review of the local single-user prediction/save/export workflow; not a production penetration test",
+  "review_date_local": "2026-11-21",
+  "reviewed_source_sha256": {
+    "server.py": "7efaa35df6db374efcb77f4d7b1f14ce8d6a5724e0a905a88a8ccf2106748c11",
+    "run.py": "294b44aafbeda1242a810dbdb8db1612b999aa6c4b7b3dce719eac4160d2ff33"
+  },
+  "findings": [
+    {
+      "id": "mixed_model_bundle",
+      "priority": "P2",
+      "status": "resolved",
+      "original_evidence": "Runtime accepted a mocked external metadata model_id that differed from the verified checkpoint model_id; no files were modified",
+      "resolution": "verify_bundle compares complete checkpoint metadata and source metadata, model IDs, research objects, dataset checksum and six artifact checksums",
+      "closure_verification": "Repeated the same isolated mocked-reader scenario; startup now raises RuntimeError mentioning checkpoint"
+    },
+    {
+      "id": "browser_opens_unrelated_service",
+      "priority": "P2",
+      "status": "resolved",
+      "original_evidence": "Launcher polled any HTTP 200 from the target port before its own uvicorn instance had bound the port",
+      "resolution": "Launcher now waits on its own uvicorn.Server.started and stops on should_exit",
+      "closure_verification": "Executed run.py with mocked Server/Thread/browser: own failed startup opened zero pages; own started server opened exactly one page; no real browser or network was invoked"
+    }
+  ],
+  "unresolved_server_findings": [],
+  "executed_isolated_checks": [
+    {
+      "check": "Concurrent same idempotency key with different valid payloads",
+      "result": "PASS: one HTTP200, one HTTP409, exactly one persisted prediction"
+    },
+    {
+      "check": "Concurrent save of one prediction with different titles",
+      "result": "PASS: one HTTP200, one HTTP409; winning saved title retained"
+    },
+    {
+      "check": "Foreign Origin and cross-site Fetch Metadata on history reads",
+      "result": "PASS: HTTP403 for both"
+    },
+    {
+      "check": "Foreign Host",
+      "result": "PASS: HTTP400"
+    },
+    {
+      "check": "Idempotent retry after application restart",
+      "result": "PASS: original ID returned while model inference was patched to fail if called"
+    },
+    {
+      "check": "Saved export after restart",
+      "result": "PASS: exported prediction numbers match the original persisted prediction"
+    },
+    {
+      "check": "Mixed checkpoint/metadata after fix",
+      "result": "PASS: startup refused the mismatch"
+    },
+    {
+      "check": "Launcher ownership of readiness",
+      "result": "PASS: mocked failed own instance does not open a page; started own instance does"
+    }
+  ],
+  "execution_environment": "FastAPI TestClient, TemporaryDirectory SQLite, in-memory mocks; operational databases and source artifacts unchanged",
+  "reviewed_boundaries": [
+    "Prediction schema and finite inputs",
+    "Atomic idempotency conflict handling",
+    "First-save title conflict handling",
+    "Database connections and transaction lifetime",
+    "Stored JSON export",
+    "Loopback Origin/CSRF/Host boundaries",
+    "Startup artifact coherence",
+    "Launcher process readiness"
+  ],
+  "data_preparation_followup": {
+    "owner": "data research agent",
+    "status_at_review": "Raw-to-sanitized script was not yet present in delivered webapp/data; author was asked to add it without changing the frozen CSV or metadata",
+    "separate_from_resolved_server_findings": true,
+    "resolution": "Resolved by data/prepare_data.py; full byte-for-byte reconstruction verified in data_preparation_verification.json"
+  },
+  "not_tested": [
+    "Production deployment",
+    "Multi-user authorization",
+    "Adversarial local operating-system processes",
+    "Concurrent file replacement during application startup"
+  ],
+  "secrets_in_report": false
+}

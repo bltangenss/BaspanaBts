@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-11-25T06:19:04.110346+00:00",
+  "question": "Осы ұқсас пәтерлерді қысқаша салыстыр. Тек берілген сипаттамалар мен хабарландыру бағасын пайдалан.",
+  "features": {
+    "area_m2": 65,
+    "rooms": 2,
+    "floor": 4,
+    "total_floors": 9
+  },
+  "sources": [
+    {
+      "id": "B-2f4341596421e305",
+      "title": "Бішкек аналогы · 2f4341596421e305",
+      "text": "Мұрағат хабарландыруы: 64 м², 2 бөлме, 9 қабатты үйдің 4-қабаты. Ұсыныс бағасы 105000 USD. Нысан тек train бөлігінен. Бұл расталған мәміле немесе жаңа бағалау емес.",
+      "source_type": "train_listing",
+      "source_ref": "webapp/data/photo_bishkek/records.json#id=2f4341596421e305",
+      "market": "bishkek",
+      "language": "kk",
+      "topic": "analogs",
+      "source_url": null
+    },
+    {
+      "id": "B-84a96882487dea61",
+      "title": "Бішкек аналогы · 84a96882487dea61",
+      "text": "Мұрағат хабарландыруы: 68 м², 2 бөлме, 9 қабатты үйдің 4-қабаты. Ұсыныс бағасы 95000 USD. Нысан тек train бөлігінен. Бұл расталған мәміле немесе жаңа бағалау емес.",
+      "source_type": "train_listing",
+      "source_ref": "webapp/data/photo_bishkek/records.json#id=84a96882487dea61",
+      "market": "bishkek",
+      "language": "kk",
+      "topic": "analogs",
+      "source_url": null
+    },
+    {
+      "id": "B-4ef4481251d0ca38",
+      "title": "Бішкек аналогы · 4ef4481251d0ca38",
+      "text": "Мұрағат хабарландыруы: 70 м², 2 бөлме, 9 қабатты үйдің 4-қабаты. Ұсыныс бағасы 90480 USD. Нысан тек train бөлігінен. Бұл расталған мәміле немесе жаңа бағалау емес.",
+      "source_type": "train_listing",
+      "source_ref": "webapp/data/photo_bishkek/records.json#id=4ef4481251d0ca38",
+      "market": "bishkek",
+      "language": "kk",
+      "topic": "analogs",
+      "source_url": null
+    }
+  ],
+  "output_token_cap": 512,
+  "qa_output_token_cap_unchanged": 256,
+  "response": {
+    "text": "Мұрағат хабарландыруы: 64 м², 2 бөлме, 9 қабатты үйдің 4-қабаты. [B-2f4341596421e305]\n\nМұрағат хабарландыруы: 68 м², 2 бөлме, 9 қабатты үйдің 4-қабаты. [B-84a96882487dea61]\n\nМұрағат хабарландыруы: 70 м², 2 бөлме, 9 қабатты үйдің 4-қабаты. [B-4ef4481251d0ca38]",
+    "model": "Qwen3-1.7B-Q8_0",
+    "elapsed_ms": 18425,
+    "usage": {
+      "completion_tokens": 275,
+      "prompt_tokens": 584,
+      "total_tokens": 859,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "local": true,
+    "generated": true,
+    "backend": "llama.cpp / Vulkan",
+    "sources_provided": [
+      "B-2f4341596421e305",
+      "B-84a96882487dea61",
+      "B-4ef4481251d0ca38"
+    ],
+    "style": "extractive",
+    "selected_excerpts": [
+      "Мұрағат хабарландыруы: 64 м², 2 бөлме, 9 қабатты үйдің 4-қабаты. [B-2f4341596421e305]",
+      "Мұрағат хабарландыруы: 68 м², 2 бөлме, 9 қабатты үйдің 4-қабаты. [B-84a96882487dea61]",
+      "Мұрағат хабарландыруы: 70 м², 2 бөлме, 9 қабатты үйдің 4-қабаты. [B-4ef4481251d0ca38]"
+    ],
+    "raw_generation": "{\n  \"selections\": {\n    \"B-2f4341596421e305\": \"Мұрағат хабарландыруы: 64 м², 2 бөлме, 9 қабатты үйдің 4-қабаты. [B-2f4341596421e305]\",\n    \"B-84a96882487dea61\": \"Мұрағат хабарландыруы: 68 м², 2 бөлме, 9 қабатты үйдің 4-қабаты. [B-84a96882487dea61]\",\n    \"B-4ef4481251d0ca38\": \"Мұрағат хабарландыруы: 70 м², 2 бөлме, 9 қабатты үйдің 4-қабаты. [B-4ef4481251d0ca38]\"\n  }\n}",
+    "all_analog_sources_represented": true,
+    "constraint": "JSON-schema enum of complete source sentences; exact membership verified"
+  },
+  "all_three_sources_represented": true,
+  "api_validation": {
+    "valid": true,
+    "reason": null
+  },
+  "engine_closed": true,
+  "generator_source_sha256": "e847a1ca15616b3c6becf9a7b79c2a6650f14a7334554c119e873ef2cc9aa88b",
+  "manual_review": {
+    "status": "PASS",
+    "note": "Three verbatim Kazakh listing excerpts preserve areas64,68,70m²,2rooms and floor4of9; each canonical citation matches its corresponding retrieved train source. The model selected attributes. Prices remain displayed in the source cards."
+  }
+}

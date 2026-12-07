@@ -1,0 +1,101 @@
+{
+  "started_at": "2026-11-21T12:17:12.996Z",
+  "base_url": "http://127.0.0.1:8766",
+  "database": "C:\\Users\\ASUS\\Desktop\\Diplomwork\\docs\\coursework\\real-estate-dale-20261121\\webapp\\.cache\\browser-2026-11-21T12-17-12-993Z\\e2e.sqlite",
+  "data": "REAL public Astana asking-price dataset; no synthetic replacement",
+  "tests": [
+    {
+      "name": "Kazakh default, real metadata and empty history",
+      "status": "PASS",
+      "duration_ms": 930
+    },
+    {
+      "name": "Russian toggle preserves form and persists on reload",
+      "status": "PASS",
+      "duration_ms": 206
+    },
+    {
+      "name": "estimate uses the real neural model and calibrated interval",
+      "status": "PASS",
+      "duration_ms": 544
+    },
+    {
+      "name": "prediction lost-response retry is idempotent",
+      "status": "PASS",
+      "duration_ms": 276
+    },
+    {
+      "name": "save lost-response retry and immutable history",
+      "status": "PASS",
+      "duration_ms": 1294
+    },
+    {
+      "name": "catalog pagination, actual filters and detail-to-form",
+      "status": "PASS",
+      "duration_ms": 745
+    },
+    {
+      "name": "outside-training input has no invented interval",
+      "status": "PASS",
+      "duration_ms": 419
+    },
+    {
+      "name": "invalid floors are refused safely",
+      "status": "PASS",
+      "duration_ms": 141
+    },
+    {
+      "name": "research shows actual metrics, DALE and support counts",
+      "status": "PASS",
+      "duration_ms": 367
+    },
+    {
+      "name": "catalog filters expose an honest empty state",
+      "status": "PASS",
+      "duration_ms": 120
+    },
+    {
+      "name": "catalog request failure is recoverable",
+      "status": "PASS",
+      "duration_ms": 149
+    },
+    {
+      "name": "responsive 390px, keyboard drawer and language switch",
+      "status": "PASS",
+      "duration_ms": 2543
+    },
+    {
+      "name": "no unexpected browser console or runtime errors",
+      "status": "PASS",
+      "duration_ms": 3
+    }
+  ],
+  "page_errors": [],
+  "unexpected_console_errors": [],
+  "expected_console_errors": [
+    {
+      "test": "prediction lost-response retry is idempotent",
+      "message": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "test": "save lost-response retry and immutable history",
+      "message": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "test": "invalid floors are refused safely",
+      "message": "Failed to load resource: the server responded with a status of 422 (Unprocessable Content)"
+    },
+    {
+      "test": "catalog request failure is recoverable",
+      "message": "Failed to load resource: net::ERR_FAILED"
+    }
+  ],
+  "dataset_count": 3574,
+  "model_version": "astana-mlp-1c393c73692a5b4a",
+  "status": "PASS",
+  "completed_at": "2026-11-21T12:17:26.211Z",
+  "summary": {
+    "passed": 13,
+    "failed": 0
+  }
+}

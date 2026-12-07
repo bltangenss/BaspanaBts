@@ -1,0 +1,42 @@
+[
+  {
+    "file": "01_apartment.jpg",
+    "id": "5b82f7d865852e4d",
+    "area_m2": 36.0,
+    "rooms": 1.0,
+    "floor": 2.0,
+    "total_floors": 5.0,
+    "split": "test",
+    "image_sha256": "96016f7df1de869bd8d84cccfb049c470a3bccefdb7b1190a467b51e956a47b8"
+  },
+  {
+    "file": "02_apartment.jpg",
+    "id": "252c8c41b21088a3",
+    "area_m2": 72.57,
+    "rooms": 2.0,
+    "floor": 11.0,
+    "total_floors": 12.0,
+    "split": "test",
+    "image_sha256": "a4de258df69eca9e13dc9e8e3ff314674087ed6a79442af8ce1e21a241ecff36"
+  },
+  {
+    "file": "03_apartment.jpg",
+    "id": "cfcc0e874b623098",
+    "area_m2": 94.0,
+    "rooms": 3.0,
+    "floor": 7.0,
+    "total_floors": 12.0,
+    "split": "test",
+    "image_sha256": "9c232d088547cd0a2dd5faa00018251b3c120c80171e51ef074b94e7d0ad686e"
+  },
+  {
+    "file": "04_apartment.jpg",
+    "id": "95e35c8ba50f6353",
+    "area_m2": 146.0,
+    "rooms": 4.0,
+    "floor": 8.0,
+    "total_floors": 18.0,
+    "split": "test",
+    "image_sha256": "afd0c7f214978dc6cf78ffaa371458942c2615c1d7b3a3fdd7179b4ba5a95f95"
+  }
+]

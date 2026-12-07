@@ -1,0 +1,16 @@
+{
+  "model_id": "bishkek-photo-935fa45f7974f9fa",
+  "artifact_sha256": {
+    "model.pt": "935fa45f7974f9fa92c08391d6a13157870aeb88851d5ede6e01ca67a7f38285",
+    "encoder.pt": "8833cab22e4776d95d567bc5a55e24cdb8a3ac1d47d4b376a915b66c3174b797",
+    "metadata.json": "108f4de896fd567a3b6a03dcd8576cdacc36cda33989b017d053295847a585f3",
+    "results.json": "88d07dd7ac58b2790d3eab1ecdaacac231d3f5cd1d5ed944b487c5efe58f04c8",
+    "examples/example-1.jpg": "85402576d7c441cff88c59705ac8ebc9708809023a89a825b88326af5a7ce98d",
+    "examples/example-2.jpg": "c0295d77b32ac5068101db8c3b3409b3753dfd5b47eedc92e90d2ba99e289c32"
+  },
+  "source_sha256": {
+    "photo_model.py": "00fb2451304a01f57b726d5fd4cb66ee49ff6c03df522bfccf59820d1b3af3bb",
+    "photo_train.py": "81d965072dddf230e646fbeaf3736a7e800200ce72c95292ff0cf31efa03ec74",
+    "photo_prepare.py": "a696e54b9f817c020c3a5bd7e3d72b6f754a10fa66ee9d5365d8334704f9cd5e"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "started_at_utc": "2026-11-25T06:05:28.724352+00:00",
+  "actual_retrieved_sources": true,
+  "cases": [
+    {
+      "question": "Как CNN использует фотографию квартиры?",
+      "language": "ru",
+      "market": "bishkek",
+      "source_ids": [
+        "K01"
+      ],
+      "source_text": [
+        "Фото-модель использует предварительно обученную MobileNetV3-Small (ImageNet). CNN заморожена: 927008 параметров. Она преобразует пиксели в 576 признаков. Обученная регрессионная сеть с 40225 параметрами объединяет их с площадью, комнатами, этажом и этажностью и выдаёт USD. Это transfer learning: ценовая часть обучена на парах фото/цена, вся CNN на квартирных ценах заново не обучалась."
+      ],
+      "response": {
+        "text": "Фото-модель использует предварительно обученную MobileNetV3-Small (ImageNet) для физического извлечения признаков, где CNN заморожена: 927008 параметров, преобразующих пиксели в 576 признаков. Обученная регрессионная сеть объединяет эти признаки с площадью, комнатами, этажом и этажностью, выдаёт цену в USD.  \n\n[К01]",
+        "model": "Qwen3-1.7B-Q8_0",
+        "elapsed_ms": 15943,
+        "usage": {
+          "completion_tokens": 118,
+          "prompt_tokens": 502,
+          "total_tokens": 620,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish_reason": "stop",
+        "local": true,
+        "generated": true,
+        "backend": "llama.cpp / Vulkan",
+        "sources_provided": [
+          "K01"
+        ]
+      },
+      "seconds": 15.944,
+      "citations_known_and_complete": false
+    },
+    {
+      "question": "CNN пәтердің суретін қалай қолданады?",
+      "language": "kk",
+      "market": "bishkek",
+      "source_ids": [
+        "K02"
+      ],
+      "source_text": [
+        "Фото-модельде ImageNet арқылы алдын ала үйретілген MobileNetV3-Small қолданылады. CNN-нің 927008 параметрі бекітілген. Ол сурет пиксельдерінен 576 белгі шығарады. 40225 параметрі бар регрессиялық желі кескін белгілерін аудан, бөлме саны, қабат және үй қабаттарымен біріктіріп, USD бағасын есептейді. Бұл transfer learning: бағалау басы фото–баға жұптарымен үйретілген; CNN түгелдей пәтер бағасымен қайта оқытылмаған."
+      ],
+      "response": {
+        "text": "CNN-нің сурет пиксельдерінен 576 белгі шығарады [K02]. CNN-нің 927008 параметрі бекітілген, бұл суреттің қалай қолданадысын анықтау үшін қажет [K02].",
+        "model": "Qwen3-1.7B-Q8_0",
+        "elapsed_ms": 2884,
+        "usage": {
+          "completion_tokens": 98,
+          "prompt_tokens": 631,
+          "total_tokens": 729,
+          "prompt_tokens_details": {
+            "cached_tokens": 210
+          }
+        },
+        "finish_reason": "stop",
+        "local": true,
+        "generated": true,
+        "backend": "llama.cpp / Vulkan",
+        "sources_provided": [
+          "K02"
+        ]
+      },
+      "seconds": 2.884,
+      "citations_known_and_complete": true
+    }
+  ],
+  "before": {
+    "installed": true,
+    "loaded": false,
+    "ready": true,
+    "model": "Qwen3-1.7B-Q8_0",
+    "backend": "llama.cpp / Vulkan",
+    "device": null,
+    "local": true,
+    "max_output_tokens": 256,
+    "status": "installed"
+  },
+  "loaded": {
+    "installed": true,
+    "loaded": true,
+    "ready": true,
+    "model": "Qwen3-1.7B-Q8_0",
+    "backend": "llama.cpp / Vulkan",
+    "device": "Vulkan0",
+    "local": true,
+    "max_output_tokens": 256,
+    "status": "loaded"
+  },
+  "after_close": {
+    "installed": true,
+    "loaded": false,
+    "ready": true,
+    "model": "Qwen3-1.7B-Q8_0",
+    "backend": "llama.cpp / Vulkan",
+    "device": null,
+    "local": true,
+    "max_output_tokens": 256,
+    "status": "installed"
+  },
+  "source_sha256": {
+    "rag_generation.py": "e05b8e5fa292a003b4b3d1fdd308bedc782f63928ba2864fc0c1c2bd332c3b3a",
+    "rag_setup.py": "de15cf23195f516a16196ba662663a5b5599f1b13b59abe96ce63dccda33473d"
+  },
+  "completed_at_utc": "2026-11-25T06:05:47.989981+00:00",
+  "limits": [
+    "Six development probes, not a held-out estimate of factuality",
+    "Citation-ID and stop checks do not prove semantic support; manual answer review required"
+  ]
+}

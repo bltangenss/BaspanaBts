@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "file": "C:\\Users\\ASUS\\Desktop\\Diplomwork\\docs\\coursework\\real-estate-dale-20261121\\deliverables\\Курстық_жұмыс_Baspana_өңделген_20261124.docx",
+  "bytes": 560259,
+  "sha256": "c1394adffc1bc346e476cc4e6b8539cf860c06d85940ee8f59b9015236b126b2",
+  "pages": 38,
+  "body_words_excluding_injected_tables_figures_and_results": 5267,
+  "sections": 21,
+  "references": 12,
+  "tables": 5,
+  "figures": 7,
+  "native_math_expressions": 10,
+  "zip_crc": "PASS",
+  "unresolved_markers": 0,
+  "hidden_text_runs": 0,
+  "blank_pdf_pages": [],
+  "original_docs_unchanged": true,
+  "external_antiplagiarism_check": "NOT PERFORMED",
+  "model_retrained": false,
+  "app_suites_rerun": false,
+  "qa_folder": "revision_20261124/qa_v2"
+}

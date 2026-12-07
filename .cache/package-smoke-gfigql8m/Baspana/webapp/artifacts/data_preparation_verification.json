@@ -1,0 +1,115 @@
+{
+  "raw_sha256": "79c518f9ec37272c5052ea9936d3020030f4d02cccfb749fb92487fbfdf70676",
+  "raw_rows": 5003,
+  "retained_rows": 3574,
+  "group_count": 3568,
+  "filter_stages": [
+    {
+      "rule": "exact asking prices only: exclude original price beginning with от",
+      "input_rows": 5003,
+      "excluded_rows": 554,
+      "retained_rows": 4449
+    },
+    {
+      "rule": "require parsed finite numeric fields area/rooms/floor/total_floors/year/price; no numerical imputation",
+      "input_rows": 4449,
+      "excluded_rows": 187,
+      "retained_rows": 4262
+    },
+    {
+      "rule": "price_kzt between 1000000 and 1000000000 inclusive: declared supported target range",
+      "input_rows": 4262,
+      "excluded_rows": 1,
+      "retained_rows": 4261
+    },
+    {
+      "rule": "area_m2 between 10 and 500 inclusive",
+      "input_rows": 4261,
+      "excluded_rows": 3,
+      "retained_rows": 4258
+    },
+    {
+      "rule": "rooms integer in [1,10]",
+      "input_rows": 4258,
+      "excluded_rows": 0,
+      "retained_rows": 4258
+    },
+    {
+      "rule": "floor integer in [1,60], total_floors integer in [1,70], floor<=total_floors",
+      "input_rows": 4258,
+      "excluded_rows": 0,
+      "retained_rows": 4258
+    },
+    {
+      "rule": "year_built integer in [1900,2026]; later planned construction is out of selected scope",
+      "input_rows": 4258,
+      "excluded_rows": 14,
+      "retained_rows": 4244
+    },
+    {
+      "rule": "one row per identical source listing URL hash; deterministic first source occurrence",
+      "input_rows": 4244,
+      "excluded_rows": 661,
+      "retained_rows": 3583
+    },
+    {
+      "rule": "drop repeated exact selected model features plus target, retaining first source row",
+      "input_rows": 3583,
+      "excluded_rows": 9,
+      "retained_rows": 3574
+    }
+  ],
+  "output_sha256": "2d571de1b29c60efd16e5fcfc22e9befe8b862176ea819d777b670450d29757c",
+  "expected_sanitized_sha256": "2d571de1b29c60efd16e5fcfc22e9befe8b862176ea819d777b670450d29757c",
+  "byte_identical_to_frozen_baseline": true,
+  "output_columns": [
+    "id",
+    "source_row_id",
+    "group_id",
+    "city",
+    "district",
+    "area_m2",
+    "rooms",
+    "floor",
+    "total_floors",
+    "year_built",
+    "building_type",
+    "condition",
+    "price_kzt"
+  ],
+  "raw_sensitive_columns_exported": false,
+  "serialization": "UTF-8 without BOM, LF line endings, float64 area including .0, integer count/year/price columns",
+  "group_serialization": "SHA256 first20 of compact UTF-8 JSON list [float area,int rooms,float floor,float total_floors,int year,district,building_type,condition]",
+  "source_row_numbering": "one-based original raw row order, turarr-v1-00001 format",
+  "runtime": {
+    "pandas": "2.3.3",
+    "numpy": "2.4.2"
+  },
+  "script_sha256": "91b6330e301c35d223b0aa1487958899e3b530b3f3a8f0af864cc1a6714766f7",
+  "command_from_repository_root": "python -X utf8 docs/coursework/real-estate-dale-20261121/webapp/data/prepare_data.py --raw .cache/real-estate-coursework/data-discovery/astana_turarr_raw.csv --output .cache/prepared-data/verified/data.csv",
+  "command_exit_code": 0,
+  "final_output_relative": ".cache/prepared-data/verified/data.csv",
+  "byte_comparison_to_shipped_file": true,
+  "safety_checks": {
+    "wrong_source_rejected_without_output": true,
+    "shipped_baseline_overwrite_rejected": true,
+    "existing_output_overwrite_rejected": true,
+    "source_overwrite_rejected": true
+  },
+  "baseline_csv_modified": false,
+  "baseline_metadata_modified": false,
+  "raw_source_in_delivery": false,
+  "initial_attempt": {
+    "result": "Nonidentical text formatting only",
+    "differing_column": "area_m2",
+    "differing_cells": 2429,
+    "numeric_values_changed": 0,
+    "row_ids_order_groups_changed": false,
+    "resolution": "Preserve float area strings including .0, cast count/year/price columns to integer before writing LF CSV",
+    "baseline_was_never_overwritten": true
+  },
+  "baseline_checkpoint_coherence_check": {
+    "command_from_webapp": "python -X utf8 -c \"from server import Runtime; r=Runtime();print('PASS: unchanged frozen metadata/CSV remain coherent with checkpoint',r.metadata['model_id'])\"",
+    "result": "PASS: server.Runtime accepted unchanged frozen data/metadata and checkpoint astana-mlp-1c393c73692a5b4a"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "metrics_exactly_equal": true,
+  "interval_exactly_equal": true,
+  "predictions_byte_identical": true,
+  "split_byte_identical": true
+}

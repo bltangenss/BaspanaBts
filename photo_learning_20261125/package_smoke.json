@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "archive": "Baspana_Photo_CNN_20261125_v2.zip",
+  "archive_sha256": "ae57a649429eb8b28151e72652f3fc6ec7bd8d282d603dde1b02f04c5f29a523",
+  "checked_at_utc": "2026-11-25T04:36:20.837100+00:00",
+  "manifest_entries_verified": 4141,
+  "legacy_runtime": {
+    "status": "PASS",
+    "http_server": "real localhost subprocess",
+    "isolated_database": true,
+    "compiled_assets": 2,
+    "dataset_rows": 3574,
+    "model_id": "astana-ft-d26f1542605195dd",
+    "selected_seed": 44,
+    "main_runs": 30,
+    "cv_runs": 30,
+    "prediction_kzt": 40136689.9808545,
+    "checks": [
+      "manifest",
+      "frontend assets",
+      "API version/research/CV",
+      "prediction",
+      "idempotent retry",
+      "save",
+      "export",
+      "immutable provenance",
+      "KK/RU printable report",
+      "standalone model inference",
+      "standalone dataset identity"
+    ],
+    "elapsed_seconds": 8.49
+  },
+  "photo_integration": {
+    "status": "PASS",
+    "real_tests": 3,
+    "output_sha256": "6feabb8f16206ad2f35b90e84704d4181c2d74468886a7a7c14c24108c4be437",
+    "scope": [
+      "actual pixel swap with fixed tabular features",
+      "filename invariance",
+      "real decoder and invalid fields",
+      "Bishkek USD metadata",
+      "no skips"
+    ]
+  },
+  "not_tested": [
+    "Fresh dependency installation on another machine",
+    "Public hosting",
+    "Future-market accuracy"
+  ]
+}

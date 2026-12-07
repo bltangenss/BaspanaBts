@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "recorded_at_utc": "2026-11-25T06:01:56.021009+00:00",
+  "tests": {
+    "command": "python -X utf8 -m unittest discover -s tests -p test_rag_retrieval.py -v",
+    "passed": 9,
+    "failed": 0,
+    "seconds": 0.371
+  },
+  "source_sha256": {
+    "webapp/ml/rag_corpus.py": "be72cdc5bed60d7169014b8073c593b4afdf31fe92e03b5b60b59010d8aacc4b",
+    "webapp/ml/rag_retrieval.py": "7814ce929909a7277a165cd3b1976a03afe1dab0932d7234cf55183391b9a461",
+    "webapp/tests/test_rag_retrieval.py": "24d38bb04614cf71fc93bc1914ddfa2595443a699dcba0eb0ab28dbe5dabfc6f",
+    "webapp/artifacts_rag_20261125/corpus.json": "54c365456460f93c73b73bfb533e1d28985d73e5afe8577c2c62a6c692a51ab6",
+    "webapp/artifacts_rag_20261125/retrieval_manifest.json": "5c08e187079d296b082de1feb42cca46b917bb9e56b4a2be2dacdd339ce2223a"
+  },
+  "corpus": {
+    "documents": 28,
+    "languages": [
+      "kk",
+      "ru"
+    ],
+    "hashed_input_files": 13,
+    "private_history_or_raw_text_used": false,
+    "method": "word and character TF-IDF, weights0.35/0.65; shared domain-word stem canonicalization and topic eligibility; not neural embeddings"
+  },
+  "analogs": {
+    "astana_train_rows": 2143,
+    "bishkek_train_rows": 1255,
+    "features": [
+      "area_m2",
+      "rooms",
+      "floor",
+      "total_floors"
+    ],
+    "distance": "root mean squared differences divided by train-only IQR; price excluded",
+    "forbidden_splits": [
+      "validation",
+      "calibration",
+      "test"
+    ],
+    "id_and_group_disjointness_checked": true,
+    "no_photo_for_astana": true,
+    "exact_image_checksum_and_path_guard": true
+  },
+  "evaluation": {
+    "initial_frozen": {
+      "answerable": 18,
+      "hit_at_3": 15,
+      "recall_at_3": 0.8333333333333334,
+      "mrr_at_3": 0.8333333333333334,
+      "unknown_abstained": 8,
+      "unknown_total": 8,
+      "file": "retrieval_evaluation.json"
+    },
+    "development_recheck": {
+      "answerable": 18,
+      "hit_at_3": 18,
+      "recall_at_3": 1.0,
+      "mrr_at_3": 1.0,
+      "unknown_abstained": 8,
+      "unknown_total": 8,
+      "file": "retrieval_development_recheck.json",
+      "independent": false,
+      "latest_sha256": "067228a133e524b04a536a3ced65569b9cdc1bd35bc61cfb325632a6314d3f33"
+    },
+    "interpretation": "Small authored project acceptance set, not a general NLP benchmark. Three Kazakh inflection misses motivated general character-weight enhancement and a Kazakh stem fix. Initial source preserved byte-identical in retrieval_initial.py."
+  },
+  "limits": [
+    "Lexical matching can miss paraphrases without shared words or character ngrams",
+    "Retrieval scores are not probabilities",
+    "No assertion about generated-answer quality from retrieval metrics",
+    "Numeric analogs use only4features, not a market valuation or visual similarity model"
+  ],
+  "additional_integration_correction": {
+    "query_unchanged": "Фото моделі қандай деректермен оқытылған?",
+    "before": "Topic recognized but zero/low exact word overlap; combinedscore0.05431 below0.055",
+    "fix": "Canonicalize common domain stems identically in corpus/query, not query-specific rewrite; preserve threshold",
+    "regression": "Exact query plus three other Kazakh data inflections and plain unrounded high-KZT sourceprice test; 9/9 finalPASS",
+    "prior_source": "retrieval_before_stems.py",
+    "prior_development_result": "retrieval_development_recheck_before_stems.json"
+  }
+}

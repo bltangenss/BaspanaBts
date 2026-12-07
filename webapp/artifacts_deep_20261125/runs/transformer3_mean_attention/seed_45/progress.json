@@ -1,0 +1,45 @@
+{
+  "family": "transformer3_mean_attention",
+  "seed": 45,
+  "protocol_hash": "228745ff1218cc93ce464ce12393acd6950bceef5678589b8c7b7f60a7591685",
+  "model_config": {
+    "kind": "ft_transformer",
+    "d_token": 32,
+    "heads": 4,
+    "blocks": 3,
+    "ffn_dim": 64,
+    "dropout": 0.1,
+    "attention": true,
+    "pooling": "mean"
+  },
+  "training_config": {
+    "batch_size": 128,
+    "max_epochs": 300,
+    "patience": 35,
+    "min_delta": 1e-06,
+    "optimizer": "AdamW",
+    "lr": 0.0003,
+    "weight_decay": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "decay_parameter_groups": "all parameters including biases, normalization and embeddings",
+    "scheduler": null,
+    "gradient_clipping": null,
+    "loss": "MSE train-standardized log1p KZT"
+  },
+  "parameter_count": 26721,
+  "best_epoch": 115,
+  "epochs_executed": 150,
+  "early_stopped": true,
+  "best_validation_mse_standardized_log": 0.1420252025127411,
+  "restored_validation_mse_standardized_log": 0.1420252025127411,
+  "train_mse_at_best_epoch": 0.12147535383701324,
+  "elapsed_seconds": 123.62964500000089,
+  "test_evaluated": false,
+  "best_checkpoint_sha256": "f7dca7bb9d7f5df34488ad8cb85ef34aa9e3bb013baae4d656985151d15bf756",
+  "history_sha256": "0ab4beab8a5557cbe0f3b71fff71948a77fc773162b8b63a2cf9d85405ce9a4a",
+  "state": "complete"
+}

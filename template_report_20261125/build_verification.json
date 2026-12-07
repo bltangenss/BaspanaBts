@@ -1,0 +1,58 @@
+{
+  "status": "BUILT_AWAITING_WORD_FIELDS_AND_VISUAL_QA",
+  "output": "C:\\Users\\ASUS\\Desktop\\Diplomwork\\docs\\coursework\\real-estate-dale-20261121\\deliverables\\Курстық_жұмыс_Baspana_үлгі_бойынша_20261125.docx",
+  "source_sha256": "3ac8d86ea6f362115eb1344ee22720468db95a526b3a4d96b55185bd434ab01f",
+  "pre_render_output_sha256": "99bd631cc2615925d0ae267ca1236206532573b6f8fb8e20453343502ddfb7ff",
+  "source_parts_changed": [
+    "docProps/core.xml",
+    "word/document.xml",
+    "word/_rels/document.xml.rels",
+    "[Content_Types].xml"
+  ],
+  "preserve_only_parts_identical": true,
+  "sections": 3,
+  "tables": 18,
+  "figures": 15,
+  "references": 22,
+  "caption_map": {
+    "Кесте": {
+      "T1": "1",
+      "1.1": "2",
+      "2.1": "3",
+      "2.2": "4",
+      "2.3": "5",
+      "P2": "6",
+      "3.1": "7",
+      "3.2": "8",
+      "3.3": "9",
+      "3.4": "10",
+      "3.5": "11",
+      "3.6": "12",
+      "3.7": "13",
+      "3.8": "14",
+      "P1": "15",
+      "R1": "16",
+      "А.1": "17",
+      "A2": "18"
+    },
+    "Сурет": {
+      "1.1": "1",
+      "2.1": "2",
+      "2.2": "3",
+      "3.1": "4",
+      "3.2": "5",
+      "3.3": "6",
+      "3.4": "7",
+      "3.5": "8",
+      "3.6": "9",
+      "3.7": "10",
+      "3.8": "11",
+      "P1": "12",
+      "P3": "13",
+      "R2": "14",
+      "R3": "15"
+    }
+  },
+  "source_metrics_validated": true,
+  "prior_reports_modified": false
+}

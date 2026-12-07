@@ -1,0 +1,40 @@
+{
+  "verified_at_utc": "2026-11-24T19:30:20.554056+00:00",
+  "unit_command": "python -X utf8 -m unittest discover -s ml/tests -p test_deep_models.py -v",
+  "unit_tests": {
+    "passed": 15,
+    "failed": 0,
+    "unittest_seconds": 1.245
+  },
+  "smoke_command": "python -X utf8 -m ml.deep_train smoke",
+  "smoke_exit_code": 0,
+  "smoke_runs": 6,
+  "smoke_epochs_per_run": 2,
+  "calibration_or_test_evaluated": false,
+  "model_parameters": {
+    "original_mlp": 13441,
+    "residual_mlp": 59041,
+    "transformer3_cls": 26753,
+    "transformer1_cls": 9665,
+    "transformer3_mean_attention": 26721,
+    "transformer3_mean_noattention": 13857
+  },
+  "source_sha256": {
+    "deep_models.py": "90c4b3df6f38cc250eb65653ad6f9add6c6ed44e01c249c776c60d8c68503e27",
+    "deep_train.py": "d889d68668f972dea86d162f74b379d30893a9b2bb3bb2eb2d85ac5d44d6a6e6",
+    "tests/test_deep_models.py": "0aa7c9dc2b8cb4a035cbb07d37b31dcc54bbece9a26717a922baabfd1c7f4614"
+  },
+  "checks": [
+    "8 original feature tokens, learned numeric/category weights",
+    "Per-row attention; batch permutation and row-isolation",
+    "CLS/mean shapes and normalized attention weights",
+    "Nonconstant no-attention mean model",
+    "Float64 raw-KZT gradients vs two-step finite differences all 5 numeric features",
+    "Safe weights-only roundtrip all six families",
+    "Original MLP initial weights/forward unchanged",
+    "Exact epoch-boundary RNG and optimizer resume including dropout",
+    "Terminal-epoch resume repairs CSV and best checkpoint from committed last.pt",
+    "Frozen source/protocol/finished history checksum rejection",
+    "Real train-only preprocessing; no heldout targets retained"
+  ]
+}

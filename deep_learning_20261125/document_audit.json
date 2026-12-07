@@ -1,0 +1,317 @@
+{
+  "status": "PASS",
+  "executed_at_utc": "2026-11-24T20:36:53.892142+00:00",
+  "scope": "DOCX after Word field update; structural, style, citation and measured-content checks",
+  "checks": [
+    {
+      "name": "coursework.no_unresolved_markers",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "coursework.no_tracked_changes",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "coursework.no_missing_glyph_character",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "coursework.no_comments",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "coursework.no_old_example_or_coverage",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "coursework.measured_primary_metrics",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "coursework.native_omml",
+      "status": "PASS",
+      "details": 17
+    },
+    {
+      "name": "coursework.updated_toc",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "coursework.body_font",
+      "status": "PASS",
+      "details": {
+        "name": "Times New Roman",
+        "pt": 14.0
+      }
+    },
+    {
+      "name": "coursework.body_spacing",
+      "status": "PASS",
+      "details": 1.5
+    },
+    {
+      "name": "coursework.section0.A4_margins",
+      "status": "PASS",
+      "details": [
+        21.0,
+        29.7,
+        3.0,
+        1.5,
+        2.0,
+        2.0
+      ]
+    },
+    {
+      "name": "coursework.references_consecutive",
+      "status": "PASS",
+      "details": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "name": "coursework.all_citations_resolve",
+      "status": "PASS",
+      "details": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "name": "reference.1.title_and_url",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "reference.2.title_and_url",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "reference.3.title_and_url",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "reference.4.title_and_url",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "reference.5.title_and_url",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "reference.6.title_and_url",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "reference.7.title_and_url",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "reference.8.title_and_url",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "reference.9.title_and_url",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "reference.10.title_and_url",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "reference.11.title_and_url",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "reference.12.title_and_url",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "reference.13.title_and_url",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "reference.14.title_and_url",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "reference.15.title_and_url",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "reference.16.title_and_url",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "reference.17.title_and_url",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "coursework.table_count",
+      "status": "PASS",
+      "details": 13
+    },
+    {
+      "name": "coursework.figure_count",
+      "status": "PASS",
+      "details": 11
+    },
+    {
+      "name": "coursework.primary_metric_row",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "coursework.cv_mean_row",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "coursework.archived_mlp_separate",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "coursework.version_in_appendix",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "coursework.actual_example",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "coursework.reused_test_explicit",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "coursework.tail_coverage_disclosed",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "coursework.old_model_identifier_only_in_explicit_archive",
+      "status": "PASS",
+      "details": {
+        "occurrences": 1,
+        "paragraphs": [
+          "Алдыңғы нұсқаның 2026-11-21 күні есептелген MLP нәтижесі жеке көрсетілген. Оның генератор мәні 42, сақталған нұсқасы astana-mlp-1c393c73692a5b4a. Бұл жол бұрын сақталған файлдың шығу тегін жеке көрсетеді. Жаңа отыз іске қосуда валидация бойынша таңдалған бастапқы MLP де 42 генератор мәнін пайдаланды және оның метрикалары мұрағаттық нәтижемен сәйкес келді. Сондықтан екі жол екі тәуелсіз сапа дәлелі ретінде саналмайды. Таңдалған Transformer-дің мұрағаттық MLP-мен салыстырғандағы MAE мәні 0,232 миллион теңгеге төмен, ал RMSE мәні 0,068 миллион теңгеге жоғары."
+        ]
+      }
+    },
+    {
+      "name": "defense.no_unresolved_markers",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "defense.no_tracked_changes",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "defense.no_missing_glyph_character",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "defense.no_comments",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "defense.no_old_example_or_coverage",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "defense.measured_primary_metrics",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "name": "defense.body_font",
+      "status": "PASS",
+      "details": {
+        "name": "Times New Roman",
+        "pt": 14.0
+      }
+    },
+    {
+      "name": "defense.body_spacing",
+      "status": "PASS",
+      "details": 1.5
+    },
+    {
+      "name": "defense.section0.A4_margins",
+      "status": "PASS",
+      "details": [
+        21.0,
+        29.7,
+        3.0,
+        1.5,
+        2.0,
+        2.0
+      ]
+    }
+  ],
+  "docx_sha256": {
+    "deliverables/Курстық_жұмыс_Baspana_Deep_Learning_20261125.docx": "33019d20d25dee3b0709a7756caace8570c5f3dd7643caf48fe779926eeb2536",
+    "deliverables/Қорғау_Baspana_Deep_Learning_20261125.docx": "d4bf3cdbb06b8aea52d78fea7042a7830dca4b88eaa9301f1b9a0ad3c444af09"
+  }
+}

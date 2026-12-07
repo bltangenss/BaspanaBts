@@ -1,0 +1,161 @@
+{
+  "command": "python -X utf8 execute_notebook.py --require-results",
+  "started_at_utc": "2026-11-24T20:18:50.637146+00:00",
+  "python": "3.13.9",
+  "notebook": "Baspana_Deep_Learning.ipynb",
+  "expected_code_cells": 16,
+  "full_training_invoked": false,
+  "test_predictions_recomputed": false,
+  "cells": [
+    {
+      "id": "environment",
+      "execution_count": 1,
+      "status": "PASS",
+      "seconds": 5.446559800002433,
+      "source_sha256": "1a6c419ac90fbe31944f7bb4b16d850904226bae1bf3dddf9be9b18f5f5888cc",
+      "image_outputs": 0
+    },
+    {
+      "id": "split-check",
+      "execution_count": 2,
+      "status": "PASS",
+      "seconds": 0.1034051999959047,
+      "source_sha256": "f70fce5893fc4fdee06dc167f136043628375bf911af26b9875962613852e2fc",
+      "image_outputs": 0
+    },
+    {
+      "id": "preprocessor",
+      "execution_count": 3,
+      "status": "PASS",
+      "seconds": 0.03896559999702731,
+      "source_sha256": "a4b918720dbfb01025173f91044964bdaf01d2225f5df9035375ccaec989908b",
+      "image_outputs": 0
+    },
+    {
+      "id": "architecture-config",
+      "execution_count": 4,
+      "status": "PASS",
+      "seconds": 0.020184200002404395,
+      "source_sha256": "111a134cb1685db449df1747fcb3cc0d34561b805c8d23ca2866ca0a35eae8ad",
+      "image_outputs": 0
+    },
+    {
+      "id": "tensor-shapes",
+      "execution_count": 5,
+      "status": "PASS",
+      "seconds": 0.016563800003496,
+      "source_sha256": "a74396acdf92dc55a14feee98abd3c5f554d6f48a1aa8769d3ac451cd502726b",
+      "image_outputs": 0
+    },
+    {
+      "id": "manual-forward",
+      "execution_count": 6,
+      "status": "PASS",
+      "seconds": 0.011123500000394415,
+      "source_sha256": "03fc7cb366669405d0349b969357c60f58b4fdfd2251d23ff2e35cd05f98b82b",
+      "image_outputs": 0
+    },
+    {
+      "id": "manual-backward",
+      "execution_count": 7,
+      "status": "PASS",
+      "seconds": 0.03680940000049304,
+      "source_sha256": "38f27134615c84c7bb3cccdd085798569ff06fb21466d2fea2c0f699469ced37",
+      "image_outputs": 0
+    },
+    {
+      "id": "training-cli",
+      "execution_count": 8,
+      "status": "PASS",
+      "seconds": 0.0007655000008526258,
+      "source_sha256": "86f162cd4b310fc067c21e623ae249441143477df8e8e718479292c64cd3163f",
+      "image_outputs": 0
+    },
+    {
+      "id": "run-summaries",
+      "execution_count": 9,
+      "status": "PASS",
+      "seconds": 0.08437520000006771,
+      "source_sha256": "1bd1463c71db104bf92b16fc07d91821dae78bf731e51ba9e39916085a2ec9b7",
+      "image_outputs": 0
+    },
+    {
+      "id": "observed-curves",
+      "execution_count": 10,
+      "status": "PASS",
+      "seconds": 0.5935339999996359,
+      "source_sha256": "a2294ca31d2c444516cd4b81ec7175b18a18435c5ce739356df1521b565284b7",
+      "image_outputs": 1
+    },
+    {
+      "id": "ablation-values",
+      "execution_count": 11,
+      "status": "PASS",
+      "seconds": 0.02540640000370331,
+      "source_sha256": "2b0dc320d8170a6172287993561662813a40a34fa974389832b1eb380244376e",
+      "image_outputs": 0
+    },
+    {
+      "id": "final-results",
+      "execution_count": 12,
+      "status": "PASS",
+      "seconds": 0.042303599999286234,
+      "source_sha256": "659aab2eea4e1415fae5c235312be03d1e2f8a21f9cab9cbba8ecd1f0c22f0eb",
+      "image_outputs": 0
+    },
+    {
+      "id": "cross-validation",
+      "execution_count": 13,
+      "status": "PASS",
+      "seconds": 0.02274060000490863,
+      "source_sha256": "05eb1f33484855fa921806ba60d98136aeab421fdb00ed7c9b858568274f32c2",
+      "image_outputs": 0
+    },
+    {
+      "id": "trained-attention",
+      "execution_count": 14,
+      "status": "PASS",
+      "seconds": 0.4676846000002115,
+      "source_sha256": "09131828d1075b2f45e29769aeb070ca7ed9b8d627a6992a958b0fca6b83111a",
+      "image_outputs": 1
+    },
+    {
+      "id": "gradient-check",
+      "execution_count": 15,
+      "status": "PASS",
+      "seconds": 0.02391120000538649,
+      "source_sha256": "ccc781908208dcbee9f58a8e4cfd5aa3126f31fd465b4645723cabb1ca857a12",
+      "image_outputs": 0
+    },
+    {
+      "id": "dale-curve",
+      "execution_count": 16,
+      "status": "PASS",
+      "seconds": 0.6771865000046091,
+      "source_sha256": "0ad105d71f67be5b5fd7daddaff3a35458e57ef0cb54e7ee22d2401b45217394",
+      "image_outputs": 1
+    }
+  ],
+  "status": "PASS",
+  "failure": null,
+  "guards": {
+    "completed_main_runs": 30,
+    "final_results_loaded": true,
+    "deployment_checkpoint_loaded": true,
+    "finite_difference_checked": true,
+    "dale_status": "ok",
+    "cv_summary_loaded": true
+  },
+  "seconds": 7.613489199997275,
+  "completed_at_utc": "2026-11-24T20:18:58.250657+00:00",
+  "model_id": "astana-ft-d26f1542605195dd",
+  "input_sha256": {
+    "data/data.csv": "2d571de1b29c60efd16e5fcfc22e9befe8b862176ea819d777b670450d29757c",
+    "artifacts/split_indices.json": "82e71634d8f24d8120dc01772df5040b7a36f3d5ef0fdf2df53a6024f396fc8e",
+    "artifacts_deep_20261125/protocol.json": "0aba858421119d9eaa103a9eaa0f61fb36774a6c605bcdef7e658d01588d42c5",
+    "artifacts_deep_20261125/deploy/model.pt": "602d5ef1d5f42b18ba68dea0adde04387560928b9c871d28907d4a48c26193d1",
+    "artifacts_deep_20261125/deploy/results.json": "7ed768d05de76a76c3dcc4bf848c879f195cea77a291e7b32406b3831834e955",
+    "artifacts_deep_20261125/cross_validation/results.json": "77b3655372f54b6ae7215701e7d8dbc377c025b90e49981ce315313674f1954f"
+  },
+  "executed_notebook_sha256": "0c4108ed4c1d1c780b18e7e8d986d46efce4757d224bf375186a1f7432480eca"
+}

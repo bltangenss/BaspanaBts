@@ -1,0 +1,103 @@
+{
+  "runs": [
+    {
+      "family": "multimodal",
+      "seed": 42,
+      "best_epoch": 37,
+      "epochs_executed": 72,
+      "validation_loss": 0.16501213610172272,
+      "seconds": 4.4780486000017845,
+      "trainable_parameters": 40225,
+      "protocol_sha256": "ef6c3e2f0b811ada432ad05cfb316d12ef45f3f48d475d77c5b9fd7385439a04",
+      "checkpoint_sha256": "4e67be5bbb881200ef1af6fdb5c52e6a883fc818500f080e567bdb55a5b2f226",
+      "history_sha256": "6a68c005934e47562cd104c740c1e4beda4a80ead468863a8d76d13416d6c0cc"
+    },
+    {
+      "family": "multimodal",
+      "seed": 43,
+      "best_epoch": 52,
+      "epochs_executed": 87,
+      "validation_loss": 0.15873531997203827,
+      "seconds": 5.39141440000094,
+      "trainable_parameters": 40225,
+      "protocol_sha256": "ef6c3e2f0b811ada432ad05cfb316d12ef45f3f48d475d77c5b9fd7385439a04",
+      "checkpoint_sha256": "669ff39dcdc7119ee67acd0df116d6bf91eec5070cdaea312c12bb37e981bb8e",
+      "history_sha256": "d1bdc14f39aad647319a63b2e594bfec70eb4ef38aeae68b2cbd4a5fd5af883b"
+    },
+    {
+      "family": "multimodal",
+      "seed": 44,
+      "best_epoch": 9,
+      "epochs_executed": 44,
+      "validation_loss": 0.169863760471344,
+      "seconds": 2.681822300000931,
+      "trainable_parameters": 40225,
+      "protocol_sha256": "ef6c3e2f0b811ada432ad05cfb316d12ef45f3f48d475d77c5b9fd7385439a04",
+      "checkpoint_sha256": "1c646ee169dc9894795749cecde0aeaa75437a114eba43d19e0fdb2c3ef5edb4",
+      "history_sha256": "43b4949a2a8fba1b92e75ef68fba2dbeb4d8c96b92065b41e398715cd5d0e50a"
+    },
+    {
+      "family": "tabular",
+      "seed": 42,
+      "best_epoch": 14,
+      "epochs_executed": 49,
+      "validation_loss": 0.20640210807323456,
+      "seconds": 2.5841941999970004,
+      "trainable_parameters": 1249,
+      "protocol_sha256": "ef6c3e2f0b811ada432ad05cfb316d12ef45f3f48d475d77c5b9fd7385439a04",
+      "checkpoint_sha256": "d4ed71e2dbcd458ec9c1d8788f097fab44137af1a63e62e4d4b01145d8cbb5e7",
+      "history_sha256": "913594ba9ee732ab376f2c133d3f3395e244ded300099406cf86a42ab57e3edc"
+    },
+    {
+      "family": "tabular",
+      "seed": 43,
+      "best_epoch": 56,
+      "epochs_executed": 91,
+      "validation_loss": 0.20142802596092224,
+      "seconds": 3.290698299999349,
+      "trainable_parameters": 1249,
+      "protocol_sha256": "ef6c3e2f0b811ada432ad05cfb316d12ef45f3f48d475d77c5b9fd7385439a04",
+      "checkpoint_sha256": "fb860553c547edb075f3f02ce436e9b1d96524413ec1313c107184f083a8497d",
+      "history_sha256": "0fa9c981a7834256d3a1ba224598d127f53a3e1ba0e31e18979d10ebf4f4fe4f"
+    },
+    {
+      "family": "tabular",
+      "seed": 44,
+      "best_epoch": 14,
+      "epochs_executed": 49,
+      "validation_loss": 0.19937197864055634,
+      "seconds": 2.0701686999964295,
+      "trainable_parameters": 1249,
+      "protocol_sha256": "ef6c3e2f0b811ada432ad05cfb316d12ef45f3f48d475d77c5b9fd7385439a04",
+      "checkpoint_sha256": "8335cbc0179c808a00fff9969c845a78ecc671fccfd41174276a2e8d8f3b712e",
+      "history_sha256": "4271345cd9a3a9feac609af7d40f90b6c5617d05aba1e01395639c50b745407e"
+    }
+  ],
+  "test_evaluated": false,
+  "selection": {
+    "multimodal": {
+      "family": "multimodal",
+      "seed": 43,
+      "best_epoch": 52,
+      "epochs_executed": 87,
+      "validation_loss": 0.15873531997203827,
+      "seconds": 5.39141440000094,
+      "trainable_parameters": 40225,
+      "protocol_sha256": "ef6c3e2f0b811ada432ad05cfb316d12ef45f3f48d475d77c5b9fd7385439a04",
+      "checkpoint_sha256": "669ff39dcdc7119ee67acd0df116d6bf91eec5070cdaea312c12bb37e981bb8e",
+      "history_sha256": "d1bdc14f39aad647319a63b2e594bfec70eb4ef38aeae68b2cbd4a5fd5af883b"
+    },
+    "tabular": {
+      "family": "tabular",
+      "seed": 44,
+      "best_epoch": 14,
+      "epochs_executed": 49,
+      "validation_loss": 0.19937197864055634,
+      "seconds": 2.0701686999964295,
+      "trainable_parameters": 1249,
+      "protocol_sha256": "ef6c3e2f0b811ada432ad05cfb316d12ef45f3f48d475d77c5b9fd7385439a04",
+      "checkpoint_sha256": "8335cbc0179c808a00fff9969c845a78ecc671fccfd41174276a2e8d8f3b712e",
+      "history_sha256": "4271345cd9a3a9feac609af7d40f90b6c5617d05aba1e01395639c50b745407e"
+    }
+  }
+}

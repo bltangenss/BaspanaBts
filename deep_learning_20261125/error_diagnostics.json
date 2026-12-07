@@ -1,0 +1,186 @@
+{
+  "model_id": "astana-ft-d26f1542605195dd",
+  "source_sha256": {
+    "predictions.csv": "cdecb93d1faf8d1b439ac623810c3dc7afe3c0af3ed2f5e0687bb29ca86262dd",
+    "attention_example.json": "3cdca907cf65600d71c847aa908bbcb39fc5ec5d51e8564ee3fc820b13ede1b3"
+  },
+  "used_for_selection": false,
+  "error_concentration": {
+    "mlp": {
+      "median_absolute_error_kzt": 3908694.139378667,
+      "p90_absolute_error_kzt": 17851083.729408342,
+      "top_one_squared_error_share": 0.5518176359285248,
+      "top_five_squared_error_share": 0.784494378827244,
+      "largest_absolute_errors": [
+        {
+          "id": "listing-7f7e9632f86439d8a3fa",
+          "actual_kzt": 640000000.0,
+          "prediction_kzt": 248423185.1050736,
+          "error_kzt": -391576814.8949264
+        },
+        {
+          "id": "listing-b836435e0cde16ead66f",
+          "actual_kzt": 345000000.0,
+          "prediction_kzt": 117289093.92189078,
+          "error_kzt": -227710906.0781092
+        },
+        {
+          "id": "listing-56302bffc52de03a6921",
+          "actual_kzt": 165000000.0,
+          "prediction_kzt": 95723884.2901154,
+          "error_kzt": -69276115.7098846
+        },
+        {
+          "id": "listing-039e2be3ad1f68614abb",
+          "actual_kzt": 150000000.0,
+          "prediction_kzt": 82048163.94094789,
+          "error_kzt": -67951836.05905211
+        },
+        {
+          "id": "listing-afed54fdd1d0430f45b5",
+          "actual_kzt": 125000000.0,
+          "prediction_kzt": 66823488.07535907,
+          "error_kzt": -58176511.92464093
+        }
+      ]
+    },
+    "ft_transformer": {
+      "median_absolute_error_kzt": 4005420.6171585917,
+      "p90_absolute_error_kzt": 16245088.860710086,
+      "top_one_squared_error_share": 0.6364511082651406,
+      "top_five_squared_error_share": 0.8017334882394725,
+      "largest_absolute_errors": [
+        {
+          "id": "listing-7f7e9632f86439d8a3fa",
+          "actual_kzt": 640000000.0,
+          "prediction_kzt": 218209577.31394204,
+          "error_kzt": -421790422.6860579
+        },
+        {
+          "id": "listing-b836435e0cde16ead66f",
+          "actual_kzt": 345000000.0,
+          "prediction_kzt": 177869846.18952283,
+          "error_kzt": -167130153.81047717
+        },
+        {
+          "id": "listing-6ac7ed29ca4e08041eba",
+          "actual_kzt": 90000000.0,
+          "prediction_kzt": 175853379.13928473,
+          "error_kzt": 85853379.13928473
+        },
+        {
+          "id": "listing-039e2be3ad1f68614abb",
+          "actual_kzt": 150000000.0,
+          "prediction_kzt": 71996008.27169122,
+          "error_kzt": -78003991.72830878
+        },
+        {
+          "id": "listing-33198365aa9bc428babc",
+          "actual_kzt": 77000000.0,
+          "prediction_kzt": 146379142.03541252,
+          "error_kzt": 69379142.03541252
+        }
+      ]
+    },
+    "ridge": {
+      "median_absolute_error_kzt": 4804171.407658599,
+      "p90_absolute_error_kzt": 19499951.61159705,
+      "top_one_squared_error_share": 0.5435187185720404,
+      "top_five_squared_error_share": 0.6667216573597967,
+      "largest_absolute_errors": [
+        {
+          "id": "listing-7f7e9632f86439d8a3fa",
+          "actual_kzt": 640000000.0,
+          "prediction_kzt": 296000931.6545452,
+          "error_kzt": -343999068.3454548
+        },
+        {
+          "id": "listing-b836435e0cde16ead66f",
+          "actual_kzt": 345000000.0,
+          "prediction_kzt": 230269753.1513233,
+          "error_kzt": -114730246.84867671
+        },
+        {
+          "id": "listing-d665cf18b0cd1a56bdf2",
+          "actual_kzt": 205000000.0,
+          "prediction_kzt": 131263106.4911582,
+          "error_kzt": -73736893.5088418
+        },
+        {
+          "id": "listing-039e2be3ad1f68614abb",
+          "actual_kzt": 150000000.0,
+          "prediction_kzt": 80021848.85966167,
+          "error_kzt": -69978151.14033833
+        },
+        {
+          "id": "listing-db463bf5142d4d5f4c14",
+          "actual_kzt": 107000000.0,
+          "prediction_kzt": 49322029.50686592,
+          "error_kzt": -57677970.49313408
+        }
+      ]
+    },
+    "hgb": {
+      "median_absolute_error_kzt": 3612691.841391422,
+      "p90_absolute_error_kzt": 15953035.544849759,
+      "top_one_squared_error_share": 0.5233871801065716,
+      "top_five_squared_error_share": 0.7707445678804955,
+      "largest_absolute_errors": [
+        {
+          "id": "listing-7f7e9632f86439d8a3fa",
+          "actual_kzt": 640000000.0,
+          "prediction_kzt": 299719162.205915,
+          "error_kzt": -340280837.794085
+        },
+        {
+          "id": "listing-b836435e0cde16ead66f",
+          "actual_kzt": 345000000.0,
+          "prediction_kzt": 138172340.5378569,
+          "error_kzt": -206827659.4621431
+        },
+        {
+          "id": "listing-039e2be3ad1f68614abb",
+          "actual_kzt": 150000000.0,
+          "prediction_kzt": 66817538.07165065,
+          "error_kzt": -83182461.92834935
+        },
+        {
+          "id": "listing-66c964da5778b938b863",
+          "actual_kzt": 110000000.0,
+          "prediction_kzt": 59414907.34528303,
+          "error_kzt": -50585092.65471697
+        },
+        {
+          "id": "listing-45bcf45744a0496e69c7",
+          "actual_kzt": 125000000.0,
+          "prediction_kzt": 75320885.98976143,
+          "error_kzt": -49679114.01023857
+        }
+      ]
+    }
+  },
+  "attention_single_example": {
+    "training_reference_id": "listing-18e8aeb99f26443b9b0c",
+    "block": 3,
+    "head": 1,
+    "min_weight": 0.09430085759310237,
+    "max_weight": 0.12818772336302128,
+    "uniform_weight": 0.1111111111111111,
+    "row_entropy_divided_by_uniform_entropy": [
+      0.9985725918244571,
+      0.9988250513090913,
+      0.9985235796867036,
+      0.99837833325815,
+      0.9987173907556809,
+      0.9979027770554159,
+      0.998432313573874,
+      0.9980348553382231,
+      0.9985322524190505
+    ],
+    "interpretation": "One preselected head/object; near-uniform weights do not identify feature importance or describe all heads"
+  },
+  "limitations": [
+    "Largest-error rows were not removed and no metric was recomputed on a cleaned test.",
+    "No architecture, hyperparameter, checkpoint or interval was changed after these diagnostics."
+  ]
+}

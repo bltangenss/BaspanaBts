@@ -1,0 +1,4017 @@
+{
+  "audited_at_utc": "2026-11-24T20:03:21.567439+00:00",
+  "scope": "Read-only saved experiment audit; no retraining or retuning",
+  "checks": [
+    {
+      "name": "Final artifact set exists",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "Main protocol mode",
+      "status": "PASS"
+    },
+    {
+      "name": "Protocol link in training and selection",
+      "status": "PASS"
+    },
+    {
+      "name": "Protocol frozen before selection",
+      "status": "PASS"
+    },
+    {
+      "name": "Unchanged source dataset",
+      "status": "PASS"
+    },
+    {
+      "name": "Unchanged frozen split file",
+      "status": "PASS"
+    },
+    {
+      "name": "Frozen training source hash:deep_models.py",
+      "status": "PASS"
+    },
+    {
+      "name": "Frozen training source hash:deep_train.py",
+      "status": "PASS"
+    },
+    {
+      "name": "Frozen training source hash:predictor.py",
+      "status": "PASS"
+    },
+    {
+      "name": "Split identity and size:train",
+      "status": "PASS"
+    },
+    {
+      "name": "Split identity and size:validation",
+      "status": "PASS"
+    },
+    {
+      "name": "Split identity and size:calibration",
+      "status": "PASS"
+    },
+    {
+      "name": "Split identity and size:test",
+      "status": "PASS"
+    },
+    {
+      "name": "Disjoint rows/groups:train/validation",
+      "status": "PASS"
+    },
+    {
+      "name": "Disjoint rows/groups:train/calibration",
+      "status": "PASS"
+    },
+    {
+      "name": "Disjoint rows/groups:train/test",
+      "status": "PASS"
+    },
+    {
+      "name": "Disjoint rows/groups:validation/calibration",
+      "status": "PASS"
+    },
+    {
+      "name": "Disjoint rows/groups:validation/test",
+      "status": "PASS"
+    },
+    {
+      "name": "Disjoint rows/groups:calibration/test",
+      "status": "PASS"
+    },
+    {
+      "name": "All3574 rows covered once",
+      "status": "PASS"
+    },
+    {
+      "name": "Saved train preprocessor hash",
+      "status": "PASS"
+    },
+    {
+      "name": "Train-only numeric mean",
+      "status": "PASS"
+    },
+    {
+      "name": "Train-only numeric std",
+      "status": "PASS"
+    },
+    {
+      "name": "Train-only log-target scale",
+      "status": "PASS"
+    },
+    {
+      "name": "Train-only categorical vocabulary:district",
+      "status": "PASS"
+    },
+    {
+      "name": "Train-only categorical vocabulary:building_type",
+      "status": "PASS"
+    },
+    {
+      "name": "Train-only categorical vocabulary:apartment_condition",
+      "status": "PASS"
+    },
+    {
+      "name": "Evaluation protocol link",
+      "status": "PASS"
+    },
+    {
+      "name": "Final evaluation has30 run records",
+      "status": "PASS"
+    },
+    {
+      "name": "Unique final run metric keys",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:original_mlp/seed42:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8186664.237840091,
+        "recomputed": 8186664.237840091
+      }
+    },
+    {
+      "name": "Run test metrics:original_mlp/seed42:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 22747414.35131507,
+        "recomputed": 22747414.35131507
+      }
+    },
+    {
+      "name": "Run test metrics:original_mlp/seed42:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6795043236316591,
+        "recomputed": 0.6795043236316591
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:original_mlp/seed43:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8090356.521707155,
+        "recomputed": 8090356.521707157
+      }
+    },
+    {
+      "name": "Run test metrics:original_mlp/seed43:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 20833628.412747618,
+        "recomputed": 20833628.412747618
+      }
+    },
+    {
+      "name": "Run test metrics:original_mlp/seed43:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.7311636899735234,
+        "recomputed": 0.7311636899735234
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:original_mlp/seed44:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8291358.3785700435,
+        "recomputed": 8291358.3785700435
+      }
+    },
+    {
+      "name": "Run test metrics:original_mlp/seed44:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 23058803.599680886,
+        "recomputed": 23058803.599680886
+      }
+    },
+    {
+      "name": "Run test metrics:original_mlp/seed44:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6706697387766811,
+        "recomputed": 0.6706697387766811
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:original_mlp/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:original_mlp/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:original_mlp/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:original_mlp/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:original_mlp/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:original_mlp/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:original_mlp/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:original_mlp/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:original_mlp/seed45:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8193864.014717433,
+        "recomputed": 8193864.014717431
+      }
+    },
+    {
+      "name": "Run test metrics:original_mlp/seed45:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 22615958.158952486,
+        "recomputed": 22615958.158952486
+      }
+    },
+    {
+      "name": "Run test metrics:original_mlp/seed45:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6831978778734938,
+        "recomputed": 0.6831978778734938
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:original_mlp/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:original_mlp/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:original_mlp/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:original_mlp/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:original_mlp/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:original_mlp/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:original_mlp/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:original_mlp/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:original_mlp/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:original_mlp/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:original_mlp/seed46:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8062129.816160688,
+        "recomputed": 8062129.816160688
+      }
+    },
+    {
+      "name": "Run test metrics:original_mlp/seed46:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 19000533.663322203,
+        "recomputed": 19000533.663322203
+      }
+    },
+    {
+      "name": "Run test metrics:original_mlp/seed46:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.7763907854223024,
+        "recomputed": 0.7763907854223024
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:original_mlp/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:original_mlp/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:residual_mlp/seed42:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 7850044.191287542,
+        "recomputed": 7850044.191287542
+      }
+    },
+    {
+      "name": "Run test metrics:residual_mlp/seed42:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 21005786.454646673,
+        "recomputed": 21005786.454646673
+      }
+    },
+    {
+      "name": "Run test metrics:residual_mlp/seed42:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.726702291496508,
+        "recomputed": 0.726702291496508
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:residual_mlp/seed43:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 7868157.097104567,
+        "recomputed": 7868157.097104567
+      }
+    },
+    {
+      "name": "Run test metrics:residual_mlp/seed43:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 22406747.111229483,
+        "recomputed": 22406747.111229483
+      }
+    },
+    {
+      "name": "Run test metrics:residual_mlp/seed43:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6890319836549772,
+        "recomputed": 0.6890319836549772
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:residual_mlp/seed44:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8099556.944864179,
+        "recomputed": 8099556.944864179
+      }
+    },
+    {
+      "name": "Run test metrics:residual_mlp/seed44:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 22363110.04814389,
+        "recomputed": 22363110.04814389
+      }
+    },
+    {
+      "name": "Run test metrics:residual_mlp/seed44:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.69024202252205,
+        "recomputed": 0.69024202252205
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:residual_mlp/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:residual_mlp/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:residual_mlp/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:residual_mlp/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:residual_mlp/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:residual_mlp/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:residual_mlp/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:residual_mlp/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:residual_mlp/seed45:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8064192.453374314,
+        "recomputed": 8064192.453374314
+      }
+    },
+    {
+      "name": "Run test metrics:residual_mlp/seed45:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 23591101.037460547,
+        "recomputed": 23591101.037460547
+      }
+    },
+    {
+      "name": "Run test metrics:residual_mlp/seed45:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6552894944697787,
+        "recomputed": 0.6552894944697787
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:residual_mlp/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:residual_mlp/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:residual_mlp/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:residual_mlp/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:residual_mlp/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:residual_mlp/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:residual_mlp/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:residual_mlp/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:residual_mlp/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:residual_mlp/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:residual_mlp/seed46:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 7872872.159828781,
+        "recomputed": 7872872.159828781
+      }
+    },
+    {
+      "name": "Run test metrics:residual_mlp/seed46:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 20540801.392323725,
+        "recomputed": 20540801.392323725
+      }
+    },
+    {
+      "name": "Run test metrics:residual_mlp/seed46:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.7386678358554484,
+        "recomputed": 0.7386678358554484
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:residual_mlp/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:residual_mlp/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:transformer3_cls/seed42:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8243903.457254682,
+        "recomputed": 8243903.457254682
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_cls/seed42:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 24786327.012458988,
+        "recomputed": 24786327.012458988
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_cls/seed42:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6194756538508971,
+        "recomputed": 0.6194756538508971
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:transformer3_cls/seed43:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8184059.804554248,
+        "recomputed": 8184059.804554248
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_cls/seed43:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 24368766.241340432,
+        "recomputed": 24368766.241340432
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_cls/seed43:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6321886031028185,
+        "recomputed": 0.6321886031028185
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:transformer3_cls/seed44:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 7954864.17536429,
+        "recomputed": 7954864.17536429
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_cls/seed44:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 22815345.39906654,
+        "recomputed": 22815345.39906654
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_cls/seed44:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6775872604220553,
+        "recomputed": 0.6775872604220553
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:transformer3_cls/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:transformer3_cls/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:transformer3_cls/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:transformer3_cls/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:transformer3_cls/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:transformer3_cls/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:transformer3_cls/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:transformer3_cls/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:transformer3_cls/seed45:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 7956287.528643448,
+        "recomputed": 7956287.528643448
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_cls/seed45:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 24063707.102067556,
+        "recomputed": 24063707.102067556
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_cls/seed45:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6413398186904912,
+        "recomputed": 0.6413398186904912
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:transformer3_cls/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:transformer3_cls/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:transformer3_cls/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:transformer3_cls/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:transformer3_cls/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:transformer3_cls/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:transformer3_cls/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:transformer3_cls/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:transformer3_cls/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:transformer3_cls/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:transformer3_cls/seed46:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8102454.52312738,
+        "recomputed": 8102454.52312738
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_cls/seed46:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 24336675.59921854,
+        "recomputed": 24336675.59921854
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_cls/seed46:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6331566892214062,
+        "recomputed": 0.6331566892214062
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:transformer3_cls/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:transformer3_cls/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:transformer1_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:transformer1_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:transformer1_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:transformer1_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:transformer1_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:transformer1_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:transformer1_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:transformer1_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:transformer1_cls/seed42:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8149256.778840514,
+        "recomputed": 8149256.778840514
+      }
+    },
+    {
+      "name": "Run test metrics:transformer1_cls/seed42:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 24335282.959056593,
+        "recomputed": 24335282.959056593
+      }
+    },
+    {
+      "name": "Run test metrics:transformer1_cls/seed42:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6331986724502452,
+        "recomputed": 0.6331986724502452
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:transformer1_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:transformer1_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:transformer1_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:transformer1_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:transformer1_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:transformer1_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:transformer1_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:transformer1_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:transformer1_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:transformer1_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:transformer1_cls/seed43:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8061728.63243535,
+        "recomputed": 8061728.63243535
+      }
+    },
+    {
+      "name": "Run test metrics:transformer1_cls/seed43:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 23606131.82755639,
+        "recomputed": 23606131.82755639
+      }
+    },
+    {
+      "name": "Run test metrics:transformer1_cls/seed43:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.654850098119691,
+        "recomputed": 0.654850098119691
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:transformer1_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:transformer1_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:transformer1_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:transformer1_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:transformer1_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:transformer1_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:transformer1_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:transformer1_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:transformer1_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:transformer1_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:transformer1_cls/seed44:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8040989.322137059,
+        "recomputed": 8040989.322137059
+      }
+    },
+    {
+      "name": "Run test metrics:transformer1_cls/seed44:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 22820817.368757766,
+        "recomputed": 22820817.368757766
+      }
+    },
+    {
+      "name": "Run test metrics:transformer1_cls/seed44:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6774325887068096,
+        "recomputed": 0.6774325887068096
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:transformer1_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:transformer1_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:transformer1_cls/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:transformer1_cls/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:transformer1_cls/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:transformer1_cls/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:transformer1_cls/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:transformer1_cls/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:transformer1_cls/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:transformer1_cls/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:transformer1_cls/seed45:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8145906.615061826,
+        "recomputed": 8145906.615061826
+      }
+    },
+    {
+      "name": "Run test metrics:transformer1_cls/seed45:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 24894604.01097138,
+        "recomputed": 24894604.01097138
+      }
+    },
+    {
+      "name": "Run test metrics:transformer1_cls/seed45:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6161438146588517,
+        "recomputed": 0.6161438146588517
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:transformer1_cls/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:transformer1_cls/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:transformer1_cls/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:transformer1_cls/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:transformer1_cls/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:transformer1_cls/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:transformer1_cls/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:transformer1_cls/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:transformer1_cls/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:transformer1_cls/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:transformer1_cls/seed46:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8059110.572205361,
+        "recomputed": 8059110.572205361
+      }
+    },
+    {
+      "name": "Run test metrics:transformer1_cls/seed46:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 24018754.06809159,
+        "recomputed": 24018754.06809159
+      }
+    },
+    {
+      "name": "Run test metrics:transformer1_cls/seed46:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6426785819835958,
+        "recomputed": 0.6426785819835958
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:transformer1_cls/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:transformer1_cls/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:transformer3_mean_attention/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:transformer3_mean_attention/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:transformer3_mean_attention/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:transformer3_mean_attention/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:transformer3_mean_attention/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:transformer3_mean_attention/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:transformer3_mean_attention/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:transformer3_mean_attention/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_attention/seed42:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8239800.164681868,
+        "recomputed": 8239800.164681868
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_attention/seed42:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 24171567.292541157,
+        "recomputed": 24171567.292541157
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_attention/seed42:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6381173846665207,
+        "recomputed": 0.6381173846665207
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:transformer3_mean_attention/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:transformer3_mean_attention/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:transformer3_mean_attention/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:transformer3_mean_attention/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:transformer3_mean_attention/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:transformer3_mean_attention/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:transformer3_mean_attention/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:transformer3_mean_attention/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:transformer3_mean_attention/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:transformer3_mean_attention/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_attention/seed43:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8245918.062718535,
+        "recomputed": 8245918.062718535
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_attention/seed43:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 23178482.87468721,
+        "recomputed": 23178482.87468721
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_attention/seed43:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6672423025206269,
+        "recomputed": 0.6672423025206269
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:transformer3_mean_attention/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:transformer3_mean_attention/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:transformer3_mean_attention/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:transformer3_mean_attention/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:transformer3_mean_attention/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:transformer3_mean_attention/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:transformer3_mean_attention/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:transformer3_mean_attention/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:transformer3_mean_attention/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:transformer3_mean_attention/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_attention/seed44:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8003564.440423159,
+        "recomputed": 8003564.440423159
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_attention/seed44:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 24450502.347083088,
+        "recomputed": 24450502.347083088
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_attention/seed44:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6297170877715625,
+        "recomputed": 0.6297170877715625
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:transformer3_mean_attention/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:transformer3_mean_attention/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:transformer3_mean_attention/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:transformer3_mean_attention/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:transformer3_mean_attention/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:transformer3_mean_attention/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:transformer3_mean_attention/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:transformer3_mean_attention/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:transformer3_mean_attention/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:transformer3_mean_attention/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_attention/seed45:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8110847.568670621,
+        "recomputed": 8110847.568670621
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_attention/seed45:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 24179786.60359553,
+        "recomputed": 24179786.60359553
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_attention/seed45:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6378712333551756,
+        "recomputed": 0.6378712333551756
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:transformer3_mean_attention/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:transformer3_mean_attention/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:transformer3_mean_attention/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:transformer3_mean_attention/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:transformer3_mean_attention/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:transformer3_mean_attention/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:transformer3_mean_attention/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:transformer3_mean_attention/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:transformer3_mean_attention/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:transformer3_mean_attention/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_attention/seed46:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 7833511.994851565,
+        "recomputed": 7833511.994851565
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_attention/seed46:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 23168633.31837734,
+        "recomputed": 23168633.31837734
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_attention/seed46:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.667525049179788,
+        "recomputed": 0.667525049179788
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:transformer3_mean_attention/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:transformer3_mean_attention/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:transformer3_mean_noattention/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:transformer3_mean_noattention/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:transformer3_mean_noattention/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:transformer3_mean_noattention/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:transformer3_mean_noattention/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:transformer3_mean_noattention/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:transformer3_mean_noattention/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:transformer3_mean_noattention/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_noattention/seed42:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8125609.223588205,
+        "recomputed": 8125609.223588205
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_noattention/seed42:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 22803683.854328465,
+        "recomputed": 22803683.854328465
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_noattention/seed42:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6779167640648915,
+        "recomputed": 0.6779167640648915
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:transformer3_mean_noattention/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:transformer3_mean_noattention/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:transformer3_mean_noattention/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:transformer3_mean_noattention/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:transformer3_mean_noattention/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:transformer3_mean_noattention/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:transformer3_mean_noattention/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:transformer3_mean_noattention/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:transformer3_mean_noattention/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:transformer3_mean_noattention/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_noattention/seed43:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8224606.994825068,
+        "recomputed": 8224606.994825068
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_noattention/seed43:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 23298205.661578126,
+        "recomputed": 23298205.661578126
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_noattention/seed43:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6637958675148619,
+        "recomputed": 0.6637958675148619
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:transformer3_mean_noattention/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:transformer3_mean_noattention/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:transformer3_mean_noattention/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:transformer3_mean_noattention/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:transformer3_mean_noattention/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:transformer3_mean_noattention/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:transformer3_mean_noattention/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:transformer3_mean_noattention/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:transformer3_mean_noattention/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:transformer3_mean_noattention/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_noattention/seed44:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 7988305.182896273,
+        "recomputed": 7988305.182896273
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_noattention/seed44:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 22375893.520302434,
+        "recomputed": 22375893.520302434
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_noattention/seed44:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6898877860816006,
+        "recomputed": 0.6898877860816006
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:transformer3_mean_noattention/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:transformer3_mean_noattention/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:transformer3_mean_noattention/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:transformer3_mean_noattention/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:transformer3_mean_noattention/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:transformer3_mean_noattention/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:transformer3_mean_noattention/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:transformer3_mean_noattention/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:transformer3_mean_noattention/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:transformer3_mean_noattention/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_noattention/seed45:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8262902.877145845,
+        "recomputed": 8262902.877145845
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_noattention/seed45:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 23863514.682590485,
+        "recomputed": 23863514.682590485
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_noattention/seed45:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6472825758134859,
+        "recomputed": 0.6472825758134859
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:transformer3_mean_noattention/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:transformer3_mean_noattention/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "Run hashes:transformer3_mean_noattention/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Run identity/configuration:transformer3_mean_noattention/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous epoch log:transformer3_mean_noattention/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Validation checkpoint selection:transformer3_mean_noattention/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Stopping rule:transformer3_mean_noattention/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Parameter count:transformer3_mean_noattention/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded validation loss:transformer3_mean_noattention/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive test predictions:transformer3_mean_noattention/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_noattention/seed46:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8213936.685206435,
+        "recomputed": 8213936.685206435
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_noattention/seed46:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 23832597.05071278,
+        "recomputed": 23832597.05071278
+      }
+    },
+    {
+      "name": "Run test metrics:transformer3_mean_noattention/seed46:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6481959469767979,
+        "recomputed": 0.6481959469767979
+      }
+    },
+    {
+      "name": "Run CSV identities/targets:transformer3_mean_noattention/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Run CSV predictions:transformer3_mean_noattention/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Predeclared family and validation-selected seed",
+      "status": "PASS"
+    },
+    {
+      "name": "Selected research checkpoint hash",
+      "status": "PASS"
+    },
+    {
+      "name": "Deployment tensors equal selected checkpoint",
+      "status": "PASS"
+    },
+    {
+      "name": "Family aggregate run count:original_mlp",
+      "status": "PASS"
+    },
+    {
+      "name": "Family mean:original_mlp/mae_kzt",
+      "status": "PASS"
+    },
+    {
+      "name": "Family sd_ddof1:original_mlp/mae_kzt",
+      "status": "PASS"
+    },
+    {
+      "name": "Family mean:original_mlp/rmse_kzt",
+      "status": "PASS"
+    },
+    {
+      "name": "Family sd_ddof1:original_mlp/rmse_kzt",
+      "status": "PASS"
+    },
+    {
+      "name": "Family mean:original_mlp/r2",
+      "status": "PASS"
+    },
+    {
+      "name": "Family sd_ddof1:original_mlp/r2",
+      "status": "PASS"
+    },
+    {
+      "name": "Representative seed chosen by validation:original_mlp",
+      "status": "PASS"
+    },
+    {
+      "name": "Representative metrics:original_mlp:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8186664.237840091,
+        "recomputed": 8186664.237840091
+      }
+    },
+    {
+      "name": "Representative metrics:original_mlp:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 22747414.35131507,
+        "recomputed": 22747414.35131507
+      }
+    },
+    {
+      "name": "Representative metrics:original_mlp:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6795043236316591,
+        "recomputed": 0.6795043236316591
+      }
+    },
+    {
+      "name": "Family aggregate run count:residual_mlp",
+      "status": "PASS"
+    },
+    {
+      "name": "Family mean:residual_mlp/mae_kzt",
+      "status": "PASS"
+    },
+    {
+      "name": "Family sd_ddof1:residual_mlp/mae_kzt",
+      "status": "PASS"
+    },
+    {
+      "name": "Family mean:residual_mlp/rmse_kzt",
+      "status": "PASS"
+    },
+    {
+      "name": "Family sd_ddof1:residual_mlp/rmse_kzt",
+      "status": "PASS"
+    },
+    {
+      "name": "Family mean:residual_mlp/r2",
+      "status": "PASS"
+    },
+    {
+      "name": "Family sd_ddof1:residual_mlp/r2",
+      "status": "PASS"
+    },
+    {
+      "name": "Representative seed chosen by validation:residual_mlp",
+      "status": "PASS"
+    },
+    {
+      "name": "Representative metrics:residual_mlp:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 7868157.097104567,
+        "recomputed": 7868157.097104567
+      }
+    },
+    {
+      "name": "Representative metrics:residual_mlp:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 22406747.111229483,
+        "recomputed": 22406747.111229483
+      }
+    },
+    {
+      "name": "Representative metrics:residual_mlp:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6890319836549772,
+        "recomputed": 0.6890319836549772
+      }
+    },
+    {
+      "name": "Family aggregate run count:transformer3_cls",
+      "status": "PASS"
+    },
+    {
+      "name": "Family mean:transformer3_cls/mae_kzt",
+      "status": "PASS"
+    },
+    {
+      "name": "Family sd_ddof1:transformer3_cls/mae_kzt",
+      "status": "PASS"
+    },
+    {
+      "name": "Family mean:transformer3_cls/rmse_kzt",
+      "status": "PASS"
+    },
+    {
+      "name": "Family sd_ddof1:transformer3_cls/rmse_kzt",
+      "status": "PASS"
+    },
+    {
+      "name": "Family mean:transformer3_cls/r2",
+      "status": "PASS"
+    },
+    {
+      "name": "Family sd_ddof1:transformer3_cls/r2",
+      "status": "PASS"
+    },
+    {
+      "name": "Representative seed chosen by validation:transformer3_cls",
+      "status": "PASS"
+    },
+    {
+      "name": "Representative metrics:transformer3_cls:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 7954864.17536429,
+        "recomputed": 7954864.17536429
+      }
+    },
+    {
+      "name": "Representative metrics:transformer3_cls:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 22815345.39906654,
+        "recomputed": 22815345.39906654
+      }
+    },
+    {
+      "name": "Representative metrics:transformer3_cls:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6775872604220553,
+        "recomputed": 0.6775872604220553
+      }
+    },
+    {
+      "name": "Family aggregate run count:transformer1_cls",
+      "status": "PASS"
+    },
+    {
+      "name": "Family mean:transformer1_cls/mae_kzt",
+      "status": "PASS"
+    },
+    {
+      "name": "Family sd_ddof1:transformer1_cls/mae_kzt",
+      "status": "PASS"
+    },
+    {
+      "name": "Family mean:transformer1_cls/rmse_kzt",
+      "status": "PASS"
+    },
+    {
+      "name": "Family sd_ddof1:transformer1_cls/rmse_kzt",
+      "status": "PASS"
+    },
+    {
+      "name": "Family mean:transformer1_cls/r2",
+      "status": "PASS"
+    },
+    {
+      "name": "Family sd_ddof1:transformer1_cls/r2",
+      "status": "PASS"
+    },
+    {
+      "name": "Representative seed chosen by validation:transformer1_cls",
+      "status": "PASS"
+    },
+    {
+      "name": "Representative metrics:transformer1_cls:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8145906.615061826,
+        "recomputed": 8145906.615061826
+      }
+    },
+    {
+      "name": "Representative metrics:transformer1_cls:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 24894604.01097138,
+        "recomputed": 24894604.01097138
+      }
+    },
+    {
+      "name": "Representative metrics:transformer1_cls:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6161438146588517,
+        "recomputed": 0.6161438146588517
+      }
+    },
+    {
+      "name": "Family aggregate run count:transformer3_mean_attention",
+      "status": "PASS"
+    },
+    {
+      "name": "Family mean:transformer3_mean_attention/mae_kzt",
+      "status": "PASS"
+    },
+    {
+      "name": "Family sd_ddof1:transformer3_mean_attention/mae_kzt",
+      "status": "PASS"
+    },
+    {
+      "name": "Family mean:transformer3_mean_attention/rmse_kzt",
+      "status": "PASS"
+    },
+    {
+      "name": "Family sd_ddof1:transformer3_mean_attention/rmse_kzt",
+      "status": "PASS"
+    },
+    {
+      "name": "Family mean:transformer3_mean_attention/r2",
+      "status": "PASS"
+    },
+    {
+      "name": "Family sd_ddof1:transformer3_mean_attention/r2",
+      "status": "PASS"
+    },
+    {
+      "name": "Representative seed chosen by validation:transformer3_mean_attention",
+      "status": "PASS"
+    },
+    {
+      "name": "Representative metrics:transformer3_mean_attention:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8003564.440423159,
+        "recomputed": 8003564.440423159
+      }
+    },
+    {
+      "name": "Representative metrics:transformer3_mean_attention:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 24450502.347083088,
+        "recomputed": 24450502.347083088
+      }
+    },
+    {
+      "name": "Representative metrics:transformer3_mean_attention:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6297170877715625,
+        "recomputed": 0.6297170877715625
+      }
+    },
+    {
+      "name": "Family aggregate run count:transformer3_mean_noattention",
+      "status": "PASS"
+    },
+    {
+      "name": "Family mean:transformer3_mean_noattention/mae_kzt",
+      "status": "PASS"
+    },
+    {
+      "name": "Family sd_ddof1:transformer3_mean_noattention/mae_kzt",
+      "status": "PASS"
+    },
+    {
+      "name": "Family mean:transformer3_mean_noattention/rmse_kzt",
+      "status": "PASS"
+    },
+    {
+      "name": "Family sd_ddof1:transformer3_mean_noattention/rmse_kzt",
+      "status": "PASS"
+    },
+    {
+      "name": "Family mean:transformer3_mean_noattention/r2",
+      "status": "PASS"
+    },
+    {
+      "name": "Family sd_ddof1:transformer3_mean_noattention/r2",
+      "status": "PASS"
+    },
+    {
+      "name": "Representative seed chosen by validation:transformer3_mean_noattention",
+      "status": "PASS"
+    },
+    {
+      "name": "Representative metrics:transformer3_mean_noattention:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8262902.877145845,
+        "recomputed": 8262902.877145845
+      }
+    },
+    {
+      "name": "Representative metrics:transformer3_mean_noattention:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 23863514.682590485,
+        "recomputed": 23863514.682590485
+      }
+    },
+    {
+      "name": "Representative metrics:transformer3_mean_noattention:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6472825758134859,
+        "recomputed": 0.6472825758134859
+      }
+    },
+    {
+      "name": "Independent inference versus deployment wrapper",
+      "status": "PASS"
+    },
+    {
+      "name": "Saved test row order and actual prices",
+      "status": "PASS"
+    },
+    {
+      "name": "Saved calibration row order and actual prices",
+      "status": "PASS"
+    },
+    {
+      "name": "Saved selected test predictions",
+      "status": "PASS"
+    },
+    {
+      "name": "Saved calibration predictions",
+      "status": "PASS"
+    },
+    {
+      "name": "Selected interval:calibration_n",
+      "status": "PASS"
+    },
+    {
+      "name": "Selected interval:quantile_rank_one_based",
+      "status": "PASS"
+    },
+    {
+      "name": "Selected interval:radius_kzt",
+      "status": "PASS"
+    },
+    {
+      "name": "Selected interval:nominal_coverage",
+      "status": "PASS"
+    },
+    {
+      "name": "Selected interval:test_n",
+      "status": "PASS"
+    },
+    {
+      "name": "Selected interval:test_coverage",
+      "status": "PASS"
+    },
+    {
+      "name": "Selected interval:test_mean_width_kzt",
+      "status": "PASS"
+    },
+    {
+      "name": "Checkpoint calibration radius",
+      "status": "PASS"
+    },
+    {
+      "name": "Saved test interval bounds",
+      "status": "PASS"
+    },
+    {
+      "name": "Primary metric label",
+      "status": "PASS"
+    },
+    {
+      "name": "Primary deployed metric:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 7954864.17536429,
+        "recomputed": 7954864.17536429
+      }
+    },
+    {
+      "name": "Primary deployed metric:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 22815345.39906654,
+        "recomputed": 22815345.39906654
+      }
+    },
+    {
+      "name": "Primary deployed metric:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.6775872604220553,
+        "recomputed": 0.6775872604220553
+      }
+    },
+    {
+      "name": "Historical baseline rows unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "Historical baseline:median:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 19338890.398510244,
+        "recomputed": 19338890.398510244
+      }
+    },
+    {
+      "name": "Historical baseline:median:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 41322639.65034732,
+        "recomputed": 41322639.65034732
+      }
+    },
+    {
+      "name": "Historical baseline:median:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": -0.057631093320277715,
+        "recomputed": -0.057631093320277715
+      }
+    },
+    {
+      "name": "Historical baseline CSV:median",
+      "status": "PASS"
+    },
+    {
+      "name": "Historical baseline:ridge:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8749559.360559823,
+        "recomputed": 8749559.360559823
+      }
+    },
+    {
+      "name": "Historical baseline:ridge:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 20135520.972144738,
+        "recomputed": 20135520.972144738
+      }
+    },
+    {
+      "name": "Historical baseline:ridge:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.748878533149036,
+        "recomputed": 0.748878533149036
+      }
+    },
+    {
+      "name": "Historical baseline CSV:ridge",
+      "status": "PASS"
+    },
+    {
+      "name": "Historical baseline:hgb:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 7552907.0570458695,
+        "recomputed": 7552907.0570458695
+      }
+    },
+    {
+      "name": "Historical baseline:hgb:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 20297325.208977014,
+        "recomputed": 20297325.208977014
+      }
+    },
+    {
+      "name": "Historical baseline:hgb:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.7448264131215401,
+        "recomputed": 0.7448264131215401
+      }
+    },
+    {
+      "name": "Historical baseline CSV:hgb",
+      "status": "PASS"
+    },
+    {
+      "name": "Selected DALE bins/counts:area_m2",
+      "status": "PASS"
+    },
+    {
+      "name": "Selected DALE derivatives:area_m2",
+      "status": "PASS"
+    },
+    {
+      "name": "Selected DALE integration/centering:area_m2",
+      "status": "PASS"
+    },
+    {
+      "name": "Selected DALE bins/counts:rooms",
+      "status": "PASS"
+    },
+    {
+      "name": "Selected DALE derivatives:rooms",
+      "status": "PASS"
+    },
+    {
+      "name": "Selected DALE integration/centering:rooms",
+      "status": "PASS"
+    },
+    {
+      "name": "Selected DALE bins/counts:current_floor",
+      "status": "PASS"
+    },
+    {
+      "name": "Selected DALE derivatives:current_floor",
+      "status": "PASS"
+    },
+    {
+      "name": "Selected DALE integration/centering:current_floor",
+      "status": "PASS"
+    },
+    {
+      "name": "Selected DALE bins/counts:total_floors",
+      "status": "PASS"
+    },
+    {
+      "name": "Selected DALE derivatives:total_floors",
+      "status": "PASS"
+    },
+    {
+      "name": "Selected DALE integration/centering:total_floors",
+      "status": "PASS"
+    },
+    {
+      "name": "Selected DALE bins/counts:year_of_construction",
+      "status": "PASS"
+    },
+    {
+      "name": "Selected DALE derivatives:year_of_construction",
+      "status": "PASS"
+    },
+    {
+      "name": "Selected DALE integration/centering:year_of_construction",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability mean/SD:area_m2",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability individual curve:area_m2/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability individual curve:area_m2/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability individual curve:area_m2/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability individual curve:area_m2/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability individual curve:area_m2/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability mean/SD:rooms",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability individual curve:rooms/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability individual curve:rooms/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability individual curve:rooms/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability individual curve:rooms/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability individual curve:rooms/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability mean/SD:current_floor",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability individual curve:current_floor/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability individual curve:current_floor/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability individual curve:current_floor/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability individual curve:current_floor/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability individual curve:current_floor/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability mean/SD:total_floors",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability individual curve:total_floors/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability individual curve:total_floors/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability individual curve:total_floors/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability individual curve:total_floors/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability individual curve:total_floors/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability mean/SD:year_of_construction",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability individual curve:year_of_construction/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability individual curve:year_of_construction/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability individual curve:year_of_construction/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability individual curve:year_of_construction/seed45",
+      "status": "PASS"
+    },
+    {
+      "name": "DALE stability individual curve:year_of_construction/seed46",
+      "status": "PASS"
+    },
+    {
+      "name": "Trained numeric gradients finite",
+      "status": "PASS"
+    },
+    {
+      "name": "Trained KZT autograd versus two-step finite difference",
+      "status": "PASS",
+      "detail": [
+        {
+          "step_scale": 0.0001,
+          "max_abs_kzt_per_unit": 3.435995620675385,
+          "max_scaled_error": 4.201329428060634e-07
+        },
+        {
+          "step_scale": 5e-05,
+          "max_abs_kzt_per_unit": 0.8603723365813494,
+          "max_scaled_error": 1.0520117065975769e-07
+        }
+      ]
+    },
+    {
+      "name": "Selected batch-independent predictions",
+      "status": "PASS"
+    },
+    {
+      "name": "Train-price quartile boundaries and diagnostic-only flag",
+      "status": "PASS"
+    },
+    {
+      "name": "Subgroup size:district/Астана",
+      "status": "PASS"
+    },
+    {
+      "name": "Subgroup metrics:district/Астана:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 25861383.776966102,
+        "recomputed": 25861383.776966102
+      }
+    },
+    {
+      "name": "Subgroup metrics:district/Астана:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 94554459.42531581,
+        "recomputed": 94554459.42531581
+      }
+    },
+    {
+      "name": "Subgroup metrics:district/Астана:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.4877519098330909,
+        "recomputed": 0.4877519098330909
+      }
+    },
+    {
+      "name": "Subgroup coverage:district/Астана",
+      "status": "PASS"
+    },
+    {
+      "name": "Subgroup size:district/Астана, Алматы р-н",
+      "status": "PASS"
+    },
+    {
+      "name": "Subgroup metrics:district/Астана, Алматы р-н:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 5879303.9029027885,
+        "recomputed": 5879303.9029027885
+      }
+    },
+    {
+      "name": "Subgroup metrics:district/Астана, Алматы р-н:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 9854033.697950386,
+        "recomputed": 9854033.697950386
+      }
+    },
+    {
+      "name": "Subgroup metrics:district/Астана, Алматы р-н:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.8772010782858412,
+        "recomputed": 0.8772010782858412
+      }
+    },
+    {
+      "name": "Subgroup coverage:district/Астана, Алматы р-н",
+      "status": "PASS"
+    },
+    {
+      "name": "Subgroup size:district/Астана, Есильский р-н",
+      "status": "PASS"
+    },
+    {
+      "name": "Subgroup metrics:district/Астана, Есильский р-н:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 9216170.670186436,
+        "recomputed": 9216170.670186436
+      }
+    },
+    {
+      "name": "Subgroup metrics:district/Астана, Есильский р-н:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 14559852.250118956,
+        "recomputed": 14559852.250118956
+      }
+    },
+    {
+      "name": "Subgroup metrics:district/Астана, Есильский р-н:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.7800977643882858,
+        "recomputed": 0.7800977643882858
+      }
+    },
+    {
+      "name": "Subgroup coverage:district/Астана, Есильский р-н",
+      "status": "PASS"
+    },
+    {
+      "name": "Subgroup size:district/Астана, Нура р-н",
+      "status": "PASS"
+    },
+    {
+      "name": "Subgroup metrics:district/Астана, Нура р-н:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 7082052.039732185,
+        "recomputed": 7082052.039732185
+      }
+    },
+    {
+      "name": "Subgroup metrics:district/Астана, Нура р-н:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 11721094.418381577,
+        "recomputed": 11721094.418381577
+      }
+    },
+    {
+      "name": "Subgroup metrics:district/Астана, Нура р-н:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.8215322679156702,
+        "recomputed": 0.8215322679156702
+      }
+    },
+    {
+      "name": "Subgroup coverage:district/Астана, Нура р-н",
+      "status": "PASS"
+    },
+    {
+      "name": "Subgroup size:district/Астана, Сарайшык р-н",
+      "status": "PASS"
+    },
+    {
+      "name": "Subgroup metrics:district/Астана, Сарайшык р-н:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 10055373.338318828,
+        "recomputed": 10055373.338318828
+      }
+    },
+    {
+      "name": "Subgroup metrics:district/Астана, Сарайшык р-н:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 25643740.395905457,
+        "recomputed": 25643740.395905457
+      }
+    },
+    {
+      "name": "Subgroup metrics:district/Астана, Сарайшык р-н:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.7100304542992557,
+        "recomputed": 0.7100304542992557
+      }
+    },
+    {
+      "name": "Subgroup coverage:district/Астана, Сарайшык р-н",
+      "status": "PASS"
+    },
+    {
+      "name": "Subgroup size:district/Астана, Сарыарка р-н",
+      "status": "PASS"
+    },
+    {
+      "name": "Subgroup metrics:district/Астана, Сарыарка р-н:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 3957095.480529628,
+        "recomputed": 3957095.480529628
+      }
+    },
+    {
+      "name": "Subgroup metrics:district/Астана, Сарыарка р-н:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 6243406.35656236,
+        "recomputed": 6243406.35656236
+      }
+    },
+    {
+      "name": "Subgroup metrics:district/Астана, Сарыарка р-н:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.8513745138676218,
+        "recomputed": 0.8513745138676218
+      }
+    },
+    {
+      "name": "Subgroup coverage:district/Астана, Сарыарка р-н",
+      "status": "PASS"
+    },
+    {
+      "name": "Subgroup size:district/Астана, р-н Байконур",
+      "status": "PASS"
+    },
+    {
+      "name": "Subgroup metrics:district/Астана, р-н Байконур:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 6060118.682876443,
+        "recomputed": 6060118.682876443
+      }
+    },
+    {
+      "name": "Subgroup metrics:district/Астана, р-н Байконур:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 12293882.692399312,
+        "recomputed": 12293882.692399312
+      }
+    },
+    {
+      "name": "Subgroup metrics:district/Астана, р-н Байконур:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.665553012569891,
+        "recomputed": 0.665553012569891
+      }
+    },
+    {
+      "name": "Subgroup coverage:district/Астана, р-н Байконур",
+      "status": "PASS"
+    },
+    {
+      "name": "Subgroup size:train_price_quartiles/0",
+      "status": "PASS"
+    },
+    {
+      "name": "Subgroup metrics:train_price_quartiles/0:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 2696757.9399587093,
+        "recomputed": 2696757.9399587093
+      }
+    },
+    {
+      "name": "Subgroup metrics:train_price_quartiles/0:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 3518351.9688608837,
+        "recomputed": 3518351.9688608837
+      }
+    },
+    {
+      "name": "Subgroup metrics:train_price_quartiles/0:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.3318865866995141,
+        "recomputed": 0.3318865866995141
+      }
+    },
+    {
+      "name": "Subgroup coverage:train_price_quartiles/0",
+      "status": "PASS"
+    },
+    {
+      "name": "Subgroup size:train_price_quartiles/1",
+      "status": "PASS"
+    },
+    {
+      "name": "Subgroup metrics:train_price_quartiles/1:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 3802380.7943878854,
+        "recomputed": 3802380.7943878854
+      }
+    },
+    {
+      "name": "Subgroup metrics:train_price_quartiles/1:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 5319475.708391926,
+        "recomputed": 5319475.708391926
+      }
+    },
+    {
+      "name": "Subgroup metrics:train_price_quartiles/1:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": -2.3991557784130007,
+        "recomputed": -2.3991557784130007
+      }
+    },
+    {
+      "name": "Subgroup coverage:train_price_quartiles/1",
+      "status": "PASS"
+    },
+    {
+      "name": "Subgroup size:train_price_quartiles/2",
+      "status": "PASS"
+    },
+    {
+      "name": "Subgroup metrics:train_price_quartiles/2:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 6406801.238224307,
+        "recomputed": 6406801.238224307
+      }
+    },
+    {
+      "name": "Subgroup metrics:train_price_quartiles/2:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 8428967.175482638,
+        "recomputed": 8428967.175482638
+      }
+    },
+    {
+      "name": "Subgroup metrics:train_price_quartiles/2:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": -2.682022912085996,
+        "recomputed": -2.682022912085996
+      }
+    },
+    {
+      "name": "Subgroup coverage:train_price_quartiles/2",
+      "status": "PASS"
+    },
+    {
+      "name": "Subgroup size:train_price_quartiles/3",
+      "status": "PASS"
+    },
+    {
+      "name": "Subgroup metrics:train_price_quartiles/3:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 19570987.394344494,
+        "recomputed": 19570987.394344494
+      }
+    },
+    {
+      "name": "Subgroup metrics:train_price_quartiles/3:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "saved": 45433049.319781184,
+        "recomputed": 45433049.319781184
+      }
+    },
+    {
+      "name": "Subgroup metrics:train_price_quartiles/3:r2",
+      "status": "PASS",
+      "detail": {
+        "saved": 0.4734095555275696,
+        "recomputed": 0.4734095555275696
+      }
+    },
+    {
+      "name": "Subgroup coverage:train_price_quartiles/3",
+      "status": "PASS"
+    },
+    {
+      "name": "Final artifact hash:model.pt",
+      "status": "PASS"
+    },
+    {
+      "name": "Final artifact hash:metadata.json",
+      "status": "PASS"
+    },
+    {
+      "name": "Final artifact hash:predictions.csv",
+      "status": "PASS"
+    },
+    {
+      "name": "Final artifact hash:calibration_predictions.csv",
+      "status": "PASS"
+    },
+    {
+      "name": "Final artifact hash:split_indices.json",
+      "status": "PASS"
+    },
+    {
+      "name": "Final artifact hash:dale.json",
+      "status": "PASS"
+    },
+    {
+      "name": "Final artifact hash:gradient_verification.json",
+      "status": "PASS"
+    },
+    {
+      "name": "Final artifact hash:dale_stability.json",
+      "status": "PASS"
+    },
+    {
+      "name": "Final artifact hash:error_analysis.json",
+      "status": "PASS"
+    },
+    {
+      "name": "Final artifact hash:attention_example.json",
+      "status": "PASS"
+    },
+    {
+      "name": "Final artifact hash:training_history.csv",
+      "status": "PASS"
+    },
+    {
+      "name": "Results/metadata identity",
+      "status": "PASS"
+    },
+    {
+      "name": "Final scientific source hash:deep_models.py",
+      "status": "PASS"
+    },
+    {
+      "name": "Final scientific source hash:deep_train.py",
+      "status": "PASS"
+    },
+    {
+      "name": "Final scientific source hash:deep_predictor.py",
+      "status": "PASS"
+    },
+    {
+      "name": "Final scientific source hash:finalize_deep.py",
+      "status": "PASS"
+    },
+    {
+      "name": "Final scientific source hash:predictor.py",
+      "status": "PASS"
+    },
+    {
+      "name": "Final scientific source hash:dale.py",
+      "status": "PASS"
+    },
+    {
+      "name": "Finalization seal",
+      "status": "PASS"
+    }
+  ],
+  "recomputed": {
+    "runs": [
+      {
+        "family": "original_mlp",
+        "seed": 42,
+        "validation_mse": 0.145306795835495,
+        "loaded_validation_mse": 0.145306795835495,
+        "metrics": {
+          "mae_kzt": 8186664.237840091,
+          "rmse_kzt": 22747414.35131507,
+          "r2": 0.6795043236316591
+        },
+        "best_epoch": 22,
+        "parameter_count": 13441
+      },
+      {
+        "family": "original_mlp",
+        "seed": 43,
+        "validation_mse": 0.14909814298152924,
+        "loaded_validation_mse": 0.14909814298152924,
+        "metrics": {
+          "mae_kzt": 8090356.521707157,
+          "rmse_kzt": 20833628.412747618,
+          "r2": 0.7311636899735234
+        },
+        "best_epoch": 26,
+        "parameter_count": 13441
+      },
+      {
+        "family": "original_mlp",
+        "seed": 44,
+        "validation_mse": 0.15277141332626343,
+        "loaded_validation_mse": 0.15277141332626343,
+        "metrics": {
+          "mae_kzt": 8291358.3785700435,
+          "rmse_kzt": 23058803.599680886,
+          "r2": 0.6706697387766811
+        },
+        "best_epoch": 18,
+        "parameter_count": 13441
+      },
+      {
+        "family": "original_mlp",
+        "seed": 45,
+        "validation_mse": 0.14787523448467255,
+        "loaded_validation_mse": 0.14787523448467255,
+        "metrics": {
+          "mae_kzt": 8193864.014717431,
+          "rmse_kzt": 22615958.158952486,
+          "r2": 0.6831978778734938
+        },
+        "best_epoch": 22,
+        "parameter_count": 13441
+      },
+      {
+        "family": "original_mlp",
+        "seed": 46,
+        "validation_mse": 0.14887942373752594,
+        "loaded_validation_mse": 0.14887942373752594,
+        "metrics": {
+          "mae_kzt": 8062129.816160688,
+          "rmse_kzt": 19000533.663322203,
+          "r2": 0.7763907854223024
+        },
+        "best_epoch": 35,
+        "parameter_count": 13441
+      },
+      {
+        "family": "residual_mlp",
+        "seed": 42,
+        "validation_mse": 0.14805951714515686,
+        "loaded_validation_mse": 0.14805951714515686,
+        "metrics": {
+          "mae_kzt": 7850044.191287542,
+          "rmse_kzt": 21005786.454646673,
+          "r2": 0.726702291496508
+        },
+        "best_epoch": 15,
+        "parameter_count": 59041
+      },
+      {
+        "family": "residual_mlp",
+        "seed": 43,
+        "validation_mse": 0.14455370604991913,
+        "loaded_validation_mse": 0.14455370604991913,
+        "metrics": {
+          "mae_kzt": 7868157.097104567,
+          "rmse_kzt": 22406747.111229483,
+          "r2": 0.6890319836549772
+        },
+        "best_epoch": 10,
+        "parameter_count": 59041
+      },
+      {
+        "family": "residual_mlp",
+        "seed": 44,
+        "validation_mse": 0.14492687582969666,
+        "loaded_validation_mse": 0.14492687582969666,
+        "metrics": {
+          "mae_kzt": 8099556.944864179,
+          "rmse_kzt": 22363110.04814389,
+          "r2": 0.69024202252205
+        },
+        "best_epoch": 19,
+        "parameter_count": 59041
+      },
+      {
+        "family": "residual_mlp",
+        "seed": 45,
+        "validation_mse": 0.1478331983089447,
+        "loaded_validation_mse": 0.1478331983089447,
+        "metrics": {
+          "mae_kzt": 8064192.453374314,
+          "rmse_kzt": 23591101.037460547,
+          "r2": 0.6552894944697787
+        },
+        "best_epoch": 10,
+        "parameter_count": 59041
+      },
+      {
+        "family": "residual_mlp",
+        "seed": 46,
+        "validation_mse": 0.1471351534128189,
+        "loaded_validation_mse": 0.1471351534128189,
+        "metrics": {
+          "mae_kzt": 7872872.159828781,
+          "rmse_kzt": 20540801.392323725,
+          "r2": 0.7386678358554484
+        },
+        "best_epoch": 23,
+        "parameter_count": 59041
+      },
+      {
+        "family": "transformer3_cls",
+        "seed": 42,
+        "validation_mse": 0.14073973894119263,
+        "loaded_validation_mse": 0.14073973894119263,
+        "metrics": {
+          "mae_kzt": 8243903.457254682,
+          "rmse_kzt": 24786327.012458988,
+          "r2": 0.6194756538508971
+        },
+        "best_epoch": 116,
+        "parameter_count": 26753
+      },
+      {
+        "family": "transformer3_cls",
+        "seed": 43,
+        "validation_mse": 0.14160209894180298,
+        "loaded_validation_mse": 0.14160209894180298,
+        "metrics": {
+          "mae_kzt": 8184059.804554248,
+          "rmse_kzt": 24368766.241340432,
+          "r2": 0.6321886031028185
+        },
+        "best_epoch": 95,
+        "parameter_count": 26753
+      },
+      {
+        "family": "transformer3_cls",
+        "seed": 44,
+        "validation_mse": 0.13467270135879517,
+        "loaded_validation_mse": 0.13467270135879517,
+        "metrics": {
+          "mae_kzt": 7954864.17536429,
+          "rmse_kzt": 22815345.39906654,
+          "r2": 0.6775872604220553
+        },
+        "best_epoch": 135,
+        "parameter_count": 26753
+      },
+      {
+        "family": "transformer3_cls",
+        "seed": 45,
+        "validation_mse": 0.13941428065299988,
+        "loaded_validation_mse": 0.13941428065299988,
+        "metrics": {
+          "mae_kzt": 7956287.528643448,
+          "rmse_kzt": 24063707.102067556,
+          "r2": 0.6413398186904912
+        },
+        "best_epoch": 111,
+        "parameter_count": 26753
+      },
+      {
+        "family": "transformer3_cls",
+        "seed": 46,
+        "validation_mse": 0.14536723494529724,
+        "loaded_validation_mse": 0.14536723494529724,
+        "metrics": {
+          "mae_kzt": 8102454.52312738,
+          "rmse_kzt": 24336675.59921854,
+          "r2": 0.6331566892214062
+        },
+        "best_epoch": 73,
+        "parameter_count": 26753
+      },
+      {
+        "family": "transformer1_cls",
+        "seed": 42,
+        "validation_mse": 0.14395342767238617,
+        "loaded_validation_mse": 0.14395342767238617,
+        "metrics": {
+          "mae_kzt": 8149256.778840514,
+          "rmse_kzt": 24335282.959056593,
+          "r2": 0.6331986724502452
+        },
+        "best_epoch": 182,
+        "parameter_count": 9665
+      },
+      {
+        "family": "transformer1_cls",
+        "seed": 43,
+        "validation_mse": 0.14083591103553772,
+        "loaded_validation_mse": 0.14083591103553772,
+        "metrics": {
+          "mae_kzt": 8061728.63243535,
+          "rmse_kzt": 23606131.82755639,
+          "r2": 0.654850098119691
+        },
+        "best_epoch": 141,
+        "parameter_count": 9665
+      },
+      {
+        "family": "transformer1_cls",
+        "seed": 44,
+        "validation_mse": 0.14180150628089905,
+        "loaded_validation_mse": 0.14180150628089905,
+        "metrics": {
+          "mae_kzt": 8040989.322137059,
+          "rmse_kzt": 22820817.368757766,
+          "r2": 0.6774325887068096
+        },
+        "best_epoch": 156,
+        "parameter_count": 9665
+      },
+      {
+        "family": "transformer1_cls",
+        "seed": 45,
+        "validation_mse": 0.1395547091960907,
+        "loaded_validation_mse": 0.1395547091960907,
+        "metrics": {
+          "mae_kzt": 8145906.615061826,
+          "rmse_kzt": 24894604.01097138,
+          "r2": 0.6161438146588517
+        },
+        "best_epoch": 123,
+        "parameter_count": 9665
+      },
+      {
+        "family": "transformer1_cls",
+        "seed": 46,
+        "validation_mse": 0.14075349271297455,
+        "loaded_validation_mse": 0.14075349271297455,
+        "metrics": {
+          "mae_kzt": 8059110.572205361,
+          "rmse_kzt": 24018754.06809159,
+          "r2": 0.6426785819835958
+        },
+        "best_epoch": 148,
+        "parameter_count": 9665
+      },
+      {
+        "family": "transformer3_mean_attention",
+        "seed": 42,
+        "validation_mse": 0.14378958940505981,
+        "loaded_validation_mse": 0.14378958940505981,
+        "metrics": {
+          "mae_kzt": 8239800.164681868,
+          "rmse_kzt": 24171567.292541157,
+          "r2": 0.6381173846665207
+        },
+        "best_epoch": 58,
+        "parameter_count": 26721
+      },
+      {
+        "family": "transformer3_mean_attention",
+        "seed": 43,
+        "validation_mse": 0.14079850912094116,
+        "loaded_validation_mse": 0.14079850912094116,
+        "metrics": {
+          "mae_kzt": 8245918.062718535,
+          "rmse_kzt": 23178482.87468721,
+          "r2": 0.6672423025206269
+        },
+        "best_epoch": 111,
+        "parameter_count": 26721
+      },
+      {
+        "family": "transformer3_mean_attention",
+        "seed": 44,
+        "validation_mse": 0.13663937151432037,
+        "loaded_validation_mse": 0.13663937151432037,
+        "metrics": {
+          "mae_kzt": 8003564.440423159,
+          "rmse_kzt": 24450502.347083088,
+          "r2": 0.6297170877715625
+        },
+        "best_epoch": 98,
+        "parameter_count": 26721
+      },
+      {
+        "family": "transformer3_mean_attention",
+        "seed": 45,
+        "validation_mse": 0.1420252025127411,
+        "loaded_validation_mse": 0.1420252025127411,
+        "metrics": {
+          "mae_kzt": 8110847.568670621,
+          "rmse_kzt": 24179786.60359553,
+          "r2": 0.6378712333551756
+        },
+        "best_epoch": 115,
+        "parameter_count": 26721
+      },
+      {
+        "family": "transformer3_mean_attention",
+        "seed": 46,
+        "validation_mse": 0.14363500475883484,
+        "loaded_validation_mse": 0.14363500475883484,
+        "metrics": {
+          "mae_kzt": 7833511.994851565,
+          "rmse_kzt": 23168633.31837734,
+          "r2": 0.667525049179788
+        },
+        "best_epoch": 73,
+        "parameter_count": 26721
+      },
+      {
+        "family": "transformer3_mean_noattention",
+        "seed": 42,
+        "validation_mse": 0.15062299370765686,
+        "loaded_validation_mse": 0.15062299370765686,
+        "metrics": {
+          "mae_kzt": 8125609.223588205,
+          "rmse_kzt": 22803683.854328465,
+          "r2": 0.6779167640648915
+        },
+        "best_epoch": 111,
+        "parameter_count": 13857
+      },
+      {
+        "family": "transformer3_mean_noattention",
+        "seed": 43,
+        "validation_mse": 0.15123462677001953,
+        "loaded_validation_mse": 0.15123462677001953,
+        "metrics": {
+          "mae_kzt": 8224606.994825068,
+          "rmse_kzt": 23298205.661578126,
+          "r2": 0.6637958675148619
+        },
+        "best_epoch": 88,
+        "parameter_count": 13857
+      },
+      {
+        "family": "transformer3_mean_noattention",
+        "seed": 44,
+        "validation_mse": 0.14957648515701294,
+        "loaded_validation_mse": 0.14957648515701294,
+        "metrics": {
+          "mae_kzt": 7988305.182896273,
+          "rmse_kzt": 22375893.520302434,
+          "r2": 0.6898877860816006
+        },
+        "best_epoch": 119,
+        "parameter_count": 13857
+      },
+      {
+        "family": "transformer3_mean_noattention",
+        "seed": 45,
+        "validation_mse": 0.14953354001045227,
+        "loaded_validation_mse": 0.14953354001045227,
+        "metrics": {
+          "mae_kzt": 8262902.877145845,
+          "rmse_kzt": 23863514.682590485,
+          "r2": 0.6472825758134859
+        },
+        "best_epoch": 55,
+        "parameter_count": 13857
+      },
+      {
+        "family": "transformer3_mean_noattention",
+        "seed": 46,
+        "validation_mse": 0.15180273354053497,
+        "loaded_validation_mse": 0.15180273354053497,
+        "metrics": {
+          "mae_kzt": 8213936.685206435,
+          "rmse_kzt": 23832597.05071278,
+          "r2": 0.6481959469767979
+        },
+        "best_epoch": 73,
+        "parameter_count": 13857
+      }
+    ],
+    "family_mean_sample_sd": {
+      "original_mlp": {
+        "mae_kzt": {
+          "mean": 8164874.593799082,
+          "sd_ddof1": 91409.45700919346
+        },
+        "rmse_kzt": {
+          "mean": 21651267.637203652,
+          "sd_ddof1": 1718156.5272796315
+        },
+        "r2": {
+          "mean": 0.708185283135532,
+          "sd_ddof1": 0.04481735615622572
+        }
+      },
+      "residual_mlp": {
+        "mae_kzt": {
+          "mean": 7950964.569291877,
+          "sd_ddof1": 120458.15909927782
+        },
+        "rmse_kzt": {
+          "mean": 21981509.208760865,
+          "sd_ddof1": 1219108.9199257158
+        },
+        "r2": {
+          "mean": 0.6999867255997525,
+          "sd_ddof1": 0.033251909086670084
+        }
+      },
+      "transformer3_cls": {
+        "mae_kzt": {
+          "mean": 8088313.89778881,
+          "sd_ddof1": 131163.19751265462
+        },
+        "rmse_kzt": {
+          "mean": 24074164.27083041,
+          "sd_ddof1": 749601.9932957446
+        },
+        "r2": {
+          "mean": 0.6407496050575336,
+          "sd_ddof1": 0.022027740069020377
+        }
+      },
+      "transformer1_cls": {
+        "mae_kzt": {
+          "mean": 8091398.384136021,
+          "sd_ddof1": 51919.67732302023
+        },
+        "rmse_kzt": {
+          "mean": 23935118.046886746,
+          "sd_ddof1": 780646.8776018837
+        },
+        "r2": {
+          "mean": 0.6448607511838386,
+          "sd_ddof1": 0.02305504303842647
+        }
+      },
+      "transformer3_mean_attention": {
+        "mae_kzt": {
+          "mean": 8086728.44626915,
+          "sd_ddof1": 173485.47501549515
+        },
+        "rmse_kzt": {
+          "mean": 23829794.487256866,
+          "sd_ddof1": 609492.0604658006
+        },
+        "r2": {
+          "mean": 0.6480946114987348,
+          "sd_ddof1": 0.01793022500010511
+        }
+      },
+      "transformer3_mean_noattention": {
+        "mae_kzt": {
+          "mean": 8163072.192732366,
+          "sd_ddof1": 109871.37456799386
+        },
+        "rmse_kzt": {
+          "mean": 23234778.953902457,
+          "sd_ddof1": 648121.3647104156
+        },
+        "r2": {
+          "mean": 0.6654157880903275,
+          "sd_ddof1": 0.018595117263172346
+        }
+      }
+    },
+    "selected_interval": {
+      "calibration_n": 359,
+      "quantile_rank_one_based": 288,
+      "radius_kzt": 12195485.175770976,
+      "nominal_coverage": 0.8,
+      "test_n": 537,
+      "covered_rows": 459,
+      "test_coverage": 0.8547486033519553,
+      "test_mean_width_kzt": 24371157.250705305
+    },
+    "selected_test_metrics": {
+      "mae_kzt": 7954864.17536429,
+      "rmse_kzt": 22815345.39906654,
+      "r2": 0.6775872604220553
+    },
+    "dale_stability": {
+      "area_m2": {
+        "mean_effect_edges_kzt": [
+          -28789415.077094246,
+          -18449744.69767595,
+          -17114448.347844608,
+          -16567168.299313808,
+          -15848068.713883137,
+          -15056777.711929958,
+          -13635402.256469062,
+          -12048985.911727043,
+          -9613940.022949193,
+          -7355929.345308515,
+          -5858978.701427203,
+          -3685344.203053,
+          -2023506.0645798915,
+          -295190.14882848563,
+          3029322.354628286,
+          7167895.836136642,
+          9963754.653948035,
+          14262314.133102763,
+          22049401.855210204,
+          38897447.011617675,
+          299884796.79788464
+        ],
+        "between_seed_sd_kzt_ddof1": [
+          1127819.0913432513,
+          166665.19425984166,
+          104022.48763122024,
+          97705.71595841089,
+          94573.1583461395,
+          94746.80722793224,
+          111145.89461201851,
+          164767.00258316044,
+          255566.10743906762,
+          324716.32611710014,
+          342203.8118656476,
+          339958.3959009269,
+          316490.7967502885,
+          279841.2172716838,
+          244788.18575927938,
+          322619.05809460575,
+          419604.01954889734,
+          590735.5441964823,
+          932241.6001715915,
+          812992.8867627599,
+          30712460.530469637
+        ],
+        "meaning": "Five independently centered fitted functions on identical train quantile edges; descriptive initialization variation, not a confidence band."
+      },
+      "rooms": {
+        "mean_effect_edges_kzt": [
+          -2155454.2024445874,
+          -752203.2687177765,
+          1504659.889711364,
+          3899269.905329493,
+          28927773.651459437
+        ],
+        "between_seed_sd_kzt_ddof1": [
+          329423.2268028783,
+          202292.87015205127,
+          197827.05197152923,
+          781765.6875206075,
+          3956133.082877355
+        ],
+        "meaning": "Five independently centered fitted functions on identical train quantile edges; descriptive initialization variation, not a confidence band."
+      },
+      "current_floor": {
+        "mean_effect_edges_kzt": [
+          528139.7297072854,
+          528610.6861548707,
+          492583.77607838454,
+          421508.944097441,
+          332440.01805299177,
+          141751.1096668152,
+          -18605.659916924218,
+          -226714.63149111654,
+          -447386.71303750353,
+          -659423.0634596644,
+          -755437.6783646995,
+          -840365.6834298713,
+          -915538.5054198888,
+          3396177.5636726497
+        ],
+        "between_seed_sd_kzt_ddof1": [
+          230571.73275774386,
+          245063.63865307168,
+          254995.543436782,
+          228428.5932582736,
+          183945.4587037055,
+          92261.2323898111,
+          119998.53801177585,
+          215185.9463918453,
+          270973.46463221405,
+          308669.8234642606,
+          350255.31530563073,
+          363640.08790929586,
+          312297.36802315747,
+          3204903.7842831644
+        ],
+        "meaning": "Five independently centered fitted functions on identical train quantile edges; descriptive initialization variation, not a confidence band."
+      },
+      "total_floors": {
+        "mean_effect_edges_kzt": [
+          -4499470.437439492,
+          -2330890.7314616144,
+          -1287158.9503646884,
+          -212793.79220780573,
+          -629652.8968976547,
+          -143272.7689721941,
+          -141937.6522267608,
+          38260.66310101617,
+          208241.15067617447,
+          824950.4817659477,
+          1254671.4097727477,
+          1739744.791035359,
+          2858700.6863808865,
+          9792627.673188075
+        ],
+        "between_seed_sd_kzt_ddof1": [
+          661361.3282317339,
+          431085.26838352706,
+          482610.5994573739,
+          630269.8485487856,
+          242645.3824313182,
+          92634.63364231701,
+          318951.3679818968,
+          349879.2749494582,
+          440754.1754143463,
+          396755.2705399615,
+          323153.5854289001,
+          295497.5739221523,
+          326503.03044287796,
+          2123425.7788191405
+        ],
+        "meaning": "Five independently centered fitted functions on identical train quantile edges; descriptive initialization variation, not a confidence band."
+      },
+      "year_of_construction": {
+        "mean_effect_edges_kzt": [
+          -11208903.423385115,
+          -10344396.915787619,
+          -10066983.23128486,
+          -9940842.481567957,
+          -9170718.936512688,
+          -6094930.566709398,
+          -2497900.2047661263,
+          -509740.1959037818,
+          2289497.6648406726,
+          3272371.689430023,
+          3932544.4166580066,
+          4408795.289261888,
+          4708725.885318664,
+          4881113.36045106,
+          4932661.487146484
+        ],
+        "between_seed_sd_kzt_ddof1": [
+          884919.0905703966,
+          552530.1574523811,
+          201810.86551760326,
+          468853.6927932899,
+          801909.1418626847,
+          491985.31845417793,
+          499642.2106821398,
+          525748.1587326933,
+          444403.2973006191,
+          363965.9107261346,
+          227609.26211544438,
+          136872.44753892222,
+          174811.87797575945,
+          287364.3111905272,
+          381124.3681345671
+        ],
+        "meaning": "Five independently centered fitted functions on identical train quantile edges; descriptive initialization variation, not a confidence band."
+      }
+    },
+    "trained_checkpoint_finite_differences": [
+      {
+        "step_scale": 0.0001,
+        "max_abs_kzt_per_unit": 3.435995620675385,
+        "max_scaled_error": 4.201329428060634e-07
+      },
+      {
+        "step_scale": 5e-05,
+        "max_abs_kzt_per_unit": 0.8603723365813494,
+        "max_scaled_error": 1.0520117065975769e-07
+      }
+    ],
+    "subgroups": {
+      "district": [
+        {
+          "label": "Астана",
+          "n": 20,
+          "mae_kzt": 25861383.776966102,
+          "rmse_kzt": 94554459.42531581,
+          "r2": 0.4877519098330909,
+          "coverage": 0.85,
+          "mean_width_kzt": 24390970.351541948
+        },
+        {
+          "label": "Астана, Алматы р-н",
+          "n": 112,
+          "mae_kzt": 5879303.9029027885,
+          "rmse_kzt": 9854033.697950386,
+          "r2": 0.8772010782858412,
+          "coverage": 0.8928571428571429,
+          "mean_width_kzt": 24335184.386935405
+        },
+        {
+          "label": "Астана, Есильский р-н",
+          "n": 121,
+          "mae_kzt": 9216170.670186436,
+          "rmse_kzt": 14559852.250118956,
+          "r2": 0.7800977643882858,
+          "coverage": 0.768595041322314,
+          "mean_width_kzt": 24390970.351541948
+        },
+        {
+          "label": "Астана, Нура р-н",
+          "n": 145,
+          "mae_kzt": 7082052.039732185,
+          "rmse_kzt": 11721094.418381577,
+          "r2": 0.8215322679156702,
+          "coverage": 0.8482758620689655,
+          "mean_width_kzt": 24368173.82293617
+        },
+        {
+          "label": "Астана, Сарайшык р-н",
+          "n": 59,
+          "mae_kzt": 10055373.338318828,
+          "rmse_kzt": 25643740.395905457,
+          "r2": 0.7100304542992557,
+          "coverage": 0.8305084745762712,
+          "mean_width_kzt": 24387974.665636968
+        },
+        {
+          "label": "Астана, Сарыарка р-н",
+          "n": 59,
+          "mae_kzt": 3957095.480529628,
+          "rmse_kzt": 6243406.35656236,
+          "r2": 0.8513745138676218,
+          "coverage": 0.9661016949152542,
+          "mean_width_kzt": 24383825.51624542
+        },
+        {
+          "label": "Астана, р-н Байконур",
+          "n": 21,
+          "mae_kzt": 6060118.682876443,
+          "rmse_kzt": 12293882.692399312,
+          "r2": 0.665553012569891,
+          "coverage": 0.9523809523809523,
+          "mean_width_kzt": 24367740.841322165
+        }
+      ],
+      "train_price_quartiles": [
+        {
+          "label": "Q1",
+          "n": 122,
+          "mae_kzt": 2696757.9399587093,
+          "rmse_kzt": 3518351.9688608837,
+          "r2": 0.3318865866995141,
+          "coverage": 1.0,
+          "mean_width_kzt": 24303760.227367554
+        },
+        {
+          "label": "Q2",
+          "n": 154,
+          "mae_kzt": 3802380.7943878854,
+          "rmse_kzt": 5319475.708391926,
+          "r2": -2.3991557784130007,
+          "coverage": 0.9675324675324676,
+          "mean_width_kzt": 24390970.35154195
+        },
+        {
+          "label": "Q3",
+          "n": 133,
+          "mae_kzt": 6406801.238224307,
+          "rmse_kzt": 8428967.175482638,
+          "r2": -2.682022912085996,
+          "coverage": 0.849624060150376,
+          "mean_width_kzt": 24390970.35154195
+        },
+        {
+          "label": "Q4",
+          "n": 128,
+          "mae_kzt": 19570987.394344494,
+          "rmse_kzt": 45433049.319781184,
+          "r2": 0.4734095555275696,
+          "coverage": 0.5859375,
+          "mean_width_kzt": 24390970.351541944
+        }
+      ],
+      "quartile_cutpoints_train_kzt": [
+        26000000.0,
+        35500000.0,
+        51000000.0
+      ],
+      "meaning": "Post-freeze diagnostics only; small subgroup counts and dependent listings preclude blanket subgroup guarantees."
+    }
+  },
+  "not_tested": [
+    "New prospective market data",
+    "Causal effects"
+  ],
+  "protocol_hash": "228745ff1218cc93ce464ce12393acd6950bceef5678589b8c7b7f60a7591685",
+  "model_id": "astana-ft-d26f1542605195dd",
+  "audited_file_hashes": {
+    "artifacts_deep_20261125\\protocol.json": "0aba858421119d9eaa103a9eaa0f61fb36774a6c605bcdef7e658d01588d42c5",
+    "artifacts_deep_20261125\\training_results.json": "efd111518a6db548b6caef1f4b550ef6156457562d303470643cea87711c804e",
+    "artifacts_deep_20261125\\selection.json": "cead20d876bf5d2b0ee95a79865fbb1c59cc48c7715bce57094a675871d6c7f6",
+    "artifacts_deep_20261125\\evaluation\\run_metrics.json": "e1f81b96c05d66c46cb23aa5e204791fdde308b120fb41722f4b2d588673356b",
+    "artifacts_deep_20261125\\evaluation\\finalization_complete.json": "f0aa7e6f26ecd824207609b305b43931283da430c1534e4e461fb3b4283442cf",
+    "artifacts_deep_20261125\\deploy\\results.json": "7ed768d05de76a76c3dcc4bf848c879f195cea77a291e7b32406b3831834e955",
+    "artifacts_deep_20261125\\deploy\\metadata.json": "a98179963026faede89d44939c3a3ea0709c594d8fcdf5b66e5cf7b0d8777ba8",
+    "artifacts_deep_20261125\\deploy\\model.pt": "602d5ef1d5f42b18ba68dea0adde04387560928b9c871d28907d4a48c26193d1",
+    "artifacts_deep_20261125\\deploy\\predictions.csv": "cdecb93d1faf8d1b439ac623810c3dc7afe3c0af3ed2f5e0687bb29ca86262dd",
+    "artifacts_deep_20261125\\deploy\\calibration_predictions.csv": "a4d8af79014188bc7ee3fe5aa51e59e96950b62065d9be56aebb5e8b3d705dce",
+    "artifacts_deep_20261125\\deploy\\dale.json": "2b063dd8187f1c6a193ea848f3187061bb7aeec8a641f2726ea7876c94631cec"
+  },
+  "status": "PASS",
+  "elapsed_seconds": 10.233003099994676
+}

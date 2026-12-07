@@ -1,0 +1,179 @@
+{
+  "status": "PASS",
+  "recorded_at_utc": "2026-11-25T04:34:33.985249+00:00",
+  "scope": "Pre-packaging verification snapshot for the separate Bishkek USD photo extension; post-build archive results are separate sidecars.",
+  "model_id": "bishkek-photo-935fa45f7974f9fa",
+  "bundle_sha256": "8dba181f76cacb79387562870f2b1f74ed7ebdbf54b0f5d3e54d0d3152df440e",
+  "api": {
+    "status": "PASS",
+    "command": "python -X utf8 -m unittest discover -s tests -p \"test_*.py\" -v",
+    "cwd": "webapp",
+    "tests": 42,
+    "skipped": 0,
+    "seconds": 17.75,
+    "execution": "root managed exec96534 exit0, completed before this snapshot",
+    "includes": "31 existing API +8 multipart/security +3 actual trained-photo acceptance"
+  },
+  "ml": {
+    "status": "PASS",
+    "command": "python -X utf8 -m unittest ml.tests.test_photo_model -v",
+    "tests": 7,
+    "seconds": 4.229,
+    "scope": "Decoder/feature constraints, image gradient and batch independence, tabular baseline photo independence, frozen/offline encoder, weights-only inference roundtrip and checksum guard; random-init tests are not trained-model evaluation",
+    "test_source_sha256": "29071a7eeea7748a6e39571d883cb2925876e6762e4881bd1a7ec9e1f32aaac5"
+  },
+  "browser": {
+    "status": "PASS",
+    "scenarios": 12,
+    "unexpected_errors": 0,
+    "evidence": "photo_browser_verification.json",
+    "sha256": "9bb43a20021d6d88fc8240d5165b4a148f5b01a8ce0f57b2e41ace7fb8ec804a",
+    "build": {
+      "status": "PASS",
+      "command": "npm run build",
+      "modules": 1749,
+      "vite_seconds": 3.37,
+      "javascript": "index-ueuiMW8h.js",
+      "stylesheet": "index-CL0ngyfJ.css"
+    },
+    "root_visual_review": "Full1280px and390px screenshots inspected: no clipping/overlap; current user IAB result also observed"
+  },
+  "scientific_audit": {
+    "status": "PASS",
+    "passed": 9140,
+    "failed": 0,
+    "command": "python -X utf8 photo_learning_20261125/audit_photo_results.py",
+    "evidence": "audit_photo_results.json",
+    "sha256": "866c03dda338f6577900273e030852b3771dc0ae9e82e45bc565ed3c41f63c28"
+  },
+  "documents": {
+    "status": "PASS",
+    "checked_at_utc": "2026-11-25T04:33:36.920314+00:00",
+    "command": "bundled Python -X utf8 photo_learning_20261125/verify_photo_documents.py",
+    "docx_sha256": "27fea146e0772b9d121ce36b71ef3440e18d785d7274d95710b51ffd6a9a3934",
+    "pdf_sha256": "b16ccdf584bd83f2d0d6926b9d4c4cd31b199f75f5cc86f103f982e835e86b1e",
+    "pages": 4,
+    "tables": 2,
+    "figures": 1,
+    "page_text_lengths": [
+      1394,
+      1472,
+      1057,
+      1712
+    ],
+    "checks": [
+      "DOCX CRC",
+      "no hidden or tracked content",
+      "no unresolved markers",
+      "reported cohort and rounded metrics",
+      "4 nonblank rendered pages"
+    ],
+    "render": "Word COM through render_word.py and Documents render_docx.py; runtime26.1123",
+    "visual_review": {
+      "status": "PASS",
+      "reviewer": "root assistant",
+      "method": "Every final full-page PNG opened and inspected before this structural check",
+      "observed": "No clipping, overlapping text, broken glyphs or unintended blank pages",
+      "pages": [
+        {
+          "path": "photo_learning_20261125/qa_v1/page-1.png",
+          "sha256": "9a1599fa87cab21622ec6100b2d5a408293d320c05476e00b688499db6cd3118"
+        },
+        {
+          "path": "photo_learning_20261125/qa_v1/page-2.png",
+          "sha256": "6da919d9dc9dc14acba8c9af3190dd55518eb4c63e1ae5f9a67635a044b2401c"
+        },
+        {
+          "path": "photo_learning_20261125/qa_v1/page-3.png",
+          "sha256": "2fcae5d4c73409aa6d7e15fca06c70a0969fa07d8af4f918c98a9a6ace5f7c54"
+        },
+        {
+          "path": "photo_learning_20261125/qa_v1/page-4.png",
+          "sha256": "87003b36f831accac1a9aab81f16289a9c6a070fb386ffcf71edbbecb3ce77e8"
+        }
+      ]
+    },
+    "preserved_prior_reports": true
+  },
+  "preservation": {
+    "status": "PASS",
+    "history": {
+      "rows": 6,
+      "saved_rows": 2,
+      "row_sha256": "ab0726364e5c768728b991f177423e271275dd956845107be16ff2aa89eb37a6"
+    },
+    "prior_sha256": {
+      "releases/Baspana_Deep_Learning_20261125.zip": "386f8ac0776e6cb0e18e52ad7f38aab438dd1b2d9e09658416e276bd779924e6",
+      "deliverables/Курстық_жұмыс_Baspana_Deep_Learning_20261125.docx": "33019d20d25dee3b0709a7756caace8570c5f3dd7643caf48fe779926eeb2536",
+      "deliverables/Қорғау_Baspana_Deep_Learning_20261125.docx": "d4bf3cdbb06b8aea52d78fea7042a7830dca4b88eaa9301f1b9a0ad3c444af09"
+    },
+    "live_health": {
+      "status": "ready",
+      "model": "astana-ft-d26f1542605195dd"
+    },
+    "photo_model": "bishkek-photo-935fa45f7974f9fa",
+    "photo_currency": "USD"
+  },
+  "live_ui": {
+    "status": "PASS",
+    "url": "http://127.0.0.1:8765/#photo",
+    "observed": "Reloaded actual current build through CUA, selected first real example, calculated displayed87268USD and98905USD tabular baseline, marked deliverable",
+    "server_session": 52291,
+    "pid": 26864
+  },
+  "secret_scan": {
+    "status": "PASS",
+    "command": "python scripts/check_secrets.py --no-report",
+    "cwd": "repository root",
+    "candidate_files": 5113,
+    "findings": 0,
+    "limits": "High-confidence-pattern scan, not comprehensive security audit; generated report files follow this scan"
+  },
+  "source_sha256": {
+    "webapp/server.py": "caa6095a8f348655d0a29d2df14c85f35151ea1427c48c5cd66cc4f77179d233",
+    "webapp/run.py": "36a33e866877a19d92aa6c2f5a03196cb03bcd0869690b9e4f159c2e215780da",
+    "webapp/photo_api.py": "1172005d0d9251f4b6dc9b2ddd19926e233849efd766ce43579cb708d2cd647c",
+    "webapp/requirements.txt": "3654d0ed2b110deb94d3276f1c7ba0cb200b8804bd655c188992a544ec00a19c",
+    "package_photo.py": "f48a7280726c36654f02a26dd27aaa33cc8fedb5068b3a94a69a9b3ae6246dee",
+    "smoke_photo_package.py": "83a10305d268bb3724005617dac57a7e16d11c1b6a9ba91101b1aeea5a3ecb48",
+    "build_photo_supplement.py": "80e15344636f6110a38cce48e5144af64c639a6faccbd5f89b384e1b675e3d15",
+    "webapp/tests/photo_browser.mjs": "2c9c8e184abd701c39fbb3aaf7e272891a307eecd9c451a6bc6d6f527fc24483",
+    "webapp/tests/test_photo_api.py": "1002453aa864f264c4880d21827273a6344bf829245d6cee7f3725058571fff2",
+    "webapp/tests/test_photo_integration.py": "f2a3144b6d61dce3694ae405ee64e9a8fb424f3512cbdcee463425ea4156d18d",
+    "webapp/ml/tests/test_photo_model.py": "29071a7eeea7748a6e39571d883cb2925876e6762e4881bd1a7ec9e1f32aaac5"
+  },
+  "fixed_fields_photo_swap": {
+    "first_usd": 87268.1171875,
+    "second_usd": 89965.203125,
+    "unchanged_tabular_usd": 98905.125,
+    "same_features": true
+  },
+  "earlier_failures": [
+    {
+      "scope": "API transport",
+      "reason": "test SQLite connection not closed; fixed closing(), final tests pass"
+    },
+    {
+      "scope": "document check utility",
+      "reason": "fitz absent in bundled runtime; used already installed pypdf; final check passes"
+    },
+    {
+      "scope": "archive attempt1",
+      "reason": "Extraction guard rejected qa_v1 page images; excluded QA directory and reused the same safe_name guard before writing archive. Prior failed archive retained; next release version v2. Model/application sources unchanged."
+    }
+  ],
+  "not_tested": [
+    "Fresh dependency installation on another machine",
+    "Public/cloud deployment",
+    "Future market or other-city accuracy",
+    "Arbitrary upload identity or condition classification",
+    "Unrelated AsBoljam regression",
+    "Grade/plagiarism-detector outcome"
+  ],
+  "not_claimed": [
+    "End-to-end CNN price-domain fine-tuning",
+    "Causal renovation premium",
+    "Calibrated photo price interval",
+    "Astana/KZT validity of Bishkek photo model"
+  ]
+}

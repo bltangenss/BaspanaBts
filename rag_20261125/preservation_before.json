@@ -1,0 +1,16 @@
+{
+  "at_utc": "2026-11-25T05:49:23.517972+00:00",
+  "history": {
+    "rows": 6,
+    "saved_rows": 2,
+    "row_sha256": "ab0726364e5c768728b991f177423e271275dd956845107be16ff2aa89eb37a6"
+  },
+  "sha256": {
+    "webapp/active_model.json": "eebab6573d1c943cbf3520a58e15fde98f7e9ec31c00e0676380d9b4680adde8",
+    "webapp/artifacts_photo_20261125/bundle.json": "8dba181f76cacb79387562870f2b1f74ed7ebdbf54b0f5d3e54d0d3152df440e",
+    "webapp/artifacts_photo_20261125/model.pt": "935fa45f7974f9fa92c08391d6a13157870aeb88851d5ede6e01ca67a7f38285",
+    "webapp/artifacts_photo_20261125/encoder.pt": "8833cab22e4776d95d567bc5a55e24cdb8a3ac1d47d4b376a915b66c3174b797",
+    "webapp/data/photo_bishkek/records.json": "f7b94793ab05f8e5c87ad446f72b1043449bba61719994a5501e2c177157ae9e",
+    "releases/Baspana_Photo_CNN_20261125_v2.zip": "ae57a649429eb8b28151e72652f3fc6ec7bd8d282d603dde1b02f04c5f29a523"
+  }
+}

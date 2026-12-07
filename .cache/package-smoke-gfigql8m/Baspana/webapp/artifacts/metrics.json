@@ -1,0 +1,114 @@
+{
+  "model_id": "astana-mlp-1c393c73692a5b4a",
+  "metrics": {
+    "median": {
+      "mae_kzt": 19338890.398510244,
+      "rmse_kzt": 41322639.65034732,
+      "r2": -0.057631093320277715
+    },
+    "ridge": {
+      "mae_kzt": 8749559.360559825,
+      "rmse_kzt": 20135520.972144738,
+      "r2": 0.748878533149036
+    },
+    "hgb": {
+      "mae_kzt": 7552907.0570458695,
+      "rmse_kzt": 20297325.208977014,
+      "r2": 0.7448264131215401
+    },
+    "mlp": {
+      "mae_kzt": 8186664.237840091,
+      "rmse_kzt": 22747414.35131507,
+      "r2": 0.6795043236316591
+    }
+  },
+  "models": [
+    {
+      "id": "median",
+      "name": "Train median",
+      "mae_kzt": 19338890.398510244,
+      "rmse_kzt": 41322639.65034732,
+      "r2": -0.057631093320277715
+    },
+    {
+      "id": "ridge",
+      "name": "RIDGE",
+      "mae_kzt": 8749559.360559825,
+      "rmse_kzt": 20135520.972144738,
+      "r2": 0.748878533149036
+    },
+    {
+      "id": "hgb",
+      "name": "HGB",
+      "mae_kzt": 7552907.0570458695,
+      "rmse_kzt": 20297325.208977014,
+      "r2": 0.7448264131215401
+    },
+    {
+      "id": "mlp",
+      "name": "MLP",
+      "mae_kzt": 8186664.237840091,
+      "rmse_kzt": 22747414.35131507,
+      "r2": 0.6795043236316591
+    }
+  ],
+  "interval": {
+    "method": "split conformal absolute residual in KZT",
+    "nominal_coverage": 0.8,
+    "calibration_n": 359,
+    "quantile_rank_one_based": 288,
+    "quantile_formula": "ceil((n_cal+1)*0.8)-th ordered absolute calibration residual",
+    "radius_kzt": 13564274.392107278,
+    "test_n": 537,
+    "test_coverage": 0.8603351955307262,
+    "test_mean_width_kzt": 27095300.33819835,
+    "lower_bound_clipped_at_zero": true,
+    "calibration_not_used_for_training_or_selection": true,
+    "validity": "Requires row exchangeability in the retained listing population; group sampling and within-group residual dependence can violate this assumption; nominal/empirical coverage only, no individual or present-market guarantee"
+  },
+  "split": {
+    "method": "GroupShuffleSplit by provided duplicate-proxy group_id; target never used",
+    "target_group_fractions": [
+      0.6,
+      0.15,
+      0.1,
+      0.15
+    ],
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "temporal": false,
+    "geographic_holdout": false,
+    "train": {
+      "n": 2143,
+      "groups": 2140,
+      "index_sha256": "e0760a4428124b833a855cc1c037f5e4b965a0a9f400ad611658bbc57178fa0d"
+    },
+    "validation": {
+      "n": 535,
+      "groups": 535,
+      "index_sha256": "ba9e8aea2e26f0f24a62d2029e47e0c0d127303e7d444c778f8e0f005f9f8ef2"
+    },
+    "calibration": {
+      "n": 359,
+      "groups": 357,
+      "index_sha256": "e794c4fd09b6eaed97c992285aaee38d0d3377a5f2510bfe20ed88fd088f3427"
+    },
+    "test": {
+      "n": 537,
+      "groups": 536,
+      "index_sha256": "d43c9901d60a0b6f2d9fdc407153de1f7e513b6ee5e7dd121ab1fba33292efe8"
+    }
+  },
+  "training": {
+    "best_epoch": 22,
+    "epochs_executed": 47,
+    "early_stopped": true,
+    "best_validation_mse_standardized_log": 0.145306795835495,
+    "parameter_count": 13441,
+    "elapsed_seconds": 2.0915037999802735,
+    "selection_metric": "validation MSE of standardized log1p asking price"
+  }
+}

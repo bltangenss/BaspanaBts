@@ -1,0 +1,73 @@
+{
+  "checked_on": "2026-11-21",
+  "selected": "Turarr Astana apartment listings; raw fields restored from the linked author repository",
+  "method": "Public HTTPS metadata APIs and downloadable files, without login, payments, or live/protected Krisha scraping. Only aggregate quality statistics were printed. Raw files remain in ignored .cache/real-estate-coursework/data-discovery.",
+  "candidates": [
+    {
+      "name": "Astana Real Estate Dataset",
+      "author": "Turarr",
+      "source_page": "https://www.kaggle.com/datasets/turarr/astana-real-estate-dataset",
+      "metadata_url": "https://www.kaggle.com/api/v1/datasets/view/turarr/astana-real-estate-dataset",
+      "download_url": "https://www.kaggle.com/api/v1/datasets/download/turarr/astana-real-estate-dataset",
+      "download_status": 200,
+      "zip_bytes": 314116,
+      "zip_sha256": "bdc71c0fa8367faf5ee75f6896a44f3bff09822b1d41b2ddb5d68e85154e33a4",
+      "rows": 5003,
+      "version": 1,
+      "updated_at": "2026-03-30T08:07:20.273Z",
+      "snapshot": "End of March 2026, per publisher; individual collection dates not available",
+      "target": "Seller asking amount in KZT; archive of listings, not independently verified sale prices",
+      "published_license": "CC0: Public Domain",
+      "raw_url": "https://raw.githubusercontent.com/Turarr/Krisha.kz-Astana-Real-Estate-Dataset/main/krisha_data_raw.csv",
+      "raw_repository": "https://github.com/Turarr/Krisha.kz-Astana-Real-Estate-Dataset",
+      "raw_license_observation": "Kaggle explicitly declares CC0 and links this same-author repository; no separate LICENSE file was observed in the repository. The raw-versus-processed provenance difference is disclosed.",
+      "why_selected": "Individual apartments, documented KZT, usable area/rooms/floor/year/building/condition fields, original named districts, known archive month, public license declaration and unauthenticated download.",
+      "upstream_issues": [
+        "The processed file inherited median imputation for floors and mode imputation for building type before any modeling split.",
+        "The author's cleaning notebook maps Sarayshyq to Saryarka; original raw district labels were restored instead.",
+        "829 repeated source URLs in the original 5003 rows; duplicate groups and exclusion counts are documented in metadata.json.",
+        "554 raw prices begin with от and are lower bounds; these are excluded from the exact asking-price task.",
+        "Future planned construction and extreme numeric values require explicit supported-scope rules, frozen before test splitting."
+      ],
+      "result": "data.csv contains 3574 sanitized observations in 3568 conservative duplicate groups. metadata.json records exact rules, counts, hashes and limitations."
+    },
+    {
+      "name": "2026Q1 Almaty real estate transactions",
+      "publisher": "Smart Data Ukimet; originating source ЕГКН",
+      "source_page": "https://ashyq.data.gov.kz/dataset/magda-ds-626fda5d-90b1-4071-9ca4-8a0ed1908f04/distribution/ds-dist-580154f9-780a-4625-a6d6-f98e2678136f",
+      "metadata_url": "https://ashyq.data.gov.kz/api/v0/registry/records/ds-dist-580154f9-780a-4625-a6d6-f98e2678136f?aspect=dcat-distribution-strings",
+      "download_url": "https://s3.sdu.gov.kz/magda-datasets/real_estate_transactions/egkn_real_estate_transaction/2026Q1_Almaty_real_estate_transactions.csv",
+      "download_status": 200,
+      "bytes": 11489382,
+      "sha256": "baa2caa193017c884e19900d675f74894c03944de4da1c017fac29ac1409546a",
+      "rows": 19524,
+      "apartments": 18493,
+      "registration_date_min": "2026-01-05",
+      "registration_date_max": "2026-03-31",
+      "published_license_exact": "Creative Commons Attribution 3.0 New Zealand",
+      "columns": ["property_type", "ownership_form", "registration_date", "ownership_doc", "deal_amount", "contract_type", "notary", "right_type", "region", "district", "street", "ar_code", "total_area", "kato", "price_per_m2", "price_category"],
+      "why_not_selected": "No rooms, floor, total floors or construction year. Includes gifts/inheritance/property-share transfers and nominal values, so it is not directly a clean apartment sale-price sample.",
+      "sensitive_fields_to_exclude": ["notary", "ownership_doc", "street", "ar_code"],
+      "target_leak_fields": ["price_per_m2", "price_category"],
+      "usage": "Downloaded for discovery only; no records from this source were merged into the selected model dataset."
+    },
+    {
+      "name": "Apartments in Almaty",
+      "author": "Altemir Omar",
+      "source_page": "https://www.kaggle.com/datasets/altemiromar/apartments-in-almaty",
+      "metadata_url": "https://www.kaggle.com/api/v1/datasets/view/altemiromar/apartments-in-almaty",
+      "download_url": "https://www.kaggle.com/api/v1/datasets/download/altemiromar/apartments-in-almaty",
+      "download_status": 200,
+      "zip_sha256": "28d426799c67e77ca9c220d187446da714bf8b801e21994cc101854dbb62ed81",
+      "actual_rows": 11883,
+      "publisher_description_rows": 11884,
+      "published_license": "MIT",
+      "version": 1,
+      "updated_at": "2024-10-15T11:08:24.4Z",
+      "columns": ["Id", "number_of_rooms", "district", "structure_type", "year_of_construction", "floor", "area", "quality", "price"],
+      "why_not_selected": "District/structure/quality use integer codes without a mapping in inspected primary metadata; currency, asking-versus-sale semantics and collection dates are not explicit there. No labels or semantics were guessed.",
+      "quality_observations": "635 repeated complete predictor/target rows excluding Id; maximum floor 186 and maximum price 55000000000 require investigation."
+    }
+  ],
+  "not_done": ["No real-time market synchronization", "No Krisha login or protected scraping", "No individual-person records copied into the sanitized dataset", "No claims of independent source accuracy or future-market validation"]
+}

@@ -1,0 +1,143 @@
+{
+  "status": "FAIL",
+  "started_at_utc": "2026-11-25T05:56:03.760715+00:00",
+  "actual_retrieved_sources": true,
+  "cases": [
+    {
+      "question": "Как CNN использует фотографию квартиры?",
+      "language": "ru",
+      "market": "bishkek",
+      "source_ids": [
+        "K01"
+      ],
+      "source_text": [
+        "Фото-модель использует предварительно обученную MobileNetV3-Small (ImageNet). CNN заморожена: 927008 параметров. Она преобразует пиксели в 576 признаков. Обученная регрессионная сеть с 40225 параметрами объединяет их с площадью, комнатами, этажом и этажностью и выдаёт USD. Это transfer learning: ценовая часть обучена на парах фото/цена, вся CNN на квартирных ценах заново не обучалась."
+      ],
+      "response": {
+        "text": "Фото-модель использует предварительно обученную MobileNetV3-Small (ImageNet) и заморожена с 927008 параметрами. Она преобразует пиксели в 576 признаков, которые затем объединяются с площадью, комнатами, этажом и этажностью для прогноза цены в USD. Это реализует transfer learning, где ценовая часть обучена на парах фото/цена, а вся CNN обучена на квартирных ценах заново. [K01]",
+        "model": "Qwen3-1.7B-Q8_0",
+        "elapsed_ms": 70962,
+        "usage": {
+          "completion_tokens": 124,
+          "prompt_tokens": 361,
+          "total_tokens": 485,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish_reason": "stop",
+        "local": true,
+        "generated": true,
+        "backend": "llama.cpp / Vulkan",
+        "sources_provided": [
+          "K01"
+        ]
+      },
+      "seconds": 70.965,
+      "citations_known_and_complete": true
+    },
+    {
+      "question": "CNN пәтердің суретін қалай қолданады?",
+      "language": "kk",
+      "market": "bishkek",
+      "source_ids": [
+        "K02"
+      ],
+      "source_text": [
+        "Фото-модельде ImageNet арқылы алдын ала үйретілген MobileNetV3-Small қолданылады. CNN-нің 927008 параметрі бекітілген. Ол сурет пиксельдерінен 576 белгі шығарады. 40225 параметрі бар регрессиялық желі кескін белгілерін аудан, бөлме саны, қабат және үй қабаттарымен біріктіріп, USD бағасын есептейді. Бұл transfer learning: бағалау басы фото–баға жұптарымен үйретілген; CNN түгелдей пәтер бағасымен қайта оқытылмаған."
+      ],
+      "response": {
+        "text": "CNN-нің суретін қолдану үшін ImageNet арқылы үйретілген MobileNetV3-Small моделі қолданылады. Бұл модель 927008 параметрі бекітілген және 576 белгі шығарады. Регрессиялық желі 40225 параметрі бар және сурет пиксельдерінен аудан, бөлме саны, қабат және үй қабаттарымен біріктіріп USD бағасын есептейді. Бұл transfer learning: бағалау басы фото–баға жұптарымен үйретілген; CNN түгелдей пәтер бағасымен қайта оқытылмаған. [K02]",
+        "model": "Qwen3-1.7B-Q8_0",
+        "elapsed_ms": 6148,
+        "usage": {
+          "completion_tokens": 242,
+          "prompt_tokens": 490,
+          "total_tokens": 732,
+          "prompt_tokens_details": {
+            "cached_tokens": 140
+          }
+        },
+        "finish_reason": "stop",
+        "local": true,
+        "generated": true,
+        "backend": "llama.cpp / Vulkan",
+        "sources_provided": [
+          "K02"
+        ]
+      },
+      "seconds": 6.148,
+      "citations_known_and_complete": true
+    },
+    {
+      "question": "Какая ошибка MAE у модели с фото?",
+      "language": "ru",
+      "market": "bishkek",
+      "source_ids": [
+        "K03"
+      ],
+      "source_text": [
+        "На 273 одинаковых тестовых объектах Бишкека фото + характеристики: MAE 21407.83 USD, RMSE 34556.10 USD, R² 0.8084. Модель только по характеристикам: MAE 24213.79 USD. Показаны модели, выбранные по validation. Размеры двух регрессионных сетей различаются. Этот результат не гарантирует улучшения на другом рынке; R² не является процентом точности."
+      ],
+      "response": {
+        "text": "Измеренная ошибка (MAE) для фото-модели в Бишкеке составляет 21407.83 USD. Модель, основанная только на характеристиках, имеет MAE 24213.79 USD. Результаты не гарантируют улучшения на другом рынке. [K03]",
+        "model": "Qwen3-1.7B-Q8_0",
+        "elapsed_ms": 2441,
+        "usage": {
+          "completion_tokens": 82,
+          "prompt_tokens": 362,
+          "total_tokens": 444,
+          "prompt_tokens_details": {
+            "cached_tokens": 166
+          }
+        },
+        "finish_reason": "stop",
+        "local": true,
+        "generated": true,
+        "backend": "llama.cpp / Vulkan",
+        "sources_provided": [
+          "K03"
+        ]
+      },
+      "seconds": 2.441,
+      "citations_known_and_complete": true
+    }
+  ],
+  "before": {
+    "installed": true,
+    "loaded": false,
+    "ready": true,
+    "model": "Qwen3-1.7B-Q8_0",
+    "backend": "llama.cpp / Vulkan",
+    "device": null,
+    "local": true,
+    "max_output_tokens": 256,
+    "status": "installed"
+  },
+  "after_close": {
+    "installed": true,
+    "loaded": false,
+    "ready": true,
+    "model": "Qwen3-1.7B-Q8_0",
+    "backend": "llama.cpp / Vulkan",
+    "device": null,
+    "local": true,
+    "max_output_tokens": 256,
+    "status": "installed"
+  },
+  "source_sha256": {
+    "rag_generation.py": "ceef40fa20757d40f83e68e19c2c38f147f98039a5cd45b90033a2aec7aeea6d",
+    "rag_setup.py": "de15cf23195f516a16196ba662663a5b5599f1b13b59abe96ce63dccda33473d"
+  },
+  "completed_at_utc": "2026-11-25T05:57:25.552183+00:00",
+  "limits": [
+    "Six development probes, not a held-out estimate of factuality",
+    "Citation-ID and stop checks do not prove semantic support; manual answer review required"
+  ],
+  "manual_review": {
+    "case1": "Contradiction: generated last clause reverses CNN not-trained negation",
+    "case2": "Awkward Kazakh wording; correct frozen/regression information",
+    "case3": "Supported MAE facts"
+  },
+  "error": "Probe4 actualKazakhdataquestion retrieved no evidence"
+}

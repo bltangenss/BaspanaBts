@@ -1,0 +1,113 @@
+{
+  "name": "California Housing",
+  "origin": "public_observational_benchmark",
+  "geography": "California, United States",
+  "source_year": 1990,
+  "unit_of_observation": "census block group; not an individual property transaction",
+  "rows": 20640,
+  "features": [
+    "MedInc",
+    "HouseAge",
+    "AveRooms",
+    "AveBedrms",
+    "Population",
+    "AveOccup",
+    "Latitude",
+    "Longitude"
+  ],
+  "feature_ranges_train": {
+    "MedInc": {
+      "min": 0.4999,
+      "max": 15.0001,
+      "q01": 1.056664,
+      "q99": 10.477275,
+      "median": 3.5521,
+      "kk": "Топтағы үй шаруашылықтарының медианалық табысы",
+      "ru": "Медианный доход домохозяйств в группе",
+      "unit": "10,000 USD/year (dataset units)"
+    },
+    "HouseAge": {
+      "min": 1.0,
+      "max": 52.0,
+      "q01": 4.0,
+      "q99": 52.0,
+      "median": 29.0,
+      "kk": "Тұрғын үйлердің медианалық жасы",
+      "ru": "Медианный возраст домов",
+      "unit": "years"
+    },
+    "AveRooms": {
+      "min": 0.8888888888888888,
+      "max": 61.8125,
+      "q01": 2.567444981213097,
+      "q99": 10.19370420452779,
+      "median": 5.223122788625345,
+      "kk": "Бір үй шаруашылығына шаққандағы орташа бөлме саны",
+      "ru": "Среднее число комнат на домохозяйство",
+      "unit": "rooms/household"
+    },
+    "AveBedrms": {
+      "min": 0.375,
+      "max": 11.410714285714286,
+      "q01": 0.8642157816005984,
+      "q99": 2.0879275754126354,
+      "median": 1.0496277915632755,
+      "kk": "Бір үй шаруашылығына шаққандағы орташа жатын бөлме саны",
+      "ru": "Среднее число спален на домохозяйство",
+      "unit": "bedrooms/household"
+    },
+    "Population": {
+      "min": 3.0,
+      "max": 35682.0,
+      "q01": 95.83,
+      "q99": 5675.360000000001,
+      "median": 1170.0,
+      "kk": "Санақ тобының халқы",
+      "ru": "Население группы переписи",
+      "unit": "persons"
+    },
+    "AveOccup": {
+      "min": 0.6923076923076923,
+      "max": 599.7142857142857,
+      "q01": 1.5554312865497075,
+      "q99": 5.45736248696559,
+      "median": 2.8162154437746834,
+      "kk": "Бір үй шаруашылығына шаққандағы орташа тұрғын саны",
+      "ru": "Среднее число жителей на домохозяйство",
+      "unit": "persons/household"
+    },
+    "Latitude": {
+      "min": 32.56,
+      "max": 41.95,
+      "q01": 32.68,
+      "q99": 40.61,
+      "median": 34.26,
+      "kk": "Географиялық ендік",
+      "ru": "Географическая широта",
+      "unit": "degrees"
+    },
+    "Longitude": {
+      "min": -124.35,
+      "max": -114.31,
+      "q01": -123.21,
+      "q99": -116.3066,
+      "median": -118.5,
+      "kk": "Географиялық бойлық",
+      "ru": "Географическая долгота",
+      "unit": "degrees"
+    }
+  },
+  "target": "median house value of census block group",
+  "target_unit": "USD",
+  "target_conversion": "sklearn target multiplied by 100000",
+  "target_max_usd": 500000.99999999994,
+  "target_at_max_count": 965,
+  "target_at_max_share": 0.04675387596899225,
+  "missing_values": 0,
+  "duplicate_feature_rows": 0,
+  "sha256": "bf3fe651ccd7a8b5e5a057cd7d054e78ec0f203c98ea0e4d9b00f6f9dcc478d4",
+  "hash_definition": "SHA256 of C-order little-endian float64 [8 feature columns, target_USD] in original sklearn row order",
+  "source_url": "https://www.dcc.fc.up.pt/~ltorgo/Regression/cal_housing.html",
+  "download_url": "https://ndownloader.figshare.com/files/5976036",
+  "loader_documentation": "https://scikit-learn.org/stable/datasets/real_world.html#california-housing-dataset"
+}

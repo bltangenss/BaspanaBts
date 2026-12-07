@@ -1,0 +1,26 @@
+{
+  "source": "first held-out test row; not chosen by error",
+  "id": "listing-50b3b6fa447d5163f756",
+  "features": {
+    "area_m2": 64.5,
+    "rooms": 2,
+    "current_floor": 9,
+    "total_floors": 9,
+    "year_of_construction": 2022,
+    "district": "Астана, Нура р-н",
+    "building_type": "кирпичный",
+    "apartment_condition": "Не указано"
+  },
+  "observed_price_kzt": 45500000.0,
+  "prediction": {
+    "price_kzt": 38167965.641649365,
+    "interval80_low_kzt": 24603691.249542087,
+    "interval80_high_kzt": 51732240.03375664,
+    "interval_level": 0.8,
+    "warnings": [],
+    "supported": true,
+    "model_id": "astana-mlp-1c393c73692a5b4a",
+    "currency": "KZT",
+    "target": "asking_price"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "family": "residual_mlp",
+  "seed": 43,
+  "outer_fold": 1,
+  "protocol_hash": "0a8ad54c4efb5f1e7eb57257d3bb90b6fb396dca86740b97f4c81abbd697e1f1",
+  "fold_protocol_hash": "3f5527978a8aaf920fa149bcacd0fac876bf9a2ee8da64a94af962062f1b9dac",
+  "metrics": {
+    "mae_kzt": 7225923.519009244,
+    "rmse_kzt": 12368849.290764883,
+    "r2": 0.7821266596022288
+  },
+  "outer_rows": 893,
+  "training": {
+    "family": "residual_mlp",
+    "seed": 43,
+    "protocol_hash": "3f5527978a8aaf920fa149bcacd0fac876bf9a2ee8da64a94af962062f1b9dac",
+    "model_config": {
+      "kind": "residual_mlp",
+      "width": 96,
+      "blocks": 3,
+      "dropout": 0.1
+    },
+    "training_config": {
+      "batch_size": 128,
+      "max_epochs": 300,
+      "patience": 35,
+      "min_delta": 1e-06,
+      "optimizer": "AdamW",
+      "lr": 0.001,
+      "weight_decay": 0.001,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "decay_parameter_groups": "all parameters including biases, normalization and embeddings",
+      "scheduler": null,
+      "gradient_clipping": null,
+      "loss": "MSE train-standardized log1p KZT"
+    },
+    "parameter_count": 59041,
+    "best_epoch": 32,
+    "epochs_executed": 67,
+    "early_stopped": true,
+    "best_validation_mse_standardized_log": 0.18257008492946625,
+    "restored_validation_mse_standardized_log": 0.18257008492946625,
+    "train_mse_at_best_epoch": 0.10604223608970642,
+    "elapsed_seconds": 11.434782800002722,
+    "test_evaluated": false,
+    "best_checkpoint_sha256": "d01c6c1fde6256b99f2737ea0652487f62f358ef83ff21a1ac1f4944ae351233",
+    "history_sha256": "9f8aba140bf074379b362af4ae21ca08a5e45d75ca832fce5f8c7879b8e840cd"
+  },
+  "checkpoint_sha256": "d01c6c1fde6256b99f2737ea0652487f62f358ef83ff21a1ac1f4944ae351233",
+  "preprocessor_sha256": "f8f8d6abbee10d0ce7b5286871d7c971a07454db53ae3c07f204b0060d721b20",
+  "unseen_outer_category_counts": {
+    "district": 0,
+    "building_type": 0,
+    "apartment_condition": 0
+  },
+  "predictions_sha256": "a0220fa2769d55d6eb47970012ba708eea98eb6cc047a53d511d35287163f344",
+  "outer_results_used_for_selection": false
+}

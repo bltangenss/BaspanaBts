@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-21",
+  "status": "DONE",
+  "documents": {
+    "coursework": {
+      "pages": 37,
+      "docx_sha256": "e43367c2f60884b7fd0297a1a5e44bc23246e5ea2d113fe0d7b25651b410752e",
+      "paragraphs": 206,
+      "native_math_objects": 7,
+      "images": 5,
+      "tables": 2,
+      "unresolved_markers": false
+    },
+    "defense": {
+      "pages": 7,
+      "docx_sha256": "daa71ebdd47f0be1baa72dc78471ce1340f54fb6f7e55b1f7d75328c623bd8c8",
+      "paragraphs": 50,
+      "native_math_objects": 0,
+      "images": 0,
+      "tables": 0,
+      "unresolved_markers": false
+    }
+  },
+  "checks": [
+    {
+      "command": "python -X utf8 -m unittest discover -s docs/coursework/real-estate-dale-20261121/prototype/tests -v",
+      "result": "24 passed, 0 failed, 0 skipped; 2.134 seconds unittest runtime"
+    },
+    {
+      "command": "python -X utf8 docs/coursework/real-estate-dale-20261121/prototype/app.py --smoke",
+      "result": "PASS, Kazakh desktop example prediction 40986.53646631044 USD"
+    },
+    {
+      "command": "python -X utf8 scripts/check_secrets.py --no-report",
+      "result": "570 git-candidate files checked, 0 findings; no security-scan report overwrite"
+    },
+    {
+      "command": "bundled Python -X utf8 build_documents.py then render_word.py for each DOCX",
+      "result": "37 coursework pages and 7 defense pages; every page visually inspected. Nonbreaking-number revision: only5+3 page PNGs changed and were reinspected; others byte-identical."
+    }
+  ],
+  "renderer": {
+    "canonical_attempt": "render_docx.py failed: bundled Windows runtime has no soffice.exe",
+    "fallback": "Word16 COM conversion adapter plus canonical render_docx.py Poppler rasterization; no user LibreOffice installation used"
+  },
+  "experiment": "Measured California Housing1990; fixed60/20/20 and seed42. Two runs produced identical model.pt, predictions.csv, dale.json and split_indices.json. Detailed evidence under prototype/artifacts.",
+  "not_tested": [
+    "Current Kazakhstan property prices",
+    "Independent new-machine dependency installation",
+    "Temporal or geographic out-of-distribution generalization",
+    "Faculty-specific formatting requirements beyond supplied request",
+    "Unrelated Predas full regression; no Predas code changed"
+  ],
+  "title_page": "University, department and supervisor intentionally left blank because not provided",
+  "external_actions": "No Git push, public repository, cloud deployment, external messages or account logins",
+  "portable_archive_smoke": {
+    "status": "PASS",
+    "languages": [
+      "kk",
+      "ru"
+    ],
+    "prediction_usd": 40986.53646631044,
+    "environment": "fresh extracted directory on same machine with existing Python dependencies; not a new-machine install"
+  }
+}

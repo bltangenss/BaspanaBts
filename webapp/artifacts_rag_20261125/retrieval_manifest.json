@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "corpus_sha256": "54c365456460f93c73b73bfb533e1d28985d73e5afe8577c2c62a6c692a51ab6",
+  "method": "word_char_tfidf",
+  "semantic_embeddings": false,
+  "documents": 28,
+  "source_sha256": {
+    "active_model.json": "eebab6573d1c943cbf3520a58e15fde98f7e9ec31c00e0676380d9b4680adde8",
+    "artifacts_deep_20261125/deploy/metadata.json": "a98179963026faede89d44939c3a3ea0709c594d8fcdf5b66e5cf7b0d8777ba8",
+    "artifacts_deep_20261125/deploy/results.json": "7ed768d05de76a76c3dcc4bf848c879f195cea77a291e7b32406b3831834e955",
+    "artifacts_deep_20261125/deploy/split_indices.json": "82e71634d8f24d8120dc01772df5040b7a36f3d5ef0fdf2df53a6024f396fc8e",
+    "artifacts_deep_20261125/deploy/dale.json": "2b063dd8187f1c6a193ea848f3187061bb7aeec8a641f2726ea7876c94631cec",
+    "artifacts_photo_20261125/metadata.json": "108f4de896fd567a3b6a03dcd8576cdacc36cda33989b017d053295847a585f3",
+    "artifacts_photo_20261125/results.json": "88d07dd7ac58b2790d3eab1ecdaacac231d3f5cd1d5ed944b487c5efe58f04c8",
+    "data/photo_bishkek/manifest.json": "42ce61d91c3ad9ce18306fd34b3968ceb2a63e6f3023bffa9c40b3f169685ba8",
+    "artifacts_photo_20261125/inference_verification.json": "7138c9d94198b0c8eb382367de47733624d8d024996222992f3db9623a759ba5",
+    "data/data.csv": "2d571de1b29c60efd16e5fcfc22e9befe8b862176ea819d777b670450d29757c",
+    "data/photo_bishkek/records.json": "f7b94793ab05f8e5c87ad446f72b1043449bba61719994a5501e2c177157ae9e",
+    "ml/README.md": "79636f1f0658435eb55906a5b4ba055b473d2138fc9a3f381be9673348f1e50a",
+    "ml/photo_model.py": "00fb2451304a01f57b726d5fd4cb66ee49ff6c03df522bfccf59820d1b3af3bb"
+  },
+  "analogs": {
+    "astana_train_rows": 2143,
+    "bishkek_train_rows": 1255,
+    "splits_allowed": [
+      "train"
+    ],
+    "distance": "root mean squared IQR-scaled numeric difference; no price",
+    "group_deduplication": true
+  }
+}

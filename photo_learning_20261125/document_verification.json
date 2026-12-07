@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-11-25T04:33:36.920314+00:00",
+  "command": "bundled Python -X utf8 photo_learning_20261125/verify_photo_documents.py",
+  "docx_sha256": "27fea146e0772b9d121ce36b71ef3440e18d785d7274d95710b51ffd6a9a3934",
+  "pdf_sha256": "b16ccdf584bd83f2d0d6926b9d4c4cd31b199f75f5cc86f103f982e835e86b1e",
+  "pages": 4,
+  "tables": 2,
+  "figures": 1,
+  "page_text_lengths": [
+    1394,
+    1472,
+    1057,
+    1712
+  ],
+  "checks": [
+    "DOCX CRC",
+    "no hidden or tracked content",
+    "no unresolved markers",
+    "reported cohort and rounded metrics",
+    "4 nonblank rendered pages"
+  ],
+  "render": "Word COM through render_word.py and Documents render_docx.py; runtime26.1123",
+  "visual_review": {
+    "status": "PASS",
+    "reviewer": "root assistant",
+    "method": "Every final full-page PNG opened and inspected before this structural check",
+    "observed": "No clipping, overlapping text, broken glyphs or unintended blank pages",
+    "pages": [
+      {
+        "path": "photo_learning_20261125/qa_v1/page-1.png",
+        "sha256": "9a1599fa87cab21622ec6100b2d5a408293d320c05476e00b688499db6cd3118"
+      },
+      {
+        "path": "photo_learning_20261125/qa_v1/page-2.png",
+        "sha256": "6da919d9dc9dc14acba8c9af3190dd55518eb4c63e1ae5f9a67635a044b2401c"
+      },
+      {
+        "path": "photo_learning_20261125/qa_v1/page-3.png",
+        "sha256": "2fcae5d4c73409aa6d7e15fca06c70a0969fa07d8af4f918c98a9a6ace5f7c54"
+      },
+      {
+        "path": "photo_learning_20261125/qa_v1/page-4.png",
+        "sha256": "87003b36f831accac1a9aab81f16289a9c6a070fb386ffcf71edbbecb3ce77e8"
+      }
+    ]
+  },
+  "preserved_prior_reports": true
+}

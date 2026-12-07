@@ -1,0 +1,379 @@
+{
+  "model_id": "astana-mlp-1c393c73692a5b4a",
+  "executed_at_utc": "2026-11-21T11:57:50.435057+00:00",
+  "seed": 42,
+  "data_sha256": "2d571de1b29c60efd16e5fcfc22e9befe8b862176ea819d777b670450d29757c",
+  "source": {
+    "dataset": "Astana apartment asking prices, author snapshot end March 2026",
+    "selected_source": "turarr/astana-real-estate-dataset",
+    "author": "Turarr",
+    "source_type": "public observational apartment listings, not synthetic and not completed sale prices",
+    "source_page": "https://www.kaggle.com/datasets/turarr/astana-real-estate-dataset",
+    "metadata_url": "https://www.kaggle.com/api/v1/datasets/view/turarr/astana-real-estate-dataset",
+    "download_url": "https://www.kaggle.com/api/v1/datasets/download/turarr/astana-real-estate-dataset",
+    "source_version": 1,
+    "source_last_updated": "2026-03-30T08:07:20.273Z",
+    "source_snapshot": "end of March 2026, author statement; exact per-record collection timestamps unavailable",
+    "retrieved_date_local": "2026-11-21",
+    "license_declared_on_kaggle": "CC0: Public Domain",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author_repository": "https://github.com/Turarr/Krisha.kz-Astana-Real-Estate-Dataset",
+    "raw_download_url": "https://raw.githubusercontent.com/Turarr/Krisha.kz-Astana-Real-Estate-Dataset/main/krisha_data_raw.csv",
+    "raw_license_note": "Kaggle publication declares CC0 and links the same author repository. Raw repository has no standalone LICENSE file observed. The original raw fields are used to avoid the author processed-file imputation and district mapping error; this difference is disclosed.",
+    "raw_rows": 5003,
+    "retained_rows": 3574,
+    "group_count": 3568,
+    "raw_sha256": "79c518f9ec37272c5052ea9936d3020030f4d02cccfb749fb92487fbfdf70676",
+    "kaggle_zip_sha256": "bdc71c0fa8367faf5ee75f6896a44f3bff09822b1d41b2ddb5d68e85154e33a4",
+    "sanitized_sha256": "2d571de1b29c60efd16e5fcfc22e9befe8b862176ea819d777b670450d29757c",
+    "columns": [
+      "id",
+      "source_row_id",
+      "group_id",
+      "city",
+      "district",
+      "area_m2",
+      "rooms",
+      "floor",
+      "total_floors",
+      "year_built",
+      "building_type",
+      "condition",
+      "price_kzt"
+    ],
+    "numeric_features": [
+      "area_m2",
+      "rooms",
+      "floor",
+      "total_floors",
+      "year_built"
+    ],
+    "categorical_features": [
+      "district",
+      "building_type",
+      "condition"
+    ],
+    "target": {
+      "column": "price_kzt",
+      "unit": "KZT",
+      "meaning": "exact seller asking amount in an archived listing; not verified sale/transaction price",
+      "currency_evidence": "Author dataset metadata explicitly says KZT; raw price strings contain the tenge sign. Lower-bound от prices are excluded."
+    },
+    "filters_frozen_before_split": true,
+    "filter_stages": [
+      {
+        "rule": "exact asking prices only: exclude original price beginning with от",
+        "input_rows": 5003,
+        "excluded_rows": 554,
+        "retained_rows": 4449
+      },
+      {
+        "rule": "require parsed finite numeric fields area/rooms/floor/total_floors/year/price; no numerical imputation",
+        "input_rows": 4449,
+        "excluded_rows": 187,
+        "retained_rows": 4262
+      },
+      {
+        "rule": "price_kzt between 1000000 and 1000000000 inclusive: declared supported target range",
+        "input_rows": 4262,
+        "excluded_rows": 1,
+        "retained_rows": 4261
+      },
+      {
+        "rule": "area_m2 between 10 and 500 inclusive",
+        "input_rows": 4261,
+        "excluded_rows": 3,
+        "retained_rows": 4258
+      },
+      {
+        "rule": "rooms integer in [1,10]",
+        "input_rows": 4258,
+        "excluded_rows": 0,
+        "retained_rows": 4258
+      },
+      {
+        "rule": "floor integer in [1,60], total_floors integer in [1,70], floor<=total_floors",
+        "input_rows": 4258,
+        "excluded_rows": 0,
+        "retained_rows": 4258
+      },
+      {
+        "rule": "year_built integer in [1900,2026]; later planned construction is out of selected scope",
+        "input_rows": 4258,
+        "excluded_rows": 14,
+        "retained_rows": 4244
+      },
+      {
+        "rule": "one row per identical source listing URL hash; deterministic first source occurrence",
+        "input_rows": 4244,
+        "excluded_rows": 661,
+        "retained_rows": 3583
+      },
+      {
+        "rule": "drop repeated exact selected model features plus target, retaining first source row",
+        "input_rows": 3583,
+        "excluded_rows": 9,
+        "retained_rows": 3574
+      }
+    ],
+    "total_excluded_rows": 1429,
+    "group_policy": "Connected identity equivalent here to exact selected feature fingerprint because each repeated URL has identical selected fields. Groups merge different listing IDs with identical 8 model inputs excluding target. Conservative duplicate proxy, not verified ownership/property identity. All rows of one group must stay in one split.",
+    "ids": "id=listing- plus first20 SHA256 hex of source URL; URL and address are omitted; source_row_id is source row order within raw hash/version. group_id hashes normalized selected model fields without target.",
+    "unknown_policy": "Missing building_type and condition preserved as explicit Не указано category. Missing essential numeric rows excluded; no all-data mean/median/mode imputation. District is the exact original Город string; Астана alone means district unspecified.",
+    "district_categories": {
+      "Астана, Нура р-н": 984,
+      "Астана, Есильский р-н": 924,
+      "Астана, Алматы р-н": 637,
+      "Астана, Сарыарка р-н": 382,
+      "Астана, Сарайшык р-н": 359,
+      "Астана, р-н Байконур": 167,
+      "Астана": 121
+    },
+    "quality_counts": {
+      "raw_duplicate_urls": 829,
+      "raw_title_floor_parse_missing": 739,
+      "raw_building_type_missing": 265,
+      "raw_condition_missing": 2865,
+      "retained_numeric_missing": 0
+    },
+    "excluded_sensitive_fields": [
+      "url",
+      "title",
+      "address",
+      "street",
+      "telephone/Телефон",
+      "residential_complex",
+      "district_lat",
+      "district_lon",
+      "apartment_lat",
+      "apartment_lon",
+      "security",
+      "all other unselected raw descriptive columns"
+    ],
+    "target_leak_fields_excluded": [
+      "price_per_m2",
+      "price_usd",
+      "price_category"
+    ],
+    "upstream_corrections": [
+      "Use original Город values; do not inherit the notebook replacement of Сарайшык with Сарыарка.",
+      "Extract floor/total_floors from title and exclude missing values; do not inherit full-dataset median filling.",
+      "Use original Тип дома with explicit unknown; do not inherit full-dataset mode filling."
+    ],
+    "limitations": [
+      "No independently verified transaction values or dates per listing.",
+      "Published data and their claimed origin are not independently verified against Krisha listings.",
+      "No live scraping or protected site access was used.",
+      "Snapshot estimates do not establish future-market accuracy.",
+      "Some different properties may share identical selected features; conservative groups reduce leakage but cannot eliminate unobserved near-duplicate identity."
+    ]
+  },
+  "row_count": 3574,
+  "group_count": 3568,
+  "features": [
+    "area_m2",
+    "rooms",
+    "current_floor",
+    "total_floors",
+    "year_of_construction",
+    "district",
+    "building_type",
+    "apartment_condition"
+  ],
+  "target": "archived exact seller asking price in KZT",
+  "parameters": {
+    "mlp": {
+      "architecture": [
+        23,
+        128,
+        64,
+        32,
+        1
+      ],
+      "activation": "ReLU",
+      "optimizer": "Adam",
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "adam_betas": [
+        0.9,
+        0.999
+      ],
+      "adam_eps": 1e-08,
+      "batch_size": 128,
+      "max_epochs": 300,
+      "patience": 25,
+      "min_delta": 1e-06,
+      "target_transform": "train-standardized log1p(KZT)",
+      "input_transform": "train-standardized numeric + train-vocabulary one-hot categorical",
+      "prediction_clipping": false
+    },
+    "median": {
+      "constant": "training median asking price"
+    },
+    "ridge": {
+      "alpha": 1.0,
+      "target_transform": "same train-standardized log1p target",
+      "fit_intercept": true
+    },
+    "hgb": {
+      "max_iter": 200,
+      "max_leaf_nodes": 31,
+      "learning_rate": 0.1,
+      "early_stopping": false,
+      "min_samples_leaf": 20,
+      "random_state": 42,
+      "target_transform": "same train-standardized log1p target"
+    }
+  },
+  "split": {
+    "method": "GroupShuffleSplit by provided duplicate-proxy group_id; target never used",
+    "target_group_fractions": [
+      0.6,
+      0.15,
+      0.1,
+      0.15
+    ],
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "temporal": false,
+    "geographic_holdout": false,
+    "train": {
+      "n": 2143,
+      "groups": 2140,
+      "index_sha256": "e0760a4428124b833a855cc1c037f5e4b965a0a9f400ad611658bbc57178fa0d"
+    },
+    "validation": {
+      "n": 535,
+      "groups": 535,
+      "index_sha256": "ba9e8aea2e26f0f24a62d2029e47e0c0d127303e7d444c778f8e0f005f9f8ef2"
+    },
+    "calibration": {
+      "n": 359,
+      "groups": 357,
+      "index_sha256": "e794c4fd09b6eaed97c992285aaee38d0d3377a5f2510bfe20ed88fd088f3427"
+    },
+    "test": {
+      "n": 537,
+      "groups": 536,
+      "index_sha256": "d43c9901d60a0b6f2d9fdc407153de1f7e513b6ee5e7dd121ab1fba33292efe8"
+    }
+  },
+  "training": {
+    "best_epoch": 22,
+    "epochs_executed": 47,
+    "early_stopped": true,
+    "best_validation_mse_standardized_log": 0.145306795835495,
+    "parameter_count": 13441,
+    "elapsed_seconds": 2.0915037999802735,
+    "selection_metric": "validation MSE of standardized log1p asking price"
+  },
+  "metrics": {
+    "median": {
+      "mae_kzt": 19338890.398510244,
+      "rmse_kzt": 41322639.65034732,
+      "r2": -0.057631093320277715
+    },
+    "ridge": {
+      "mae_kzt": 8749559.360559825,
+      "rmse_kzt": 20135520.972144738,
+      "r2": 0.748878533149036
+    },
+    "hgb": {
+      "mae_kzt": 7552907.0570458695,
+      "rmse_kzt": 20297325.208977014,
+      "r2": 0.7448264131215401
+    },
+    "mlp": {
+      "mae_kzt": 8186664.237840091,
+      "rmse_kzt": 22747414.35131507,
+      "r2": 0.6795043236316591
+    }
+  },
+  "interval": {
+    "method": "split conformal absolute residual in KZT",
+    "nominal_coverage": 0.8,
+    "calibration_n": 359,
+    "quantile_rank_one_based": 288,
+    "quantile_formula": "ceil((n_cal+1)*0.8)-th ordered absolute calibration residual",
+    "radius_kzt": 13564274.392107278,
+    "test_n": 537,
+    "test_coverage": 0.8603351955307262,
+    "test_mean_width_kzt": 27095300.33819835,
+    "lower_bound_clipped_at_zero": true,
+    "calibration_not_used_for_training_or_selection": true,
+    "validity": "Requires row exchangeability in the retained listing population; group sampling and within-group residual dependence can violate this assumption; nominal/empirical coverage only, no individual or present-market guarantee"
+  },
+  "unseen_category_counts": {
+    "validation": {
+      "district": 0,
+      "building_type": 0,
+      "apartment_condition": 0
+    },
+    "calibration": {
+      "district": 0,
+      "building_type": 0,
+      "apartment_condition": 0
+    },
+    "test": {
+      "district": 0,
+      "building_type": 0,
+      "apartment_condition": 0
+    }
+  },
+  "dale": {
+    "reference": "training rows only",
+    "method": "first-order original-KZT input gradients",
+    "binning": "training quantiles, duplicate edges removed",
+    "equal_width_sensitivity": "saved separately",
+    "feature_status": {
+      "area_m2": "ok",
+      "rooms": "ok",
+      "current_floor": "ok",
+      "total_floors": "ok",
+      "year_of_construction": "ok"
+    },
+    "causal": false
+  },
+  "runtime": {
+    "python": "3.13.9",
+    "numpy": "2.4.2",
+    "pandas": "2.3.3",
+    "sklearn": "1.8.0",
+    "torch": "2.10.0+cpu",
+    "matplotlib": "3.10.8",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "device": "CPU",
+    "threads": 2,
+    "deterministic_algorithms": true,
+    "elapsed_seconds": 6.873876700003166
+  },
+  "limitations": [
+    "March 2026 archived Astana listing asks, not verified sale prices and not a live market feed.",
+    "Filtering defines a supported population and excludes lower-bound asking prices, missing required numeric fields and declared out-of-scope extremes.",
+    "Groups are conservative observable duplicate proxies, not verified real-property identities.",
+    "A single group-random split and single seed do not validate future periods or other cities.",
+    "Conformal coverage is marginal under exchangeability, not a guarantee for an individual apartment.",
+    "Group-based splitting and remaining within-group dependence may invalidate row exchangeability; the measured test coverage must be inspected.",
+    "Inverse log-target point prediction uses no smearing correction and is not claimed to be an unbiased mean in KZT.",
+    "DALE describes this fitted model, does not establish causation, and does not improve predictive accuracy.",
+    "Numeric ordinal-feature gradients reflect the network interpolation; they are not causal year/floor/room effects.",
+    "Unknown condition/building fields remain an explicit Не указано category.",
+    "Marginal training ranges do not ensure joint feature combinations are well supported."
+  ],
+  "source_sha256": {
+    "predictor.py": "034a87e72e4477c3a81fdb7a9be8cb17e9688d0f58447d31f410d37526fa2707",
+    "dale.py": "6ac9a4bedf6e249138f99cb94e3ef80eaed3333d55255aeb0f611415ac00c982",
+    "train.py": "5c372e4b1cc586f58f964db5d2904235acc6561b77c81093f186c7fde29e9e40"
+  },
+  "artifact_sha256": {
+    "model.pt": "c5a9ea734bccd12f2d1957d4822ce5cca44feae4bed498ee88800d79da8ad923",
+    "metadata.json": "c59453c7d2dd8787bbdfc9d9a54b05f08db5774e5b8eb19862f441a21fdc79a5",
+    "predictions.csv": "e9007bf0e80434d36b36142b235fd7127bd6f53f8fdac6795366eef3c4099744",
+    "calibration_predictions.csv": "18cc6d7044bfcd1c322ff0588b722b3c6545f128f43e830712d1a00fb85dd484",
+    "split_indices.json": "82e71634d8f24d8120dc01772df5040b7a36f3d5ef0fdf2df53a6024f396fc8e",
+    "dale.json": "69d1cbd2bbee233df659b2263426ce5522a9486f621e214631cb0bc691bd400c"
+  }
+}

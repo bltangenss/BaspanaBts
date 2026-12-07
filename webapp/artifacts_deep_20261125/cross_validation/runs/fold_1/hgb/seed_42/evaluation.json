@@ -1,0 +1,31 @@
+{
+  "family": "hgb",
+  "seed": 42,
+  "outer_fold": 1,
+  "protocol_hash": "0a8ad54c4efb5f1e7eb57257d3bb90b6fb396dca86740b97f4c81abbd697e1f1",
+  "metrics": {
+    "mae_kzt": 7125740.65336246,
+    "rmse_kzt": 12028538.22820834,
+    "r2": 0.7939506723074234
+  },
+  "outer_rows": 893,
+  "config": {
+    "max_iter": 200,
+    "max_leaf_nodes": 31,
+    "learning_rate": 0.1,
+    "min_samples_leaf": 20,
+    "early_stopping": false,
+    "random_state": 42
+  },
+  "iterations": 200,
+  "elapsed_seconds": 0.5055590999982087,
+  "checkpoint_sha256": "662c1be4fc331cd535cf1911eb9fd284aafb04f71b84794704f2ee29b9b26039",
+  "preprocessor_sha256": "f8f8d6abbee10d0ce7b5286871d7c971a07454db53ae3c07f204b0060d721b20",
+  "unseen_outer_category_counts": {
+    "district": 0,
+    "building_type": 0,
+    "apartment_condition": 0
+  },
+  "predictions_sha256": "3362b20eef2ee1462345ce6071929521f21b153cb0c20dbd0c762a0d0306d435",
+  "outer_results_used_for_selection": false
+}

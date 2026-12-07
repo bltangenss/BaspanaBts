@@ -1,0 +1,38 @@
+{
+  "family": "original_mlp",
+  "seed": 44,
+  "protocol_hash": "4eb529adf4f06f4277efe663978f1290afc5cf5cb4afcd6f4af509263a95db22",
+  "model_config": {
+    "kind": "original_mlp"
+  },
+  "training_config": {
+    "batch_size": 128,
+    "max_epochs": 300,
+    "patience": 25,
+    "min_delta": 1e-06,
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "decay_parameter_groups": "all parameters including biases, normalization and embeddings",
+    "scheduler": null,
+    "gradient_clipping": null,
+    "loss": "MSE train-standardized log1p KZT"
+  },
+  "parameter_count": 13441,
+  "best_epoch": 22,
+  "epochs_executed": 47,
+  "early_stopped": true,
+  "best_validation_mse_standardized_log": 0.14653617143630981,
+  "restored_validation_mse_standardized_log": 0.14653617143630981,
+  "train_mse_at_best_epoch": 0.13691596686840057,
+  "elapsed_seconds": 3.5918957000030787,
+  "test_evaluated": false,
+  "best_checkpoint_sha256": "92bb620a49e552d458f91aac5be9ce6b886c459de8e4585507d475f0cd89daae",
+  "history_sha256": "2703234b325e4bfdc32e113269fd491c236a4fa717e0ba9cc981fbe6f16e5b9e",
+  "state": "complete"
+}

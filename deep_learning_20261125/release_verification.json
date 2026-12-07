@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "completed_at_utc": "2026-11-24T20:42:12.802457+00:00",
+  "scope": "Baspana local coursework deep-learning extension and deliverable archives",
+  "model_id": "astana-ft-d26f1542605195dd",
+  "main_archive": {
+    "path": "releases/Baspana_Deep_Learning_20261125.zip",
+    "sha256": "386f8ac0776e6cb0e18e52ad7f38aab438dd1b2d9e09658416e276bd779924e6",
+    "bytes": 18625112,
+    "manifest_entries": 477,
+    "current_source_files_hash_matched": 457
+  },
+  "standalone_archives": {
+    "dataset": {
+      "path": "releases/Baspana_Dataset_20261125.zip",
+      "bytes": 167395,
+      "sha256": "26128208446eb54b6169e3611a708370bf731b4c575088d4304e9b931c396684",
+      "payload_files": 6
+    },
+    "trained_model": {
+      "path": "releases/Baspana_Trained_Model_20261125.zip",
+      "bytes": 240849,
+      "sha256": "c8aaf4252e425718ff01a8fab3a238d138a76b4cb2618eaff6f1b113f48467c3",
+      "payload_files": 13
+    }
+  },
+  "documents": {
+    "coursework_pages": 50,
+    "defense_pages": 7,
+    "all_pages_reviewed": true,
+    "structural_checks_passed": 49,
+    "docx_sha256": {
+      "deliverables/Курстық_жұмыс_Baspana_Deep_Learning_20261125.docx": "33019d20d25dee3b0709a7756caace8570c5f3dd7643caf48fe779926eeb2536",
+      "deliverables/Қорғау_Baspana_Deep_Learning_20261125.docx": "d4bf3cdbb06b8aea52d78fea7042a7830dca4b88eaa9301f1b9a0ad3c444af09"
+    },
+    "pdf_sha256": {
+      "deliverables/Курстық_жұмыс_Baspana_Deep_Learning_20261125.pdf": "717e39e4c07fac8cc50b328532aff18ac85604e7f698ba1adc3c16128b8b46fa",
+      "deliverables/Қорғау_Baspana_Deep_Learning_20261125.pdf": "508e0f288aaee6d45bd5a544fb498f88e8badcdb989c63effcd87469bba31de7"
+    }
+  },
+  "checks": {
+    "ml_tests": 46,
+    "api_tests": 31,
+    "browser_scenarios": 18,
+    "main_independent_audit": 643,
+    "cv_independent_audit": 819,
+    "notebook_code_cells": 16,
+    "isolated_package_notebook_cells": 16,
+    "package_smoke": "PASS",
+    "document_rebuild_inputs": "PASS; not rebuilt during smoke",
+    "standalone_model_and_dataset_smoke": "PASS",
+    "final_secrets_scan": {
+      "command": "python scripts/check_secrets.py --no-report",
+      "checked_files": 1441,
+      "findings": 0
+    }
+  },
+  "evidence_sha256": {
+    "verification.json": "a5038bf42ef71358355dd6ffb8db16cb8f5daaffbddd41eadd82d564bd8056d0",
+    "build_result.json": "9432f5094429ace97921ecebce1e9fafb9afe38797a02e4968334e1fdfa56ebf",
+    "document_audit.json": "21ff25082e1d5efb711af42d8aa91ba9cf05ecbd6a0478be011eaf4b229b4223",
+    "package_smoke.json": "1ae1155688f149196ab71a5544d7c3bdd234fdd122bacca54625ce0f0923e4e7",
+    "download_exports.json": "64f33a3478f7f384c56218a93ac4aab8087459186b3a56fe831acb7a885e95bc",
+    "notebook_execution.json": "be43f8e7d876ed54c45175771a436f33ce167f148544717a125e6c3125be40a1",
+    "api_browser_verification.json": "af0669fa47c2a288098e592f90470ee5085d49464045e27daa5a621aafe13cf0",
+    "independent_audit.json": "2e5a9169a66ac80d7ab201ae11dcabb75df90bc67ed94ef447fce34d2f8f9a8d",
+    "independent_cv_audit.json": "dad7ef0db743a8f5e763bfc44d8c8dd0c60249c152c81612cff7c839cc5fe33c"
+  },
+  "live_site": {
+    "url": "http://127.0.0.1:8765/",
+    "health": {
+      "status": "ready",
+      "model": "astana-ft-d26f1542605195dd"
+    },
+    "session_id": 56584,
+    "left_running": true
+  },
+  "preservation": {
+    "local_history_rows": 6,
+    "saved_rows": 2,
+    "history_row_hash_unchanged": true,
+    "old_docx_and_release_hashes_verified": "local_preservation.json",
+    "no_publication_or_push": true
+  },
+  "not_tested": [
+    "Fresh-machine dependency installation",
+    "Future dates or other cities",
+    "External plagiarism or grade outcome",
+    "Public/cloud/multi-user deployment",
+    "Unrelated AsBoljam full regression"
+  ]
+}

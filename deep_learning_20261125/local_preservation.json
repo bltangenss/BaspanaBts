@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "history_rows": 6,
+  "saved_rows": 2,
+  "history_unchanged": true,
+  "old_artifact_sha256": {
+    "deliverables/Курстық_жұмыс_Baspana_өңделген_20261124.docx": "c1394adffc1bc346e476cc4e6b8539cf860c06d85940ee8f59b9015236b126b2",
+    "releases/Baspana_Astana_DALE_20261122.zip": "260913fa60a7be12b172f84185ba255389b46da9b0f2b6aaebff1611272515e6"
+  },
+  "live_health": {
+    "status": "ready",
+    "model": "astana-ft-d26f1542605195dd"
+  },
+  "personal_data_included": false
+}

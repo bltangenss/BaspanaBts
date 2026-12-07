@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "reviewed_at_utc": "2026-11-25T04:24:09.008022+00:00",
+  "method": "Full512px storedJPEGs opened with view_image by independent reviewer; select first test image and earliest later privacy-suitable image in frozen test order. Selection made before model training/price predictions.",
+  "accepted": [
+    {
+      "id": "1a4ad0ffa66452e9",
+      "image_sha256": "85402576d7c441cff88c59705ac8ebc9708809023a89a825b88326af5a7ce98d",
+      "observation": "Interior; no visible people, phone numbers, personal documents or vehicle plates. Existing source/agency watermark retained."
+    },
+    {
+      "id": "329e8ea2ac3dbd2b",
+      "image_sha256": "c0295d77b32ac5068101db8c3b3409b3753dfd5b47eedc92e90d2ba99e289c32",
+      "observation": "Interior; no visible people, phone numbers, personal documents or vehicle plates. Existing source/agency watermark retained."
+    }
+  ],
+  "rejected": [
+    {
+      "id": "cfcc0e874b623098",
+      "reason": "Exterior contains visible pedestrians and vehicles; not used as a public example."
+    }
+  ],
+  "additional_inspected_not_selected": [
+    "252c8c41b21088a3"
+  ],
+  "limitations": "Visual512px review is not a formal privacy certification; thumbnails are not proof of image ownership."
+}

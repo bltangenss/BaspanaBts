@@ -1,0 +1,346 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "preserve_only_package_parts_identical",
+      "status": "PASS",
+      "detail": [
+        "docProps/core.xml",
+        "word/document.xml",
+        "word/_rels/document.xml.rels",
+        "[Content_Types].xml"
+      ]
+    },
+    {
+      "check": "three_source_sections_unchanged",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "old_author_and_unresolved_content_absent",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "author_and_approved_topic_present",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "cached_toc_entries_match_final_pages",
+      "status": "PASS",
+      "detail": [
+        {
+          "heading": "Белгілеулер мен қысқартулар",
+          "page": 4,
+          "found": true
+        },
+        {
+          "heading": "Кіріспе",
+          "page": 5,
+          "found": true
+        },
+        {
+          "heading": "1 Терең кестелік модель және оның жауабын түсіндіру",
+          "page": 6,
+          "found": true
+        },
+        {
+          "heading": "1.1 Ұсыныс бағасын регрессия есебі ретінде қою",
+          "page": 6,
+          "found": true
+        },
+        {
+          "heading": "1.2 Сегіз белгінің үйретілетін токендері",
+          "page": 6,
+          "found": true
+        },
+        {
+          "heading": "1.3 Көпбасты өзіндік назар және үш блокты желі",
+          "page": 7,
+          "found": true
+        },
+        {
+          "heading": "1.4 Қалдық MLP және артық бейімделуді шектеу",
+          "page": 8,
+          "found": true
+        },
+        {
+          "heading": "1.5 Шығын функциясы және оқыту барысын таңдау",
+          "page": 9,
+          "found": true
+        },
+        {
+          "heading": "1.6 Баға қателігін өлшеу және базалық әдістер",
+          "page": 10,
+          "found": true
+        },
+        {
+          "heading": "1.7 DALE арқылы бастапқы белгінің әсерін жинақтау",
+          "page": 11,
+          "found": true
+        },
+        {
+          "heading": "1.8 Болжам аралығын калибрлеу",
+          "page": 12,
+          "found": true
+        },
+        {
+          "heading": "1.9 CNN және кескін белгілерін тасымалдау",
+          "page": 13,
+          "found": true
+        },
+        {
+          "heading": "1.10 Дереккөзге сүйенген RAG көмекшісі",
+          "page": 14,
+          "found": true
+        },
+        {
+          "heading": "2 Baspana жүйесін жобалау және іске асыру",
+          "page": 15,
+          "found": true
+        },
+        {
+          "heading": "2.1 Дереккөз және хабарландыру сипаттамалары",
+          "page": 15,
+          "found": true
+        },
+        {
+          "heading": "2.2 Деректерді тазалау және қайталануларды өңдеу",
+          "page": 16,
+          "found": true
+        },
+        {
+          "heading": "2.3 Жиындарды топтар бойынша бөлу",
+          "page": 17,
+          "found": true
+        },
+        {
+          "heading": "2.4 Бағдарламалық архитектура және дерек ағыны",
+          "page": 18,
+          "found": true
+        },
+        {
+          "heading": "2.5 Каталог, бағалау және тарихпен жұмыс сценарийі",
+          "page": 19,
+          "found": true
+        },
+        {
+          "heading": "2.6 Енгізуді тексеру және сақтаудың тұтастығы",
+          "page": 21,
+          "found": true
+        },
+        {
+          "heading": "2.7 Фото деректерін дайындау және біріктіру",
+          "page": 22,
+          "found": true
+        },
+        {
+          "heading": "2.8 RAG корпусы және ұқсас нысандарды іздеу",
+          "page": 23,
+          "found": true
+        },
+        {
+          "heading": "2.9 Бағаны USD валютасында көрсету",
+          "page": 24,
+          "found": true
+        },
+        {
+          "heading": "3 Терең модельдердің тәжірибелік зерттеуі",
+          "page": 25,
+          "found": true
+        },
+        {
+          "heading": "3.1 Бекітілген хаттама және орындалған оқыту",
+          "page": 25,
+          "found": true
+        },
+        {
+          "heading": "3.2 Негізгі модельді таңдау және оқыту қисықтары",
+          "page": 26,
+          "found": true
+        },
+        {
+          "heading": "3.3 Бес бастапқы күйдегі қателік және базалық салыстыру",
+          "page": 26,
+          "found": true
+        },
+        {
+          "heading": "3.4 Тереңдік пен назар тетігінің абляциялары",
+          "page": 30,
+          "found": true
+        },
+        {
+          "heading": "3.5 Бөлінуге сезімталдықты топтық кросс-валидациямен тексеру",
+          "page": 32,
+          "found": true
+        },
+        {
+          "heading": "3.6 DALE қисықтары және бастапқы күйге тұрақтылығы",
+          "page": 33,
+          "found": true
+        },
+        {
+          "heading": "3.7 Калибрлеу және сандық тексерулер",
+          "page": 35,
+          "found": true
+        },
+        {
+          "heading": "3.8 Фотосурет қосылған модельдің нәтижелері",
+          "page": 37,
+          "found": true
+        },
+        {
+          "heading": "3.9 RAG іздеуі мен жауаптарының тексеруі",
+          "page": 38,
+          "found": true
+        },
+        {
+          "heading": "3.10 Қайталану және бағдарламалық тексерулер",
+          "page": 39,
+          "found": true
+        },
+        {
+          "heading": "3.11 Нәтижелердің қолданылу шегі",
+          "page": 39,
+          "found": true
+        },
+        {
+          "heading": "Қорытынды",
+          "page": 41,
+          "found": true
+        },
+        {
+          "heading": "Пайдаланылған әдебиеттер",
+          "page": 42,
+          "found": true
+        },
+        {
+          "heading": "ҚОСЫМША А ІСКЕ ҚОСУЛАРДЫҢ НӘТИЖЕЛЕРІ",
+          "page": 44,
+          "found": true
+        },
+        {
+          "heading": "ҚОСЫМША Ә ҚАЙТА ОРЫНДАУ ЖӘНЕ ЖҮЙЕНІ ПАЙДАЛАНУ",
+          "page": 46,
+          "found": true
+        },
+        {
+          "heading": "Қосымша Б Фото және RAG интерфейсі",
+          "page": 47,
+          "found": true
+        },
+        {
+          "heading": "Қосымша В Нәтижелердің шығу тегі және шектеулер",
+          "page": 50,
+          "found": true
+        }
+      ]
+    },
+    {
+      "check": "tables_and_figures_sequential",
+      "status": "PASS",
+      "detail": {
+        "tables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "figures": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    },
+    {
+      "check": "all_figures_and_native_equations_retained",
+      "status": "PASS",
+      "detail": {
+        "figures": 15,
+        "equations": 17
+      }
+    },
+    {
+      "check": "main_experiment_appendix_has_thirty_runs",
+      "status": "PASS",
+      "detail": 31
+    },
+    {
+      "check": "all_pdf_pages_rendered",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "all_twenty_two_sources_cited",
+      "status": "PASS",
+      "detail": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "check": "reference_file_untouched",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "read_only_render_did_not_modify_docx",
+      "status": "PASS",
+      "detail": null
+    }
+  ],
+  "pages": 50,
+  "output": "C:\\Users\\ASUS\\Desktop\\Diplomwork\\docs\\coursework\\real-estate-dale-20261121\\deliverables\\Курстық_жұмыс_Baspana_үлгі_бойынша_20261125.docx",
+  "sha256": "75365b2e52995ef64e6fab98d35ad75151e93a7a69656a43fe9f3327c7d370fa",
+  "pdf_internal_qa_only": "C:\\Users\\ASUS\\Desktop\\Diplomwork\\docs\\coursework\\real-estate-dale-20261121\\template_report_20261125\\final_render_v3\\Курстық_жұмыс_Baspana_үлгі_бойынша_20261125.pdf",
+  "models_retrained": false,
+  "app_tests_run_in_this_document_task": false
+}

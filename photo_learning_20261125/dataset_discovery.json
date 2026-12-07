@@ -1,0 +1,133 @@
+{
+  "status": "ACCESS_AND_SCHEMA_VERIFIED",
+  "checked_at_utc": "2026-11-25T04:10:25.860780+00:00",
+  "recommended_dataset": {
+    "id": "raimbekovm/bishkek-real-estate",
+    "revision": "1e2df194144ce70989a5bb174a589ebe941cb90d",
+    "card_url": "https://huggingface.co/datasets/raimbekovm/bishkek-real-estate",
+    "metadata_url": "https://huggingface.co/datasets/raimbekovm/bishkek-real-estate/resolve/1e2df194144ce70989a5bb174a589ebe941cb90d/data/bishkek_apartments.csv",
+    "metadata_sha256": "87588a8a63b2282e665dcf6a020fb1c02d104371263c3e79f32e642a1592e8b0",
+    "metadata_bytes": 12667993,
+    "rows": 8821,
+    "canonical_ids": 8745,
+    "duplicate_query_fragment_rows": 76,
+    "zero_downloaded_photo_rows": 1013,
+    "source_market": "Bishkek, Kyrgyzstan; source house.kg",
+    "target": "asking price in USD; not verified transaction prices",
+    "area_units": "square metres",
+    "author_stated_collection": "December2025–January2026",
+    "access": "Public nongated HuggingFace repository; no account or listing scrape needed",
+    "license_declaration": "CC-BY-4.0 in dataset author card; photographer rights not independently verified",
+    "license_url": "https://huggingface.co/datasets/raimbekovm/bishkek-real-estate#-license",
+    "attribution": "Murat Raimbekov, Bishkek Real Estate Dataset (2026), HuggingFace; pinned revision above",
+    "image_url_template": "https://huggingface.co/datasets/raimbekovm/bishkek-real-estate/resolve/1e2df194144ce70989a5bb174a589ebe941cb90d/images/{canonical_listing_id}/01.jpg",
+    "safe_model_columns": [
+      "listing_id",
+      "price_usd",
+      "area",
+      "rooms",
+      "floor",
+      "total_floors",
+      "year_built",
+      "house_type",
+      "district",
+      "condition"
+    ],
+    "exclude_inputs": [
+      "price_per_m2",
+      "price_local",
+      "id",
+      "listing_id",
+      "URLs",
+      "description with potential prices",
+      "address",
+      "latitude",
+      "longitude",
+      "contact/owner identity"
+    ],
+    "metadata_cleanup_notes": [
+      "Strip query and fragment suffixes before ID grouping; same listing appeared with ?cadastre-details-block.",
+      "Metadata offer_type is agent/owner, not sale/rental status. Exclude nonempty raw_период_аренды; 1 such row detected.",
+      "One price1350USD outlier below10000USD; predeclare plausible target range before splits/evaluation.",
+      "Use exact SHA and decoded pixel hash plus perceptual duplicate grouping to reduce cross-listing photograph leakage.",
+      "Split at property/group level, never at image level.",
+      "Avoid using price per square metre or labels derived from price as predictors.",
+      "Sanitized metadata should omit addresses, URLs, descriptions and identity fields; source CSV need not be redistributed.",
+      "Bishkek photo model is not validated for Astana prices. Do not convert toKZT and present asAstana estimation."
+    ]
+  },
+  "sample_images": [
+    {
+      "listing_id": "33889236900a242685078-39865021",
+      "source_url": "https://huggingface.co/datasets/raimbekovm/bishkek-real-estate/resolve/1e2df194144ce70989a5bb174a589ebe941cb90d/images/33889236900a242685078-39865021/01.jpg",
+      "bytes": 302284,
+      "sha256": "1433782b142f2134bf3bbce21386ac6f5432542ef9e64cbfd2e121786feb7961",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "format": "JPEG",
+      "local_path": "discovery_samples/33889236900a242685078-39865021.jpg"
+    },
+    {
+      "listing_id": "50455686927060429a5d7-43967701",
+      "source_url": "https://huggingface.co/datasets/raimbekovm/bishkek-real-estate/resolve/1e2df194144ce70989a5bb174a589ebe941cb90d/images/50455686927060429a5d7-43967701/01.jpg",
+      "bytes": 250853,
+      "sha256": "bc5648ab1675bbdd1d96d50986c5ed7599ea705282e81fb7a0a638caf1187bd0",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "format": "JPEG",
+      "local_path": "discovery_samples/50455686927060429a5d7-43967701.jpg"
+    },
+    {
+      "listing_id": "6410040692ff700c24eb8-13209047",
+      "source_url": "https://huggingface.co/datasets/raimbekovm/bishkek-real-estate/resolve/1e2df194144ce70989a5bb174a589ebe941cb90d/images/6410040692ff700c24eb8-13209047/01.jpg",
+      "bytes": 189439,
+      "sha256": "1298aaada39c42b46a6585d1fa0bf5514b5b54e5453b90e02bf62683ac137d81",
+      "dimensions": [
+        675,
+        900
+      ],
+      "format": "JPEG",
+      "local_path": "discovery_samples/6410040692ff700c24eb8-13209047.jpg"
+    }
+  ],
+  "alternative_sources": [
+    {
+      "name": "Astana real estate, raimbekovm",
+      "url": "https://huggingface.co/datasets/raimbekovm/astana-real-estate",
+      "finding": "Author card explicitly says no photos included yet."
+    },
+    {
+      "name": "Houses Dataset535",
+      "url": "https://github.com/emanhamed/Houses-dataset",
+      "paper": "https://arxiv.org/abs/1609.08399",
+      "finding": "535California houses,4photos/property; GitHub license API null; README requests citation but no explicit reusable photo license. Not apartments/Kazakhstan."
+    },
+    {
+      "name": "House Prices and Images SoCal",
+      "url": "https://www.kaggle.com/datasets/ted8080/house-prices-and-images-socal",
+      "finding": "Kaggle public metadata386768418bytes; licenseName Unknown. Exterior houses/California, weaker fit."
+    }
+  ],
+  "not_claimed": [
+    "Current Bishkek market accuracy",
+    "Photographer copyright ownership",
+    "Improvement from image features before new controlled experiment",
+    "Astana image-price generalization"
+  ],
+  "personal_metadata_saved": false,
+  "sample_visual_review": {
+    "status": "PASS_FOR_REAL_PROPERTY_PHOTOS_ONLY",
+    "sample_count": 3,
+    "observations": [
+      "First sample is apartment courtyard/exterior, second is bedroom interior, third is apartment-building exterior.",
+      "All3 carry source house.kg watermarks.",
+      "First-photo selection does not guarantee an interior or a renovation photograph.",
+      "No room-type labels verified; do not claim trained recognition of renovation quality.",
+      "Exterior examples may include cars/plates; discovery samples are local inspection material, not curated public app assets."
+    ]
+  }
+}

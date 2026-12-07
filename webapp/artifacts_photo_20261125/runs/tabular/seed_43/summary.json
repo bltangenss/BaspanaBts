@@ -1,0 +1,12 @@
+{
+  "family": "tabular",
+  "seed": 43,
+  "best_epoch": 56,
+  "epochs_executed": 91,
+  "validation_loss": 0.20142802596092224,
+  "seconds": 3.290698299999349,
+  "trainable_parameters": 1249,
+  "protocol_sha256": "ef6c3e2f0b811ada432ad05cfb316d12ef45f3f48d475d77c5b9fd7385439a04",
+  "checkpoint_sha256": "fb860553c547edb075f3f02ce436e9b1d96524413ec1313c107184f083a8497d",
+  "history_sha256": "0fa9c981a7834256d3a1ba224598d127f53a3e1ba0e31e18979d10ebf4f4fe4f"
+}

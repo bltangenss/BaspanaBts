@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "fx": {
+    "base": "USD",
+    "quote": "KZT",
+    "kzt_per_usd": 458.28,
+    "date": "2026-11-25",
+    "source": "https://nationalbank.kz/ru/exchangerates/ezhednevnye-oficialnye-rynochnye-kursy-valyut/",
+    "mode": "fixed dated display conversion; not automatic updates"
+  },
+  "build": {
+    "status": "PASS",
+    "modules": 1753,
+    "seconds": 4.82,
+    "js": "index-BVklly56.js",
+    "css": "index-BNacyaII.css"
+  },
+  "api": {
+    "initial_full_run": {
+      "passed": 60,
+      "failed": 1,
+      "seconds": 11.827,
+      "reason": "Report external link violated existing passive-report contract; replaced with plain source text."
+    },
+    "final_affected_run": {
+      "command": "python -X utf8 -m unittest discover -s tests -p test_api.py -v",
+      "passed": 20,
+      "failed": 0,
+      "seconds": 6.189
+    }
+  },
+  "live": {
+    "health": {
+      "status": "ready",
+      "model": "astana-ft-d26f1542605195dd"
+    },
+    "session": 13591,
+    "pid": 1340,
+    "cua": "Kazakh comparison visible:91117USD/107127USD; dated rate, price-per-area and interval converted; screenshot visually reviewed",
+    "report_http": "PASS"
+  },
+  "preservation": {
+    "history_rows": 6,
+    "same_row_hash": true,
+    "protected_files_identical": 6
+  },
+  "limits": [
+    "Fixed dated display conversion; no automatic FX refresh",
+    "Original JSON, model weights, RAG source quotations and prior coursework/release archives remain in original units",
+    "No fresh mobile or full browser regression this display-only change"
+  ]
+}

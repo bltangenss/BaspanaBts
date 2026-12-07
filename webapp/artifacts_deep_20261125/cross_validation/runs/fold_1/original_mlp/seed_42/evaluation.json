@@ -1,0 +1,59 @@
+{
+  "family": "original_mlp",
+  "seed": 42,
+  "outer_fold": 1,
+  "protocol_hash": "0a8ad54c4efb5f1e7eb57257d3bb90b6fb396dca86740b97f4c81abbd697e1f1",
+  "fold_protocol_hash": "3f5527978a8aaf920fa149bcacd0fac876bf9a2ee8da64a94af962062f1b9dac",
+  "metrics": {
+    "mae_kzt": 7302505.399367624,
+    "rmse_kzt": 12362291.772317946,
+    "r2": 0.7823576155610725
+  },
+  "outer_rows": 893,
+  "training": {
+    "family": "original_mlp",
+    "seed": 42,
+    "protocol_hash": "3f5527978a8aaf920fa149bcacd0fac876bf9a2ee8da64a94af962062f1b9dac",
+    "model_config": {
+      "kind": "original_mlp"
+    },
+    "training_config": {
+      "batch_size": 128,
+      "max_epochs": 300,
+      "patience": 25,
+      "min_delta": 1e-06,
+      "optimizer": "Adam",
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "decay_parameter_groups": "all parameters including biases, normalization and embeddings",
+      "scheduler": null,
+      "gradient_clipping": null,
+      "loss": "MSE train-standardized log1p KZT"
+    },
+    "parameter_count": 13441,
+    "best_epoch": 50,
+    "epochs_executed": 75,
+    "early_stopped": true,
+    "best_validation_mse_standardized_log": 0.17247378826141357,
+    "restored_validation_mse_standardized_log": 0.17247378826141357,
+    "train_mse_at_best_epoch": 0.10009753704071045,
+    "elapsed_seconds": 5.2627684000035515,
+    "test_evaluated": false,
+    "best_checkpoint_sha256": "6dfd53e062f57b3c7211e26c9ed616cd6bbc3df66c1a8a573116838ea584da5f",
+    "history_sha256": "d3479cadbeb84cfffdd42e67252203a0243a0ed3d13b181e966ef6be669cdf4a"
+  },
+  "checkpoint_sha256": "6dfd53e062f57b3c7211e26c9ed616cd6bbc3df66c1a8a573116838ea584da5f",
+  "preprocessor_sha256": "f8f8d6abbee10d0ce7b5286871d7c971a07454db53ae3c07f204b0060d721b20",
+  "unseen_outer_category_counts": {
+    "district": 0,
+    "building_type": 0,
+    "apartment_condition": 0
+  },
+  "predictions_sha256": "e45e3acc1c1b878fd606fef165bfc78c86cc4748d4ad590f7a5e82023378fc1b",
+  "outer_results_used_for_selection": false
+}

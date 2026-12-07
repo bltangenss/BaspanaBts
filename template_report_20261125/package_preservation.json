@@ -1,0 +1,13 @@
+{
+  "status": "PRESERVE_ONLY_PARTS_IDENTICAL",
+  "changed_parts": [
+    "docProps/core.xml",
+    "word/document.xml",
+    "word/_rels/document.xml.rels",
+    "[Content_Types].xml"
+  ],
+  "refreshed_toc_links": 41,
+  "heading_bookmarks": 41,
+  "source_sha256": "3ac8d86ea6f362115eb1344ee22720468db95a526b3a4d96b55185bd434ab01f",
+  "output_sha256": "75365b2e52995ef64e6fab98d35ad75151e93a7a69656a43fe9f3327c7d370fa"
+}

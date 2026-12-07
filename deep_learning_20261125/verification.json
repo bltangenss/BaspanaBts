@@ -1,0 +1,214 @@
+{
+  "status": "PASS",
+  "updated_at_utc": "2026-11-24T20:40:21.201637+00:00",
+  "scope": "Completed source, scientific experiments, deployed local application, notebook and documents; immutable pre-packaging verification snapshot",
+  "main_protocol_hash": "228745ff1218cc93ce464ce12393acd6950bceef5678589b8c7b7f60a7591685",
+  "cv_protocol_hash": "0a8ad54c4efb5f1e7eb57257d3bb90b6fb396dca86740b97f4c81abbd697e1f1",
+  "checks": {
+    "ml_unit_suite": {
+      "status": "PASS",
+      "command": "python -X utf8 -m unittest discover -s ml/tests -p \"test_*.py\" -v",
+      "cwd": "webapp",
+      "tests": 46,
+      "seconds": 4.361,
+      "log_sha256": "c1647f17bd965e923be3c24ff21241d8a809c4cbe0b36b5f83d65af61f9ed741"
+    },
+    "frontend_build": {
+      "command": "npm run build",
+      "status": "PASS",
+      "exit_code": 0,
+      "javascript": "index-CwW76w1l.js",
+      "css": "index-BZIyGC8N.css",
+      "cwd": "webapp/frontend"
+    },
+    "main_training": {
+      "status": "PASS",
+      "command": "python -X utf8 -m ml.deep_train train --resume",
+      "runs": 30,
+      "protocol_hash": "228745ff1218cc93ce464ce12393acd6950bceef5678589b8c7b7f60a7591685",
+      "selection_frozen_before_test": true
+    },
+    "main_finalization": {
+      "status": "PASS",
+      "command": "python -X utf8 -m ml.finalize_deep",
+      "model_id": "astana-ft-d26f1542605195dd",
+      "results_sha256": "7ed768d05de76a76c3dcc4bf848c879f195cea77a291e7b32406b3831834e955"
+    },
+    "independent_main_audit": {
+      "status": "PASS",
+      "command": "python -B -X utf8 audit_deep_results.py",
+      "checks": 643,
+      "report": "independent_audit.json"
+    },
+    "example_architecture": {
+      "status": "PASS",
+      "command": "python -X utf8 make_example.py",
+      "parameter_count": 26753,
+      "price_kzt": 43010448.11202123,
+      "database_used": false
+    },
+    "descriptive_error_diagnostics": {
+      "status": "PASS",
+      "command": "python -X utf8 post_selection_diagnostics.py",
+      "report": "error_diagnostics.json",
+      "used_for_selection": false
+    },
+    "scientific_figure_visual_review": {
+      "status": "PASS",
+      "reviewer": "root",
+      "figures": [
+        "deep_architecture.png",
+        "learning_curve.png",
+        "model_comparison.png",
+        "seed_comparison.png",
+        "prediction_scatter.png",
+        "dale_area_m2.png",
+        "dale_year_of_construction.png",
+        "dale_stability.png",
+        "attention_example.png"
+      ],
+      "scope": "All nine source figures reviewed; final Word scaling checked through all-page document review"
+    },
+    "active_main_runtime": {
+      "status": "PASS",
+      "model_id": "astana-ft-d26f1542605195dd",
+      "catalog_rows": 3574,
+      "training_reference_rows": 2143,
+      "server_launched": true,
+      "cv_linked": true,
+      "session_id": 56584,
+      "process_id": 19100,
+      "url": "http://127.0.0.1:8765/"
+    },
+    "api_suite": {
+      "status": "PASS",
+      "command": "python -X utf8 -m unittest discover -s tests -p \"test_*.py\" -v",
+      "passed": 31,
+      "failed": 0,
+      "seconds": 8.612,
+      "exit_code": 0,
+      "log": "webapp/.cache/api-deep-20261125-012023.log",
+      "log_sha256": "b52b216f3dfd94ef2233174a96c16e86ebc6f77fec640b121471f3d2cb889361",
+      "evidence": "api_browser_verification.json"
+    },
+    "browser_suite": {
+      "status": "PASS",
+      "command": "node tests/browser.mjs",
+      "passed": 18,
+      "failed": 0,
+      "exit_code": 0,
+      "report": "webapp/.cache/browser-2026-11-24T20-26-17-314Z/report.json",
+      "report_sha256": "ae6db2bc7c48811ab19f0de48a3defee10ecb5faed76f1b017aad53b0722d93c",
+      "unexpected_console_errors": 0,
+      "page_errors": 0,
+      "model_version": "astana-ft-d26f1542605195dd",
+      "example_prediction": {
+        "features": {
+          "area_m2": 64.5,
+          "rooms": 2,
+          "current_floor": 6,
+          "total_floors": 10,
+          "year_of_construction": 2021,
+          "district": "Астана, Нура р-н",
+          "building_type": "монолитный",
+          "apartment_condition": "Не указано"
+        },
+        "prediction": {
+          "price_kzt": 43010448.11202123,
+          "interval80_low_kzt": 30814962.936250255,
+          "interval80_high_kzt": 55205933.287792206,
+          "nominal_coverage": 0.8,
+          "empirical_coverage": 0.8547486033519553
+        },
+        "model_version": "astana-ft-d26f1542605195dd"
+      },
+      "evidence": "api_browser_verification.json"
+    },
+    "supplemental_cv": {
+      "status": "PASS",
+      "command": "python -B -X utf8 -m ml.deep_cv --train",
+      "neural_runs": 27,
+      "hgb_runs": 3,
+      "used_for_deployment_selection": false,
+      "results_sha256": "77b3655372f54b6ae7215701e7d8dbc377c025b90e49981ce315313674f1954f"
+    },
+    "independent_cv_audit": {
+      "status": "PASS",
+      "command": "python -B -X utf8 audit_cv_results.py",
+      "checks": 819,
+      "report": "independent_cv_audit.json"
+    },
+    "strict_notebook": {
+      "status": "PASS",
+      "command": "python -X utf8 execute_notebook.py --require-results",
+      "code_cells": 16,
+      "seconds": 7.613489199997275,
+      "report": "notebook_execution.json",
+      "executed_notebook_sha256": "0c4108ed4c1d1c780b18e7e8d986d46efce4757d224bf375186a1f7432480eca"
+    },
+    "local_preservation": {
+      "status": "PASS",
+      "history_rows": 6,
+      "saved_rows": 2,
+      "history_unchanged": true,
+      "old_revised_docx_and_release_unchanged": true,
+      "report": "local_preservation.json"
+    },
+    "secrets_scan": {
+      "status": "PASS",
+      "command": "python scripts/check_secrets.py --no-report",
+      "cwd": "repository root",
+      "checked_files": 1377,
+      "findings": 0,
+      "scope": "git-candidates; common high-confidence patterns, not comprehensive security audit"
+    },
+    "live_browser_cua": {
+      "status": "PASS",
+      "final_build_reloaded": true,
+      "observed": [
+        "model ID and 26753 parameters",
+        "best epoch 135/170",
+        "architecture card",
+        "six five-seed summaries",
+        "four CV summaries",
+        "four price-band coverage rows",
+        "uniform decimal formatting"
+      ],
+      "personal_history_mutations": false,
+      "full_browser_regression": "separate 18-scenario suite above"
+    },
+    "documents": {
+      "status": "PASS",
+      "coursework_pages": 50,
+      "defense_pages": 7,
+      "all_pages_visually_reviewed": true,
+      "structural_checks": 49,
+      "build_evidence": "build_result.json",
+      "structural_evidence": "document_audit.json",
+      "docx_sha256": {
+        "deliverables/Курстық_жұмыс_Baspana_Deep_Learning_20261125.docx": "33019d20d25dee3b0709a7756caace8570c5f3dd7643caf48fe779926eeb2536",
+        "deliverables/Қорғау_Baspana_Deep_Learning_20261125.docx": "d4bf3cdbb06b8aea52d78fea7042a7830dca4b88eaa9301f1b9a0ad3c444af09"
+      },
+      "pdf_sha256": {
+        "deliverables/Курстық_жұмыс_Baspana_Deep_Learning_20261125.pdf": "717e39e4c07fac8cc50b328532aff18ac85604e7f698ba1adc3c16128b8b46fa",
+        "deliverables/Қорғау_Baspana_Deep_Learning_20261125.pdf": "508e0f288aaee6d45bd5a544fb498f88e8badcdb989c63effcd87469bba31de7"
+      }
+    }
+  },
+  "pending": [],
+  "not_tested": [
+    "fresh-machine dependency installation",
+    "future dates or other cities",
+    "external plagiarism or grade outcome",
+    "cloud/public/multiuser deployment"
+  ],
+  "release_validation": {
+    "status": "SEPARATE_POST_BUILD_EVIDENCE",
+    "reason": "Archive hash and extraction outcomes are recorded after ZIP creation to avoid self-referential hashes. This snapshot does not claim a completed archive smoke.",
+    "reports": [
+      "package_smoke.json",
+      "download_exports.json",
+      "release_verification.json"
+    ]
+  }
+}

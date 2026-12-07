@@ -1,0 +1,11 @@
+{
+  "metrics_identical": true,
+  "best_epoch_identical": true,
+  "epochs_executed_identical": true,
+  "artifact_hashes_identical": {
+    "model.pt": true,
+    "predictions.csv": true,
+    "dale.json": true,
+    "split_indices.json": true
+  }
+}

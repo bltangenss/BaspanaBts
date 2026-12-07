@@ -1,0 +1,4536 @@
+{
+  "audited_at_utc": "2026-11-24T20:18:43.144261+00:00",
+  "scope": "Independent saved CV model inference, grouping, metrics and aggregation; no fitting or retuning",
+  "checks": [
+    {
+      "name": "CV completion seal",
+      "status": "PASS"
+    },
+    {
+      "name": "Frozen parent link",
+      "status": "PASS"
+    },
+    {
+      "name": "Source data hash",
+      "status": "PASS"
+    },
+    {
+      "name": "Original split hash",
+      "status": "PASS"
+    },
+    {
+      "name": "Frozen code hash:deep_models.py",
+      "status": "PASS"
+    },
+    {
+      "name": "Frozen code hash:deep_train.py",
+      "status": "PASS"
+    },
+    {
+      "name": "Frozen code hash:predictor.py",
+      "status": "PASS"
+    },
+    {
+      "name": "Frozen code hash:deep_cv.py",
+      "status": "PASS"
+    },
+    {
+      "name": "Frozen code hash:deep_predictor.py",
+      "status": "PASS"
+    },
+    {
+      "name": "CV plan predates main final test evaluation",
+      "status": "PASS"
+    },
+    {
+      "name": "Original split vector lengths:train",
+      "status": "PASS"
+    },
+    {
+      "name": "Original split vector lengths:validation",
+      "status": "PASS"
+    },
+    {
+      "name": "Original split vector lengths:calibration",
+      "status": "PASS"
+    },
+    {
+      "name": "Original split vector lengths:test",
+      "status": "PASS"
+    },
+    {
+      "name": "Original indices and groups are disjoint across parts",
+      "status": "PASS"
+    },
+    {
+      "name": "All raw source identities match original split",
+      "status": "PASS"
+    },
+    {
+      "name": "Original3574 identities covered",
+      "status": "PASS"
+    },
+    {
+      "name": "CV pool2678 rows and2675 groups",
+      "status": "PASS"
+    },
+    {
+      "name": "Original calibration excluded from CV identities/groups",
+      "status": "PASS"
+    },
+    {
+      "name": "Original test excluded from CV identities/groups",
+      "status": "PASS"
+    },
+    {
+      "name": "Frozen pool order",
+      "status": "PASS"
+    },
+    {
+      "name": "Original holdout exclusion declaration",
+      "status": "PASS"
+    },
+    {
+      "name": "Declared dimensions and seeds",
+      "status": "PASS"
+    },
+    {
+      "name": "Deterministic fold assignment:0/inner_train",
+      "status": "PASS"
+    },
+    {
+      "name": "Fold identities/counts:0/inner_train",
+      "status": "PASS"
+    },
+    {
+      "name": "Deterministic fold assignment:0/inner_validation",
+      "status": "PASS"
+    },
+    {
+      "name": "Fold identities/counts:0/inner_validation",
+      "status": "PASS"
+    },
+    {
+      "name": "Deterministic fold assignment:0/outer_evaluation",
+      "status": "PASS"
+    },
+    {
+      "name": "Fold identities/counts:0/outer_evaluation",
+      "status": "PASS"
+    },
+    {
+      "name": "All fold partitions disjoint:0",
+      "status": "PASS"
+    },
+    {
+      "name": "Fold covers pool:0",
+      "status": "PASS"
+    },
+    {
+      "name": "Deterministic fold assignment:1/inner_train",
+      "status": "PASS"
+    },
+    {
+      "name": "Fold identities/counts:1/inner_train",
+      "status": "PASS"
+    },
+    {
+      "name": "Deterministic fold assignment:1/inner_validation",
+      "status": "PASS"
+    },
+    {
+      "name": "Fold identities/counts:1/inner_validation",
+      "status": "PASS"
+    },
+    {
+      "name": "Deterministic fold assignment:1/outer_evaluation",
+      "status": "PASS"
+    },
+    {
+      "name": "Fold identities/counts:1/outer_evaluation",
+      "status": "PASS"
+    },
+    {
+      "name": "All fold partitions disjoint:1",
+      "status": "PASS"
+    },
+    {
+      "name": "Fold covers pool:1",
+      "status": "PASS"
+    },
+    {
+      "name": "Deterministic fold assignment:2/inner_train",
+      "status": "PASS"
+    },
+    {
+      "name": "Fold identities/counts:2/inner_train",
+      "status": "PASS"
+    },
+    {
+      "name": "Deterministic fold assignment:2/inner_validation",
+      "status": "PASS"
+    },
+    {
+      "name": "Fold identities/counts:2/inner_validation",
+      "status": "PASS"
+    },
+    {
+      "name": "Deterministic fold assignment:2/outer_evaluation",
+      "status": "PASS"
+    },
+    {
+      "name": "Fold identities/counts:2/outer_evaluation",
+      "status": "PASS"
+    },
+    {
+      "name": "All fold partitions disjoint:2",
+      "status": "PASS"
+    },
+    {
+      "name": "Fold covers pool:2",
+      "status": "PASS"
+    },
+    {
+      "name": "Every pool row evaluated in exactly one outer fold",
+      "status": "PASS"
+    },
+    {
+      "name": "Exactly27 neural and3 HGB evaluations",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold0/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold0/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural checkpoint/history hashes:fold0/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural configuration and fold binding:fold0/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only checkpoint epoch selection:fold0/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural parameter count:fold0/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded inner validation loss:fold0/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold0/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold0/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold0/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold0/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold0/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold0/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold0/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold0/original_mlp/seed42:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7602156.1743972795,
+        "recomputed": 7602156.1743972795
+      }
+    },
+    {
+      "name": "Outer metrics:fold0/original_mlp/seed42:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 12797556.899469245,
+        "recomputed": 12797556.899469245
+      }
+    },
+    {
+      "name": "Outer metrics:fold0/original_mlp/seed42:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7909392251155705,
+        "recomputed": 0.7909392251155705
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold0/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold0/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold0/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold0/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold0/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold0/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural checkpoint/history hashes:fold0/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural configuration and fold binding:fold0/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only checkpoint epoch selection:fold0/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural parameter count:fold0/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded inner validation loss:fold0/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold0/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold0/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold0/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold0/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold0/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold0/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold0/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold0/original_mlp/seed43:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7580808.981748483,
+        "recomputed": 7580808.981748483
+      }
+    },
+    {
+      "name": "Outer metrics:fold0/original_mlp/seed43:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 12736872.482744701,
+        "recomputed": 12736872.482744701
+      }
+    },
+    {
+      "name": "Outer metrics:fold0/original_mlp/seed43:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7929172044808128,
+        "recomputed": 0.7929172044808128
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold0/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold0/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold0/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold0/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold0/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold0/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural checkpoint/history hashes:fold0/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural configuration and fold binding:fold0/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only checkpoint epoch selection:fold0/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural parameter count:fold0/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded inner validation loss:fold0/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold0/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold0/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold0/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold0/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold0/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold0/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold0/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold0/original_mlp/seed44:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7578248.5364544345,
+        "recomputed": 7578248.5364544345
+      }
+    },
+    {
+      "name": "Outer metrics:fold0/original_mlp/seed44:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 13312912.397365065,
+        "recomputed": 13312912.397365065
+      }
+    },
+    {
+      "name": "Outer metrics:fold0/original_mlp/seed44:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7737625141143538,
+        "recomputed": 0.7737625141143538
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold0/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold0/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold0/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold0/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold0/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold0/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural checkpoint/history hashes:fold0/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural configuration and fold binding:fold0/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only checkpoint epoch selection:fold0/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural parameter count:fold0/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded inner validation loss:fold0/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold0/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold0/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold0/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold0/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold0/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold0/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold0/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold0/residual_mlp/seed42:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7468389.87270195,
+        "recomputed": 7468389.87270195
+      }
+    },
+    {
+      "name": "Outer metrics:fold0/residual_mlp/seed42:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 11987658.907461477,
+        "recomputed": 11987658.907461477
+      }
+    },
+    {
+      "name": "Outer metrics:fold0/residual_mlp/seed42:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.8165629017146423,
+        "recomputed": 0.8165629017146423
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold0/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold0/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold0/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold0/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold0/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold0/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural checkpoint/history hashes:fold0/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural configuration and fold binding:fold0/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only checkpoint epoch selection:fold0/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural parameter count:fold0/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded inner validation loss:fold0/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold0/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold0/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold0/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold0/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold0/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold0/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold0/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold0/residual_mlp/seed43:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7662816.286502424,
+        "recomputed": 7662816.286502424
+      }
+    },
+    {
+      "name": "Outer metrics:fold0/residual_mlp/seed43:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 12616806.35201302,
+        "recomputed": 12616806.35201302
+      }
+    },
+    {
+      "name": "Outer metrics:fold0/residual_mlp/seed43:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7968029997691308,
+        "recomputed": 0.7968029997691308
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold0/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold0/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold0/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold0/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold0/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold0/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural checkpoint/history hashes:fold0/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural configuration and fold binding:fold0/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only checkpoint epoch selection:fold0/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural parameter count:fold0/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded inner validation loss:fold0/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold0/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold0/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold0/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold0/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold0/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold0/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold0/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold0/residual_mlp/seed44:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7540115.612979242,
+        "recomputed": 7540115.612979241
+      }
+    },
+    {
+      "name": "Outer metrics:fold0/residual_mlp/seed44:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 12592237.986420393,
+        "recomputed": 12592237.986420393
+      }
+    },
+    {
+      "name": "Outer metrics:fold0/residual_mlp/seed44:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7975935893120237,
+        "recomputed": 0.7975935893120237
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold0/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold0/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold0/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold0/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold0/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold0/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural checkpoint/history hashes:fold0/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural configuration and fold binding:fold0/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only checkpoint epoch selection:fold0/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural parameter count:fold0/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded inner validation loss:fold0/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold0/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold0/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold0/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold0/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold0/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold0/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold0/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold0/transformer3_cls/seed42:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7535836.502087412,
+        "recomputed": 7535836.502087412
+      }
+    },
+    {
+      "name": "Outer metrics:fold0/transformer3_cls/seed42:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 12924692.997228373,
+        "recomputed": 12924692.997228373
+      }
+    },
+    {
+      "name": "Outer metrics:fold0/transformer3_cls/seed42:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7867648041018956,
+        "recomputed": 0.7867648041018956
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold0/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold0/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold0/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold0/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold0/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold0/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural checkpoint/history hashes:fold0/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural configuration and fold binding:fold0/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only checkpoint epoch selection:fold0/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural parameter count:fold0/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded inner validation loss:fold0/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold0/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold0/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold0/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold0/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold0/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold0/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold0/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold0/transformer3_cls/seed43:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7553010.015563589,
+        "recomputed": 7553010.015563589
+      }
+    },
+    {
+      "name": "Outer metrics:fold0/transformer3_cls/seed43:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 13307480.505640743,
+        "recomputed": 13307480.505640743
+      }
+    },
+    {
+      "name": "Outer metrics:fold0/transformer3_cls/seed43:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7739470938344377,
+        "recomputed": 0.7739470938344377
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold0/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold0/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold0/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold0/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold0/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold0/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural checkpoint/history hashes:fold0/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural configuration and fold binding:fold0/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only checkpoint epoch selection:fold0/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural parameter count:fold0/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded inner validation loss:fold0/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold0/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold0/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold0/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold0/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold0/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold0/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold0/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold0/transformer3_cls/seed44:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7562635.187657205,
+        "recomputed": 7562635.187657205
+      }
+    },
+    {
+      "name": "Outer metrics:fold0/transformer3_cls/seed44:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 12643308.945477549,
+        "recomputed": 12643308.945477549
+      }
+    },
+    {
+      "name": "Outer metrics:fold0/transformer3_cls/seed44:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7959484406346322,
+        "recomputed": 0.7959484406346322
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold0/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold0/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold0/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold0/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold0/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold0/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Trusted local HGB hash:fold0/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "HGB configuration:fold0/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Actual HGB estimator parameters:fold0/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold0/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold0/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold0/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold0/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold0/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold0/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold0/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold0/hgb/seed42:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7662423.682553853,
+        "recomputed": 7662423.682553853
+      }
+    },
+    {
+      "name": "Outer metrics:fold0/hgb/seed42:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 12501605.562955983,
+        "recomputed": 12501605.562955983
+      }
+    },
+    {
+      "name": "Outer metrics:fold0/hgb/seed42:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.8004967374462464,
+        "recomputed": 0.8004967374462464
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold0/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold0/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold0/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold0/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold1/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold1/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural checkpoint/history hashes:fold1/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural configuration and fold binding:fold1/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only checkpoint epoch selection:fold1/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural parameter count:fold1/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded inner validation loss:fold1/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold1/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold1/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold1/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold1/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold1/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold1/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold1/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold1/original_mlp/seed42:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7302505.399367624,
+        "recomputed": 7302505.399367624
+      }
+    },
+    {
+      "name": "Outer metrics:fold1/original_mlp/seed42:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 12362291.772317946,
+        "recomputed": 12362291.772317946
+      }
+    },
+    {
+      "name": "Outer metrics:fold1/original_mlp/seed42:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7823576155610725,
+        "recomputed": 0.7823576155610725
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold1/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold1/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold1/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold1/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold1/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold1/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural checkpoint/history hashes:fold1/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural configuration and fold binding:fold1/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only checkpoint epoch selection:fold1/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural parameter count:fold1/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded inner validation loss:fold1/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold1/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold1/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold1/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold1/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold1/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold1/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold1/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold1/original_mlp/seed43:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7297992.197758887,
+        "recomputed": 7297992.197758888
+      }
+    },
+    {
+      "name": "Outer metrics:fold1/original_mlp/seed43:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 12571562.000810744,
+        "recomputed": 12571562.000810744
+      }
+    },
+    {
+      "name": "Outer metrics:fold1/original_mlp/seed43:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7749266995449089,
+        "recomputed": 0.7749266995449089
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold1/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold1/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold1/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold1/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold1/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold1/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural checkpoint/history hashes:fold1/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural configuration and fold binding:fold1/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only checkpoint epoch selection:fold1/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural parameter count:fold1/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded inner validation loss:fold1/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold1/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold1/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold1/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold1/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold1/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold1/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold1/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold1/original_mlp/seed44:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7305327.313559532,
+        "recomputed": 7305327.313559532
+      }
+    },
+    {
+      "name": "Outer metrics:fold1/original_mlp/seed44:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 12650479.214794299,
+        "recomputed": 12650479.214794299
+      }
+    },
+    {
+      "name": "Outer metrics:fold1/original_mlp/seed44:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7720920624100458,
+        "recomputed": 0.7720920624100458
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold1/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold1/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold1/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold1/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold1/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold1/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural checkpoint/history hashes:fold1/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural configuration and fold binding:fold1/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only checkpoint epoch selection:fold1/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural parameter count:fold1/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded inner validation loss:fold1/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold1/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold1/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold1/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold1/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold1/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold1/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold1/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold1/residual_mlp/seed42:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7413847.882815015,
+        "recomputed": 7413847.882815015
+      }
+    },
+    {
+      "name": "Outer metrics:fold1/residual_mlp/seed42:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 12918411.019832483,
+        "recomputed": 12918411.019832483
+      }
+    },
+    {
+      "name": "Outer metrics:fold1/residual_mlp/seed42:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7623358410625468,
+        "recomputed": 0.7623358410625468
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold1/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold1/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold1/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold1/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold1/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold1/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural checkpoint/history hashes:fold1/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural configuration and fold binding:fold1/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only checkpoint epoch selection:fold1/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural parameter count:fold1/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded inner validation loss:fold1/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold1/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold1/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold1/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold1/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold1/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold1/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold1/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold1/residual_mlp/seed43:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7225923.519009244,
+        "recomputed": 7225923.519009244
+      }
+    },
+    {
+      "name": "Outer metrics:fold1/residual_mlp/seed43:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 12368849.290764883,
+        "recomputed": 12368849.290764883
+      }
+    },
+    {
+      "name": "Outer metrics:fold1/residual_mlp/seed43:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7821266596022288,
+        "recomputed": 0.7821266596022288
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold1/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold1/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold1/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold1/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold1/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold1/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural checkpoint/history hashes:fold1/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural configuration and fold binding:fold1/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only checkpoint epoch selection:fold1/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural parameter count:fold1/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded inner validation loss:fold1/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold1/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold1/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold1/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold1/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold1/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold1/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold1/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold1/residual_mlp/seed44:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7121462.693721295,
+        "recomputed": 7121462.693721295
+      }
+    },
+    {
+      "name": "Outer metrics:fold1/residual_mlp/seed44:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 12672636.891349712,
+        "recomputed": 12672636.891349712
+      }
+    },
+    {
+      "name": "Outer metrics:fold1/residual_mlp/seed44:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.771292988665722,
+        "recomputed": 0.771292988665722
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold1/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold1/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold1/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold1/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold1/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold1/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural checkpoint/history hashes:fold1/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural configuration and fold binding:fold1/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only checkpoint epoch selection:fold1/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural parameter count:fold1/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded inner validation loss:fold1/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold1/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold1/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold1/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold1/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold1/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold1/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold1/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold1/transformer3_cls/seed42:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7287630.298798147,
+        "recomputed": 7287630.298798147
+      }
+    },
+    {
+      "name": "Outer metrics:fold1/transformer3_cls/seed42:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 13874340.080706697,
+        "recomputed": 13874340.080706697
+      }
+    },
+    {
+      "name": "Outer metrics:fold1/transformer3_cls/seed42:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7258614146922301,
+        "recomputed": 0.7258614146922301
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold1/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold1/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold1/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold1/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold1/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold1/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural checkpoint/history hashes:fold1/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural configuration and fold binding:fold1/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only checkpoint epoch selection:fold1/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural parameter count:fold1/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded inner validation loss:fold1/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold1/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold1/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold1/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold1/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold1/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold1/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold1/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold1/transformer3_cls/seed43:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7123881.582843028,
+        "recomputed": 7123881.582843028
+      }
+    },
+    {
+      "name": "Outer metrics:fold1/transformer3_cls/seed43:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 12684080.784155603,
+        "recomputed": 12684080.784155603
+      }
+    },
+    {
+      "name": "Outer metrics:fold1/transformer3_cls/seed43:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7708797391887261,
+        "recomputed": 0.7708797391887261
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold1/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold1/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold1/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold1/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold1/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold1/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural checkpoint/history hashes:fold1/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural configuration and fold binding:fold1/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only checkpoint epoch selection:fold1/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural parameter count:fold1/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded inner validation loss:fold1/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold1/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold1/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold1/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold1/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold1/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold1/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold1/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold1/transformer3_cls/seed44:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7058082.779269149,
+        "recomputed": 7058082.779269149
+      }
+    },
+    {
+      "name": "Outer metrics:fold1/transformer3_cls/seed44:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 12050822.307660853,
+        "recomputed": 12050822.307660853
+      }
+    },
+    {
+      "name": "Outer metrics:fold1/transformer3_cls/seed44:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.79318651082391,
+        "recomputed": 0.79318651082391
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold1/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold1/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold1/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold1/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold1/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold1/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Trusted local HGB hash:fold1/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "HGB configuration:fold1/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Actual HGB estimator parameters:fold1/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold1/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold1/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold1/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold1/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold1/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold1/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold1/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold1/hgb/seed42:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7125740.65336246,
+        "recomputed": 7125740.65336246
+      }
+    },
+    {
+      "name": "Outer metrics:fold1/hgb/seed42:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 12028538.22820834,
+        "recomputed": 12028538.22820834
+      }
+    },
+    {
+      "name": "Outer metrics:fold1/hgb/seed42:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7939506723074234,
+        "recomputed": 0.7939506723074234
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold1/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold1/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold1/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold1/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold2/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold2/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural checkpoint/history hashes:fold2/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural configuration and fold binding:fold2/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only checkpoint epoch selection:fold2/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural parameter count:fold2/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded inner validation loss:fold2/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold2/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold2/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold2/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold2/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold2/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold2/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold2/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold2/original_mlp/seed42:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 9143601.10034446,
+        "recomputed": 9143601.10034446
+      }
+    },
+    {
+      "name": "Outer metrics:fold2/original_mlp/seed42:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 24768721.478335142,
+        "recomputed": 24768721.478335142
+      }
+    },
+    {
+      "name": "Outer metrics:fold2/original_mlp/seed42:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.41122370589743373,
+        "recomputed": 0.41122370589743373
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold2/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold2/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold2/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold2/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold2/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold2/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural checkpoint/history hashes:fold2/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural configuration and fold binding:fold2/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only checkpoint epoch selection:fold2/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural parameter count:fold2/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded inner validation loss:fold2/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold2/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold2/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold2/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold2/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold2/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold2/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold2/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold2/original_mlp/seed43:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 9173421.292001193,
+        "recomputed": 9173421.292001195
+      }
+    },
+    {
+      "name": "Outer metrics:fold2/original_mlp/seed43:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 27376384.55413225,
+        "recomputed": 27376384.55413225
+      }
+    },
+    {
+      "name": "Outer metrics:fold2/original_mlp/seed43:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.28072440986881786,
+        "recomputed": 0.28072440986881786
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold2/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold2/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold2/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold2/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold2/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold2/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural checkpoint/history hashes:fold2/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural configuration and fold binding:fold2/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only checkpoint epoch selection:fold2/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural parameter count:fold2/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded inner validation loss:fold2/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold2/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold2/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold2/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold2/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold2/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold2/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold2/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold2/original_mlp/seed44:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 9078385.79031771,
+        "recomputed": 9078385.79031771
+      }
+    },
+    {
+      "name": "Outer metrics:fold2/original_mlp/seed44:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 27395632.812729184,
+        "recomputed": 27395632.812729184
+      }
+    },
+    {
+      "name": "Outer metrics:fold2/original_mlp/seed44:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.2797126130294876,
+        "recomputed": 0.2797126130294876
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold2/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold2/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold2/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold2/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold2/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold2/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural checkpoint/history hashes:fold2/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural configuration and fold binding:fold2/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only checkpoint epoch selection:fold2/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural parameter count:fold2/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded inner validation loss:fold2/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold2/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold2/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold2/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold2/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold2/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold2/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold2/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold2/residual_mlp/seed42:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 8481761.168306246,
+        "recomputed": 8481761.168306246
+      }
+    },
+    {
+      "name": "Outer metrics:fold2/residual_mlp/seed42:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 16793524.559267495,
+        "recomputed": 16793524.559267495
+      }
+    },
+    {
+      "name": "Outer metrics:fold2/residual_mlp/seed42:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7293382758583751,
+        "recomputed": 0.7293382758583751
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold2/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold2/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold2/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold2/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold2/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold2/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural checkpoint/history hashes:fold2/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural configuration and fold binding:fold2/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only checkpoint epoch selection:fold2/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural parameter count:fold2/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded inner validation loss:fold2/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold2/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold2/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold2/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold2/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold2/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold2/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold2/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold2/residual_mlp/seed43:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 8540216.354998266,
+        "recomputed": 8540216.354998266
+      }
+    },
+    {
+      "name": "Outer metrics:fold2/residual_mlp/seed43:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 16901575.811169274,
+        "recomputed": 16901575.811169274
+      }
+    },
+    {
+      "name": "Outer metrics:fold2/residual_mlp/seed43:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7258441407495905,
+        "recomputed": 0.7258441407495905
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold2/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold2/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold2/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold2/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold2/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold2/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural checkpoint/history hashes:fold2/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural configuration and fold binding:fold2/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only checkpoint epoch selection:fold2/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural parameter count:fold2/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded inner validation loss:fold2/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold2/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold2/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold2/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold2/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold2/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold2/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold2/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold2/residual_mlp/seed44:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 8435900.848268546,
+        "recomputed": 8435900.848268546
+      }
+    },
+    {
+      "name": "Outer metrics:fold2/residual_mlp/seed44:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 16529582.391096842,
+        "recomputed": 16529582.391096842
+      }
+    },
+    {
+      "name": "Outer metrics:fold2/residual_mlp/seed44:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7377793439464603,
+        "recomputed": 0.7377793439464603
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold2/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold2/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold2/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold2/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold2/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold2/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural checkpoint/history hashes:fold2/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural configuration and fold binding:fold2/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only checkpoint epoch selection:fold2/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural parameter count:fold2/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded inner validation loss:fold2/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold2/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold2/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold2/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold2/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold2/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold2/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold2/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold2/transformer3_cls/seed42:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 8437627.15365538,
+        "recomputed": 8437627.15365538
+      }
+    },
+    {
+      "name": "Outer metrics:fold2/transformer3_cls/seed42:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 17614549.706181835,
+        "recomputed": 17614549.706181835
+      }
+    },
+    {
+      "name": "Outer metrics:fold2/transformer3_cls/seed42:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7022263753179598,
+        "recomputed": 0.7022263753179598
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold2/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold2/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold2/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold2/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold2/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold2/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural checkpoint/history hashes:fold2/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural configuration and fold binding:fold2/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only checkpoint epoch selection:fold2/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural parameter count:fold2/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded inner validation loss:fold2/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold2/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold2/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold2/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold2/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold2/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold2/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold2/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold2/transformer3_cls/seed43:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 8436769.34963952,
+        "recomputed": 8436769.34963952
+      }
+    },
+    {
+      "name": "Outer metrics:fold2/transformer3_cls/seed43:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 17376632.639566626,
+        "recomputed": 17376632.639566626
+      }
+    },
+    {
+      "name": "Outer metrics:fold2/transformer3_cls/seed43:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7102160178829917,
+        "recomputed": 0.7102160178829917
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold2/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold2/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold2/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold2/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold2/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold2/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural checkpoint/history hashes:fold2/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural configuration and fold binding:fold2/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only checkpoint epoch selection:fold2/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Neural parameter count:fold2/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Loaded inner validation loss:fold2/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold2/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold2/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold2/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold2/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold2/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold2/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold2/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold2/transformer3_cls/seed44:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 8368465.195418437,
+        "recomputed": 8368465.195418437
+      }
+    },
+    {
+      "name": "Outer metrics:fold2/transformer3_cls/seed44:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 17191047.040895604,
+        "recomputed": 17191047.040895604
+      }
+    },
+    {
+      "name": "Outer metrics:fold2/transformer3_cls/seed44:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7163728546239487,
+        "recomputed": 0.7163728546239487
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold2/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold2/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold2/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold2/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "Run summary identity:fold2/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer CSV hash:fold2/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Trusted local HGB hash:fold2/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "HGB configuration:fold2/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Actual HGB estimator parameters:fold2/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only vocabulary:fold2/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_mean:fold2/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only x_scale:fold2/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_mean:fold2/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Inner-only log_y_scale:fold2/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared inner preprocessing fingerprint:fold2/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite positive outer predictions:fold2/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Outer metrics:fold2/hgb/seed42:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 8765284.17889824,
+        "recomputed": 8765284.17889824
+      }
+    },
+    {
+      "name": "Outer metrics:fold2/hgb/seed42:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 17466860.466115836,
+        "recomputed": 17466860.466115836
+      }
+    },
+    {
+      "name": "Outer metrics:fold2/hgb/seed42:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7071988094031061,
+        "recomputed": 0.7071988094031061
+      }
+    },
+    {
+      "name": "CSV row order/IDs/groups:fold2/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV outer-fold labels:fold2/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:fold2/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:fold2/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "Aggregate independent units:original_mlp",
+      "status": "PASS"
+    },
+    {
+      "name": "Three-fold aggregation:original_mlp/mae_mean_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 8006938.531772179,
+        "recomputed": 8006938.531772179
+      }
+    },
+    {
+      "name": "Three-fold aggregation:original_mlp/mae_sd_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 984537.6151037861,
+        "recomputed": 984537.6151037869
+      }
+    },
+    {
+      "name": "Three-fold aggregation:original_mlp/rmse_mean_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 17330268.179188732,
+        "recomputed": 17330268.179188732
+      }
+    },
+    {
+      "name": "Three-fold aggregation:original_mlp/rmse_sd_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7955766.308980706,
+        "recomputed": 7955766.308980706
+      }
+    },
+    {
+      "name": "Three-fold aggregation:original_mlp/r2_mean",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.6287395611136115,
+        "recomputed": 0.6287395611136115
+      }
+    },
+    {
+      "name": "Three-fold aggregation:original_mlp/r2_sd",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.2640520991947942,
+        "recomputed": 0.2640520991947942
+      }
+    },
+    {
+      "name": "Within-fold seed average:original_mlp/fold0:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7587071.230866733,
+        "recomputed": 7587071.230866733
+      }
+    },
+    {
+      "name": "Within-fold seed average:original_mlp/fold0:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 12949113.926526338,
+        "recomputed": 12949113.926526338
+      }
+    },
+    {
+      "name": "Within-fold seed average:original_mlp/fold0:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7858729812369124,
+        "recomputed": 0.7858729812369124
+      }
+    },
+    {
+      "name": "Within-fold seed average:original_mlp/fold1:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7301941.636895347,
+        "recomputed": 7301941.636895348
+      }
+    },
+    {
+      "name": "Within-fold seed average:original_mlp/fold1:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 12528110.99597433,
+        "recomputed": 12528110.99597433
+      }
+    },
+    {
+      "name": "Within-fold seed average:original_mlp/fold1:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7764587925053424,
+        "recomputed": 0.7764587925053424
+      }
+    },
+    {
+      "name": "Within-fold seed average:original_mlp/fold2:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 9131802.727554454,
+        "recomputed": 9131802.727554455
+      }
+    },
+    {
+      "name": "Within-fold seed average:original_mlp/fold2:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 26513579.615065526,
+        "recomputed": 26513579.615065526
+      }
+    },
+    {
+      "name": "Within-fold seed average:original_mlp/fold2:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.32388690959857974,
+        "recomputed": 0.32388690959857974
+      }
+    },
+    {
+      "name": "Aggregate independent units:residual_mlp",
+      "status": "PASS"
+    },
+    {
+      "name": "Three-fold aggregation:residual_mlp/mae_mean_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7765603.804366914,
+        "recomputed": 7765603.804366914
+      }
+    },
+    {
+      "name": "Three-fold aggregation:residual_mlp/mae_sd_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 642021.3473469479,
+        "recomputed": 642021.3473469479
+      }
+    },
+    {
+      "name": "Three-fold aggregation:residual_mlp/rmse_mean_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 13931253.68993062,
+        "recomputed": 13931253.68993062
+      }
+    },
+    {
+      "name": "Three-fold aggregation:residual_mlp/rmse_sd_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 2437119.125407654,
+        "recomputed": 2437119.125407654
+      }
+    },
+    {
+      "name": "Three-fold aggregation:residual_mlp/r2_mean",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7688529711867468,
+        "recomputed": 0.7688529711867468
+      }
+    },
+    {
+      "name": "Three-fold aggregation:residual_mlp/r2_sd",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.03642981890951566,
+        "recomputed": 0.03642981890951566
+      }
+    },
+    {
+      "name": "Within-fold seed average:residual_mlp/fold0:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7557107.257394538,
+        "recomputed": 7557107.257394538
+      }
+    },
+    {
+      "name": "Within-fold seed average:residual_mlp/fold0:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 12398901.081964964,
+        "recomputed": 12398901.081964964
+      }
+    },
+    {
+      "name": "Within-fold seed average:residual_mlp/fold0:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.803653163598599,
+        "recomputed": 0.803653163598599
+      }
+    },
+    {
+      "name": "Within-fold seed average:residual_mlp/fold1:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7253744.698515184,
+        "recomputed": 7253744.698515184
+      }
+    },
+    {
+      "name": "Within-fold seed average:residual_mlp/fold1:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 12653299.067315692,
+        "recomputed": 12653299.067315692
+      }
+    },
+    {
+      "name": "Within-fold seed average:residual_mlp/fold1:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7719184964434992,
+        "recomputed": 0.7719184964434992
+      }
+    },
+    {
+      "name": "Within-fold seed average:residual_mlp/fold2:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 8485959.45719102,
+        "recomputed": 8485959.45719102
+      }
+    },
+    {
+      "name": "Within-fold seed average:residual_mlp/fold2:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 16741560.920511207,
+        "recomputed": 16741560.920511207
+      }
+    },
+    {
+      "name": "Within-fold seed average:residual_mlp/fold2:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.730987253518142,
+        "recomputed": 0.730987253518142
+      }
+    },
+    {
+      "name": "Aggregate independent units:transformer3_cls",
+      "status": "PASS"
+    },
+    {
+      "name": "Three-fold aggregation:transformer3_cls/mae_mean_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7707104.229436874,
+        "recomputed": 7707104.229436874
+      }
+    },
+    {
+      "name": "Three-fold aggregation:transformer3_cls/mae_sd_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 643336.9515515215,
+        "recomputed": 643336.9515515215
+      }
+    },
+    {
+      "name": "Three-fold aggregation:transformer3_cls/rmse_mean_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 14407439.44527932,
+        "recomputed": 14407439.44527932
+      }
+    },
+    {
+      "name": "Three-fold aggregation:transformer3_cls/rmse_sd_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 2586884.1267432524,
+        "recomputed": 2586884.1267432524
+      }
+    },
+    {
+      "name": "Three-fold aggregation:transformer3_cls/r2_mean",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7528225834556368,
+        "recomputed": 0.7528225834556368
+      }
+    },
+    {
+      "name": "Three-fold aggregation:transformer3_cls/r2_sd",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.03904504663687868,
+        "recomputed": 0.03904504663687868
+      }
+    },
+    {
+      "name": "Within-fold seed average:transformer3_cls/fold0:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7550493.901769402,
+        "recomputed": 7550493.901769402
+      }
+    },
+    {
+      "name": "Within-fold seed average:transformer3_cls/fold0:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 12958494.149448887,
+        "recomputed": 12958494.149448887
+      }
+    },
+    {
+      "name": "Within-fold seed average:transformer3_cls/fold0:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7855534461903219,
+        "recomputed": 0.7855534461903219
+      }
+    },
+    {
+      "name": "Within-fold seed average:transformer3_cls/fold1:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7156531.553636774,
+        "recomputed": 7156531.553636774
+      }
+    },
+    {
+      "name": "Within-fold seed average:transformer3_cls/fold1:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 12869747.724174386,
+        "recomputed": 12869747.724174386
+      }
+    },
+    {
+      "name": "Within-fold seed average:transformer3_cls/fold1:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7633092215682886,
+        "recomputed": 0.7633092215682886
+      }
+    },
+    {
+      "name": "Within-fold seed average:transformer3_cls/fold2:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 8414287.232904445,
+        "recomputed": 8414287.232904445
+      }
+    },
+    {
+      "name": "Within-fold seed average:transformer3_cls/fold2:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 17394076.46221469,
+        "recomputed": 17394076.46221469
+      }
+    },
+    {
+      "name": "Within-fold seed average:transformer3_cls/fold2:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7096050826083001,
+        "recomputed": 0.7096050826083001
+      }
+    },
+    {
+      "name": "Aggregate independent units:hgb",
+      "status": "PASS"
+    },
+    {
+      "name": "Three-fold aggregation:hgb/mae_mean_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7851149.504938185,
+        "recomputed": 7851149.504938185
+      }
+    },
+    {
+      "name": "Three-fold aggregation:hgb/mae_sd_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 835905.9875713026,
+        "recomputed": 835905.9875713026
+      }
+    },
+    {
+      "name": "Three-fold aggregation:hgb/rmse_mean_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 13999001.419093385,
+        "recomputed": 13999001.419093385
+      }
+    },
+    {
+      "name": "Three-fold aggregation:hgb/rmse_sd_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 3012554.2241282393,
+        "recomputed": 3012554.2241282393
+      }
+    },
+    {
+      "name": "Three-fold aggregation:hgb/r2_mean",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.767215406385592,
+        "recomputed": 0.767215406385592
+      }
+    },
+    {
+      "name": "Three-fold aggregation:hgb/r2_sd",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.05207885057505617,
+        "recomputed": 0.05207885057505617
+      }
+    },
+    {
+      "name": "Within-fold seed average:hgb/fold0:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7662423.682553853,
+        "recomputed": 7662423.682553853
+      }
+    },
+    {
+      "name": "Within-fold seed average:hgb/fold0:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 12501605.562955983,
+        "recomputed": 12501605.562955983
+      }
+    },
+    {
+      "name": "Within-fold seed average:hgb/fold0:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.8004967374462464,
+        "recomputed": 0.8004967374462464
+      }
+    },
+    {
+      "name": "Within-fold seed average:hgb/fold1:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7125740.65336246,
+        "recomputed": 7125740.65336246
+      }
+    },
+    {
+      "name": "Within-fold seed average:hgb/fold1:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 12028538.22820834,
+        "recomputed": 12028538.22820834
+      }
+    },
+    {
+      "name": "Within-fold seed average:hgb/fold1:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7939506723074234,
+        "recomputed": 0.7939506723074234
+      }
+    },
+    {
+      "name": "Within-fold seed average:hgb/fold2:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 8765284.17889824,
+        "recomputed": 8765284.17889824
+      }
+    },
+    {
+      "name": "Within-fold seed average:hgb/fold2:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 17466860.466115836,
+        "recomputed": 17466860.466115836
+      }
+    },
+    {
+      "name": "Within-fold seed average:hgb/fold2:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7071988094031061,
+        "recomputed": 0.7071988094031061
+      }
+    },
+    {
+      "name": "Ten OOF prediction sets",
+      "status": "PASS"
+    },
+    {
+      "name": "OOF exact-once coverage:original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "OOF file hash and row count:original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV row order/IDs/groups:OOF/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:OOF/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:OOF/original_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "OOF metrics:original_mlp/seed42:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 8015666.529827976,
+        "recomputed": 8015666.529827976
+      }
+    },
+    {
+      "name": "OOF metrics:original_mlp/seed42:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 17604481.797952875,
+        "recomputed": 17604481.797952875
+      }
+    },
+    {
+      "name": "OOF metrics:original_mlp/seed42:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.6326820623038643,
+        "recomputed": 0.6326820623038643
+      }
+    },
+    {
+      "name": "OOF exact-once coverage:original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "OOF file hash and row count:original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV row order/IDs/groups:OOF/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:OOF/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:OOF/original_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "OOF metrics:original_mlp/seed43:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 8016975.819927238,
+        "recomputed": 8016975.81992724
+      }
+    },
+    {
+      "name": "OOF metrics:original_mlp/seed43:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 18879427.92026496,
+        "recomputed": 18879427.92026496
+      }
+    },
+    {
+      "name": "OOF metrics:original_mlp/seed43:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.5775519533858888,
+        "recomputed": 0.5775519533858888
+      }
+    },
+    {
+      "name": "OOF exact-once coverage:original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "OOF file hash and row count:original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV row order/IDs/groups:OOF/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:OOF/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:OOF/original_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "OOF metrics:original_mlp/seed44:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7986913.128837144,
+        "recomputed": 7986913.128837144
+      }
+    },
+    {
+      "name": "OOF metrics:original_mlp/seed44:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 19038158.0872267,
+        "recomputed": 19038158.0872267
+      }
+    },
+    {
+      "name": "OOF metrics:original_mlp/seed44:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.5704185661663322,
+        "recomputed": 0.5704185661663322
+      }
+    },
+    {
+      "name": "OOF exact-once coverage:residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "OOF file hash and row count:residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV row order/IDs/groups:OOF/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:OOF/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:OOF/residual_mlp/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "OOF metrics:residual_mlp/seed42:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7787740.581704937,
+        "recomputed": 7787740.581704937
+      }
+    },
+    {
+      "name": "OOF metrics:residual_mlp/seed42:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 14053672.507660998,
+        "recomputed": 14053672.507660998
+      }
+    },
+    {
+      "name": "OOF metrics:residual_mlp/seed42:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7659140738013008,
+        "recomputed": 0.7659140738013008
+      }
+    },
+    {
+      "name": "OOF exact-once coverage:residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "OOF file hash and row count:residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV row order/IDs/groups:OOF/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:OOF/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:OOF/residual_mlp/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "OOF metrics:residual_mlp/seed43:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7809379.251299617,
+        "recomputed": 7809379.251299617
+      }
+    },
+    {
+      "name": "OOF metrics:residual_mlp/seed43:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 14115461.128626961,
+        "recomputed": 14115461.128626961
+      }
+    },
+    {
+      "name": "OOF metrics:residual_mlp/seed43:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7638511763545102,
+        "recomputed": 0.7638511763545102
+      }
+    },
+    {
+      "name": "OOF exact-once coverage:residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "OOF file hash and row count:residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV row order/IDs/groups:OOF/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:OOF/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:OOF/residual_mlp/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "OOF metrics:residual_mlp/seed44:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7698884.609611322,
+        "recomputed": 7698884.609611322
+      }
+    },
+    {
+      "name": "OOF metrics:residual_mlp/seed44:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 14051125.729227694,
+        "recomputed": 14051125.729227694
+      }
+    },
+    {
+      "name": "OOF metrics:residual_mlp/seed44:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7659989072809688,
+        "recomputed": 0.7659989072809688
+      }
+    },
+    {
+      "name": "OOF exact-once coverage:transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "OOF file hash and row count:transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV row order/IDs/groups:OOF/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:OOF/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:OOF/transformer3_cls/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "OOF metrics:transformer3_cls/seed42:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7753442.596807843,
+        "recomputed": 7753442.596807843
+      }
+    },
+    {
+      "name": "OOF metrics:transformer3_cls/seed42:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 14941217.067916773,
+        "recomputed": 14941217.067916773
+      }
+    },
+    {
+      "name": "OOF metrics:transformer3_cls/seed42:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7354135518518268,
+        "recomputed": 0.7354135518518268
+      }
+    },
+    {
+      "name": "OOF exact-once coverage:transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "OOF file hash and row count:transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV row order/IDs/groups:OOF/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:OOF/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:OOF/transformer3_cls/seed43",
+      "status": "PASS"
+    },
+    {
+      "name": "OOF metrics:transformer3_cls/seed43:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7704280.230491248,
+        "recomputed": 7704280.230491248
+      }
+    },
+    {
+      "name": "OOF metrics:transformer3_cls/seed43:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 14603915.077079399,
+        "recomputed": 14603915.077079399
+      }
+    },
+    {
+      "name": "OOF metrics:transformer3_cls/seed43:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7472249276361367,
+        "recomputed": 0.7472249276361367
+      }
+    },
+    {
+      "name": "OOF exact-once coverage:transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "OOF file hash and row count:transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV row order/IDs/groups:OOF/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:OOF/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:OOF/transformer3_cls/seed44",
+      "status": "PASS"
+    },
+    {
+      "name": "OOF metrics:transformer3_cls/seed44:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7662797.647042002,
+        "recomputed": 7662797.647042002
+      }
+    },
+    {
+      "name": "OOF metrics:transformer3_cls/seed44:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 14148037.388955187,
+        "recomputed": 14148037.388955187
+      }
+    },
+    {
+      "name": "OOF metrics:transformer3_cls/seed44:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7627599300363279,
+        "recomputed": 0.7627599300363279
+      }
+    },
+    {
+      "name": "OOF exact-once coverage:hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "OOF file hash and row count:hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV row order/IDs/groups:OOF/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV actual prices:OOF/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV predictions:OOF/hgb/seed42",
+      "status": "PASS"
+    },
+    {
+      "name": "OOF metrics:hgb/seed42:mae_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 7850808.155171956,
+        "recomputed": 7850808.155171956
+      }
+    },
+    {
+      "name": "OOF metrics:hgb/seed42:rmse_kzt",
+      "status": "PASS",
+      "detail": {
+        "stored": 14212103.132612705,
+        "recomputed": 14212103.132612705
+      }
+    },
+    {
+      "name": "OOF metrics:hgb/seed42:r2",
+      "status": "PASS",
+      "detail": {
+        "stored": 0.7606065043165298,
+        "recomputed": 0.7606065043165298
+      }
+    },
+    {
+      "name": "CV does not select deployed model",
+      "status": "PASS"
+    }
+  ],
+  "recomputed": {
+    "runs": [
+      {
+        "outer_fold": 0,
+        "family": "original_mlp",
+        "seed": 42,
+        "metrics": {
+          "mae_kzt": 7602156.1743972795,
+          "rmse_kzt": 12797556.899469245,
+          "r2": 0.7909392251155705
+        }
+      },
+      {
+        "outer_fold": 0,
+        "family": "original_mlp",
+        "seed": 43,
+        "metrics": {
+          "mae_kzt": 7580808.981748483,
+          "rmse_kzt": 12736872.482744701,
+          "r2": 0.7929172044808128
+        }
+      },
+      {
+        "outer_fold": 0,
+        "family": "original_mlp",
+        "seed": 44,
+        "metrics": {
+          "mae_kzt": 7578248.5364544345,
+          "rmse_kzt": 13312912.397365065,
+          "r2": 0.7737625141143538
+        }
+      },
+      {
+        "outer_fold": 0,
+        "family": "residual_mlp",
+        "seed": 42,
+        "metrics": {
+          "mae_kzt": 7468389.87270195,
+          "rmse_kzt": 11987658.907461477,
+          "r2": 0.8165629017146423
+        }
+      },
+      {
+        "outer_fold": 0,
+        "family": "residual_mlp",
+        "seed": 43,
+        "metrics": {
+          "mae_kzt": 7662816.286502424,
+          "rmse_kzt": 12616806.35201302,
+          "r2": 0.7968029997691308
+        }
+      },
+      {
+        "outer_fold": 0,
+        "family": "residual_mlp",
+        "seed": 44,
+        "metrics": {
+          "mae_kzt": 7540115.612979241,
+          "rmse_kzt": 12592237.986420393,
+          "r2": 0.7975935893120237
+        }
+      },
+      {
+        "outer_fold": 0,
+        "family": "transformer3_cls",
+        "seed": 42,
+        "metrics": {
+          "mae_kzt": 7535836.502087412,
+          "rmse_kzt": 12924692.997228373,
+          "r2": 0.7867648041018956
+        }
+      },
+      {
+        "outer_fold": 0,
+        "family": "transformer3_cls",
+        "seed": 43,
+        "metrics": {
+          "mae_kzt": 7553010.015563589,
+          "rmse_kzt": 13307480.505640743,
+          "r2": 0.7739470938344377
+        }
+      },
+      {
+        "outer_fold": 0,
+        "family": "transformer3_cls",
+        "seed": 44,
+        "metrics": {
+          "mae_kzt": 7562635.187657205,
+          "rmse_kzt": 12643308.945477549,
+          "r2": 0.7959484406346322
+        }
+      },
+      {
+        "outer_fold": 0,
+        "family": "hgb",
+        "seed": 42,
+        "metrics": {
+          "mae_kzt": 7662423.682553853,
+          "rmse_kzt": 12501605.562955983,
+          "r2": 0.8004967374462464
+        }
+      },
+      {
+        "outer_fold": 1,
+        "family": "original_mlp",
+        "seed": 42,
+        "metrics": {
+          "mae_kzt": 7302505.399367624,
+          "rmse_kzt": 12362291.772317946,
+          "r2": 0.7823576155610725
+        }
+      },
+      {
+        "outer_fold": 1,
+        "family": "original_mlp",
+        "seed": 43,
+        "metrics": {
+          "mae_kzt": 7297992.197758888,
+          "rmse_kzt": 12571562.000810744,
+          "r2": 0.7749266995449089
+        }
+      },
+      {
+        "outer_fold": 1,
+        "family": "original_mlp",
+        "seed": 44,
+        "metrics": {
+          "mae_kzt": 7305327.313559532,
+          "rmse_kzt": 12650479.214794299,
+          "r2": 0.7720920624100458
+        }
+      },
+      {
+        "outer_fold": 1,
+        "family": "residual_mlp",
+        "seed": 42,
+        "metrics": {
+          "mae_kzt": 7413847.882815015,
+          "rmse_kzt": 12918411.019832483,
+          "r2": 0.7623358410625468
+        }
+      },
+      {
+        "outer_fold": 1,
+        "family": "residual_mlp",
+        "seed": 43,
+        "metrics": {
+          "mae_kzt": 7225923.519009244,
+          "rmse_kzt": 12368849.290764883,
+          "r2": 0.7821266596022288
+        }
+      },
+      {
+        "outer_fold": 1,
+        "family": "residual_mlp",
+        "seed": 44,
+        "metrics": {
+          "mae_kzt": 7121462.693721295,
+          "rmse_kzt": 12672636.891349712,
+          "r2": 0.771292988665722
+        }
+      },
+      {
+        "outer_fold": 1,
+        "family": "transformer3_cls",
+        "seed": 42,
+        "metrics": {
+          "mae_kzt": 7287630.298798147,
+          "rmse_kzt": 13874340.080706697,
+          "r2": 0.7258614146922301
+        }
+      },
+      {
+        "outer_fold": 1,
+        "family": "transformer3_cls",
+        "seed": 43,
+        "metrics": {
+          "mae_kzt": 7123881.582843028,
+          "rmse_kzt": 12684080.784155603,
+          "r2": 0.7708797391887261
+        }
+      },
+      {
+        "outer_fold": 1,
+        "family": "transformer3_cls",
+        "seed": 44,
+        "metrics": {
+          "mae_kzt": 7058082.779269149,
+          "rmse_kzt": 12050822.307660853,
+          "r2": 0.79318651082391
+        }
+      },
+      {
+        "outer_fold": 1,
+        "family": "hgb",
+        "seed": 42,
+        "metrics": {
+          "mae_kzt": 7125740.65336246,
+          "rmse_kzt": 12028538.22820834,
+          "r2": 0.7939506723074234
+        }
+      },
+      {
+        "outer_fold": 2,
+        "family": "original_mlp",
+        "seed": 42,
+        "metrics": {
+          "mae_kzt": 9143601.10034446,
+          "rmse_kzt": 24768721.478335142,
+          "r2": 0.41122370589743373
+        }
+      },
+      {
+        "outer_fold": 2,
+        "family": "original_mlp",
+        "seed": 43,
+        "metrics": {
+          "mae_kzt": 9173421.292001195,
+          "rmse_kzt": 27376384.55413225,
+          "r2": 0.28072440986881786
+        }
+      },
+      {
+        "outer_fold": 2,
+        "family": "original_mlp",
+        "seed": 44,
+        "metrics": {
+          "mae_kzt": 9078385.79031771,
+          "rmse_kzt": 27395632.812729184,
+          "r2": 0.2797126130294876
+        }
+      },
+      {
+        "outer_fold": 2,
+        "family": "residual_mlp",
+        "seed": 42,
+        "metrics": {
+          "mae_kzt": 8481761.168306246,
+          "rmse_kzt": 16793524.559267495,
+          "r2": 0.7293382758583751
+        }
+      },
+      {
+        "outer_fold": 2,
+        "family": "residual_mlp",
+        "seed": 43,
+        "metrics": {
+          "mae_kzt": 8540216.354998266,
+          "rmse_kzt": 16901575.811169274,
+          "r2": 0.7258441407495905
+        }
+      },
+      {
+        "outer_fold": 2,
+        "family": "residual_mlp",
+        "seed": 44,
+        "metrics": {
+          "mae_kzt": 8435900.848268546,
+          "rmse_kzt": 16529582.391096842,
+          "r2": 0.7377793439464603
+        }
+      },
+      {
+        "outer_fold": 2,
+        "family": "transformer3_cls",
+        "seed": 42,
+        "metrics": {
+          "mae_kzt": 8437627.15365538,
+          "rmse_kzt": 17614549.706181835,
+          "r2": 0.7022263753179598
+        }
+      },
+      {
+        "outer_fold": 2,
+        "family": "transformer3_cls",
+        "seed": 43,
+        "metrics": {
+          "mae_kzt": 8436769.34963952,
+          "rmse_kzt": 17376632.639566626,
+          "r2": 0.7102160178829917
+        }
+      },
+      {
+        "outer_fold": 2,
+        "family": "transformer3_cls",
+        "seed": 44,
+        "metrics": {
+          "mae_kzt": 8368465.195418437,
+          "rmse_kzt": 17191047.040895604,
+          "r2": 0.7163728546239487
+        }
+      },
+      {
+        "outer_fold": 2,
+        "family": "hgb",
+        "seed": 42,
+        "metrics": {
+          "mae_kzt": 8765284.17889824,
+          "rmse_kzt": 17466860.466115836,
+          "r2": 0.7071988094031061
+        }
+      }
+    ],
+    "summary": [
+      {
+        "family": "original_mlp",
+        "folds": 3,
+        "runs": 9,
+        "fold_averages": [
+          {
+            "mae_kzt": 7587071.230866733,
+            "rmse_kzt": 12949113.926526338,
+            "r2": 0.7858729812369124
+          },
+          {
+            "mae_kzt": 7301941.636895348,
+            "rmse_kzt": 12528110.99597433,
+            "r2": 0.7764587925053424
+          },
+          {
+            "mae_kzt": 9131802.727554455,
+            "rmse_kzt": 26513579.615065526,
+            "r2": 0.32388690959857974
+          }
+        ],
+        "mae_mean_kzt": 8006938.531772179,
+        "mae_sd_kzt": 984537.6151037869,
+        "rmse_mean_kzt": 17330268.179188732,
+        "rmse_sd_kzt": 7955766.308980706,
+        "r2_mean": 0.6287395611136115,
+        "r2_sd": 0.2640520991947942
+      },
+      {
+        "family": "residual_mlp",
+        "folds": 3,
+        "runs": 9,
+        "fold_averages": [
+          {
+            "mae_kzt": 7557107.257394538,
+            "rmse_kzt": 12398901.081964964,
+            "r2": 0.803653163598599
+          },
+          {
+            "mae_kzt": 7253744.698515184,
+            "rmse_kzt": 12653299.067315692,
+            "r2": 0.7719184964434992
+          },
+          {
+            "mae_kzt": 8485959.45719102,
+            "rmse_kzt": 16741560.920511207,
+            "r2": 0.730987253518142
+          }
+        ],
+        "mae_mean_kzt": 7765603.804366914,
+        "mae_sd_kzt": 642021.3473469479,
+        "rmse_mean_kzt": 13931253.68993062,
+        "rmse_sd_kzt": 2437119.125407654,
+        "r2_mean": 0.7688529711867468,
+        "r2_sd": 0.03642981890951566
+      },
+      {
+        "family": "transformer3_cls",
+        "folds": 3,
+        "runs": 9,
+        "fold_averages": [
+          {
+            "mae_kzt": 7550493.901769402,
+            "rmse_kzt": 12958494.149448887,
+            "r2": 0.7855534461903219
+          },
+          {
+            "mae_kzt": 7156531.553636774,
+            "rmse_kzt": 12869747.724174386,
+            "r2": 0.7633092215682886
+          },
+          {
+            "mae_kzt": 8414287.232904445,
+            "rmse_kzt": 17394076.46221469,
+            "r2": 0.7096050826083001
+          }
+        ],
+        "mae_mean_kzt": 7707104.229436874,
+        "mae_sd_kzt": 643336.9515515215,
+        "rmse_mean_kzt": 14407439.44527932,
+        "rmse_sd_kzt": 2586884.1267432524,
+        "r2_mean": 0.7528225834556368,
+        "r2_sd": 0.03904504663687868
+      },
+      {
+        "family": "hgb",
+        "folds": 3,
+        "runs": 3,
+        "fold_averages": [
+          {
+            "mae_kzt": 7662423.682553853,
+            "rmse_kzt": 12501605.562955983,
+            "r2": 0.8004967374462464
+          },
+          {
+            "mae_kzt": 7125740.65336246,
+            "rmse_kzt": 12028538.22820834,
+            "r2": 0.7939506723074234
+          },
+          {
+            "mae_kzt": 8765284.17889824,
+            "rmse_kzt": 17466860.466115836,
+            "r2": 0.7071988094031061
+          }
+        ],
+        "mae_mean_kzt": 7851149.504938185,
+        "mae_sd_kzt": 835905.9875713026,
+        "rmse_mean_kzt": 13999001.419093385,
+        "rmse_sd_kzt": 3012554.2241282393,
+        "r2_mean": 0.767215406385592,
+        "r2_sd": 0.05207885057505617
+      }
+    ],
+    "pooled_oof": [
+      {
+        "family": "original_mlp",
+        "seed": 42,
+        "rows": 2678,
+        "metrics": {
+          "mae_kzt": 8015666.529827976,
+          "rmse_kzt": 17604481.797952875,
+          "r2": 0.6326820623038643
+        }
+      },
+      {
+        "family": "original_mlp",
+        "seed": 43,
+        "rows": 2678,
+        "metrics": {
+          "mae_kzt": 8016975.81992724,
+          "rmse_kzt": 18879427.92026496,
+          "r2": 0.5775519533858888
+        }
+      },
+      {
+        "family": "original_mlp",
+        "seed": 44,
+        "rows": 2678,
+        "metrics": {
+          "mae_kzt": 7986913.128837144,
+          "rmse_kzt": 19038158.0872267,
+          "r2": 0.5704185661663322
+        }
+      },
+      {
+        "family": "residual_mlp",
+        "seed": 42,
+        "rows": 2678,
+        "metrics": {
+          "mae_kzt": 7787740.581704937,
+          "rmse_kzt": 14053672.507660998,
+          "r2": 0.7659140738013008
+        }
+      },
+      {
+        "family": "residual_mlp",
+        "seed": 43,
+        "rows": 2678,
+        "metrics": {
+          "mae_kzt": 7809379.251299617,
+          "rmse_kzt": 14115461.128626961,
+          "r2": 0.7638511763545102
+        }
+      },
+      {
+        "family": "residual_mlp",
+        "seed": 44,
+        "rows": 2678,
+        "metrics": {
+          "mae_kzt": 7698884.609611322,
+          "rmse_kzt": 14051125.729227694,
+          "r2": 0.7659989072809688
+        }
+      },
+      {
+        "family": "transformer3_cls",
+        "seed": 42,
+        "rows": 2678,
+        "metrics": {
+          "mae_kzt": 7753442.596807843,
+          "rmse_kzt": 14941217.067916773,
+          "r2": 0.7354135518518268
+        }
+      },
+      {
+        "family": "transformer3_cls",
+        "seed": 43,
+        "rows": 2678,
+        "metrics": {
+          "mae_kzt": 7704280.230491248,
+          "rmse_kzt": 14603915.077079399,
+          "r2": 0.7472249276361367
+        }
+      },
+      {
+        "family": "transformer3_cls",
+        "seed": 44,
+        "rows": 2678,
+        "metrics": {
+          "mae_kzt": 7662797.647042002,
+          "rmse_kzt": 14148037.388955187,
+          "r2": 0.7627599300363279
+        }
+      },
+      {
+        "family": "hgb",
+        "seed": 42,
+        "rows": 2678,
+        "metrics": {
+          "mae_kzt": 7850808.155171956,
+          "rmse_kzt": 14212103.132612705,
+          "r2": 0.7606065043165298
+        }
+      }
+    ]
+  },
+  "not_tested": [
+    "Prospective market performance",
+    "Causal attribution",
+    "Deployment selection from CV"
+  ],
+  "protocol_hash": "0a8ad54c4efb5f1e7eb57257d3bb90b6fb396dca86740b97f4c81abbd697e1f1",
+  "interpretation": "Fold-level SD is descriptive; overlapping training folds and one historical source do not establish a confidence interval or prospective validity.",
+  "audited_file_hashes": {
+    "protocol.json": "16160df1def5c30bc974d35132a6acba77c48182d77e92a79513c03780bb07a1",
+    "results.json": "77b3655372f54b6ae7215701e7d8dbc377c025b90e49981ce315313674f1954f",
+    "status.json": "684943d376491481e59ce7c386f82fddd58bfbe0eb988524bde6f6d7140f71cc"
+  },
+  "status": "PASS",
+  "elapsed_seconds": 4.693660400000226
+}

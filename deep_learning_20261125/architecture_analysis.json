@@ -1,0 +1,90 @@
+{
+  "model_id": "astana-ft-d26f1542605195dd",
+  "components": [
+    {
+      "component": "feature_tokenizer",
+      "parameters": 992
+    },
+    {
+      "component": "cls_token",
+      "parameters": 32
+    },
+    {
+      "component": "transformer_block_1",
+      "parameters": 8544
+    },
+    {
+      "component": "transformer_block_2",
+      "parameters": 8544
+    },
+    {
+      "component": "transformer_block_3",
+      "parameters": 8544
+    },
+    {
+      "component": "final_layer_norm",
+      "parameters": 64
+    },
+    {
+      "component": "linear_readout",
+      "parameters": 33
+    }
+  ],
+  "total_parameters": 26753,
+  "forward_shapes": [
+    {
+      "stage": "encoded_input",
+      "shape": [
+        1,
+        23
+      ]
+    },
+    {
+      "stage": "feature_tokens_with_cls",
+      "shape": [
+        1,
+        9,
+        32
+      ]
+    },
+    {
+      "stage": "transformer_block_1",
+      "shape": [
+        1,
+        9,
+        32
+      ]
+    },
+    {
+      "stage": "transformer_block_2",
+      "shape": [
+        1,
+        9,
+        32
+      ]
+    },
+    {
+      "stage": "transformer_block_3",
+      "shape": [
+        1,
+        9,
+        32
+      ]
+    },
+    {
+      "stage": "standardized_log_price",
+      "shape": [
+        1
+      ]
+    }
+  ],
+  "example_gradient_kzt_per_original_unit": {
+    "area_m2": 649559.5775097448,
+    "rooms": 2250604.1443708255,
+    "current_floor": -195412.19288136583,
+    "total_floors": 537366.6470176643,
+    "year_of_construction": 30006.945274242844
+  },
+  "integer_derivatives": "Continuous extension of the neural function, not causal unit changes",
+  "checkpoint_sha256": "602d5ef1d5f42b18ba68dea0adde04387560928b9c871d28907d4a48c26193d1"
+}

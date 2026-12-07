@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "history": {
+    "rows": 6,
+    "saved_rows": 2,
+    "row_sha256": "ab0726364e5c768728b991f177423e271275dd956845107be16ff2aa89eb37a6"
+  },
+  "prior_sha256": {
+    "releases/Baspana_Deep_Learning_20261125.zip": "386f8ac0776e6cb0e18e52ad7f38aab438dd1b2d9e09658416e276bd779924e6",
+    "deliverables/Курстық_жұмыс_Baspana_Deep_Learning_20261125.docx": "33019d20d25dee3b0709a7756caace8570c5f3dd7643caf48fe779926eeb2536",
+    "deliverables/Қорғау_Baspana_Deep_Learning_20261125.docx": "d4bf3cdbb06b8aea52d78fea7042a7830dca4b88eaa9301f1b9a0ad3c444af09"
+  },
+  "live_health": {
+    "status": "ready",
+    "model": "astana-ft-d26f1542605195dd"
+  },
+  "photo_model": "bishkek-photo-935fa45f7974f9fa",
+  "photo_currency": "USD"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "source_sha256": {
+    "rag_generation.py": "e847a1ca15616b3c6becf9a7b79c2a6650f14a7334554c119e873ef2cc9aa88b",
+    "rag_setup.py": "de15cf23195f516a16196ba662663a5b5599f1b13b59abe96ce63dccda33473d"
+  },
+  "qa_evidence": "generator_verification.json",
+  "analog_evidence": "generator_analog_verification.json",
+  "scope": "Final change raises only analog generation to512tokens; question-answer generation remains256tokens. Actual KKdefault65m²/2rooms/4of9 uses275completiontokens, complete JSON, all3sources, APIvalidationtrue. Six-question QA branch and other sampling parameters are unchanged. All owned generation processes closed before browser handoff.",
+  "style": "extractive",
+  "semantic_guarantee": "Returned sentences must be exact allowed source excerpts with canonical citations. This verifies source membership, not universal relevance/completeness or source truth.",
+  "kazakh_analog_evidence": "generator_analog_kk_verification.json"
+}

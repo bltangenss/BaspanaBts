@@ -1,0 +1,8 @@
+{
+  "base": "USD",
+  "quote": "KZT",
+  "kzt_per_usd": 458.28,
+  "date": "2026-11-25",
+  "source": "https://nationalbank.kz/ru/exchangerates/ezhednevnye-oficialnye-rynochnye-kursy-valyut/",
+  "mode": "fixed dated display conversion; not automatic updates"
+}

@@ -1,0 +1,124 @@
+{
+  "status": "PASS",
+  "recorded_at_utc": "2026-11-24T20:28:49.030550+00:00",
+  "scope": "Real isolated API and browser acceptance for final source/build; no repeated ML training/test evaluation",
+  "api": {
+    "command": "python -X utf8 -m unittest discover -s tests -p \"test_*.py\" -v",
+    "passed": 31,
+    "failed": 0,
+    "seconds": 8.612,
+    "exit_code": 0,
+    "log": "webapp/.cache/api-deep-20261125-012023.log",
+    "log_sha256": "b52b216f3dfd94ef2233174a96c16e86ebc6f77fec640b121471f3d2cb889361"
+  },
+  "browser": {
+    "command": "node tests/browser.mjs",
+    "passed": 18,
+    "failed": 0,
+    "exit_code": 0,
+    "report": "webapp/.cache/browser-2026-11-24T20-26-17-314Z/report.json",
+    "report_sha256": "ae6db2bc7c48811ab19f0de48a3defee10ecb5faed76f1b017aad53b0722d93c",
+    "unexpected_console_errors": 0,
+    "page_errors": 0,
+    "model_version": "astana-ft-d26f1542605195dd",
+    "example_prediction": {
+      "features": {
+        "area_m2": 64.5,
+        "rooms": 2,
+        "current_floor": 6,
+        "total_floors": 10,
+        "year_of_construction": 2021,
+        "district": "Астана, Нура р-н",
+        "building_type": "монолитный",
+        "apartment_condition": "Не указано"
+      },
+      "prediction": {
+        "price_kzt": 43010448.11202123,
+        "interval80_low_kzt": 30814962.936250255,
+        "interval80_high_kzt": 55205933.287792206,
+        "nominal_coverage": 0.8,
+        "empirical_coverage": 0.8547486033519553
+      },
+      "model_version": "astana-ft-d26f1542605195dd"
+    }
+  },
+  "build": {
+    "command": "npm run build",
+    "status": "PASS",
+    "exit_code": 0,
+    "javascript": "index-CwW76w1l.js",
+    "css": "index-BZIyGC8N.css"
+  },
+  "changes_during_acceptance": [
+    "Fixed harness relative nested-panel selectors",
+    "Matched numeric formatter expectations to browser Intl",
+    "Unified DeepResearch numeric display to ru-RU in both interface languages",
+    "Clarified coverage text to refer to this model test, not an independent new test"
+  ],
+  "earlier_attempts": [
+    {
+      "report": "webapp/.cache/browser-2026-11-24T20-20-27-857Z/report.json",
+      "status": "FAIL",
+      "reason": "new harness CV parent-panel locator"
+    },
+    {
+      "report": "webapp/.cache/browser-2026-11-24T20-21-11-470Z/report.json",
+      "status": "FAIL",
+      "reason": "Node/Chrome kk-KZ Intl format mismatch"
+    },
+    {
+      "report": "webapp/.cache/browser-2026-11-24T20-22-08-311Z/report.json",
+      "status": "PASS",
+      "scope": "before research numeric format change; comparison screenshot retained"
+    },
+    {
+      "report": "webapp/.cache/browser-2026-11-24T20-24-05-573Z/report.json",
+      "status": "PASS",
+      "scope": "before final coverage copy clarification"
+    }
+  ],
+  "document_figures": [
+    {
+      "path": "deep_learning_20261125/assets/estimate-result-kk-1280.png",
+      "sha256": "41d36ae953560b6ab08cdd3dd2ef2c95ea5591a2051d08ae7ac24d2bd4f6ba0d",
+      "source_browser_report": "webapp/.cache/browser-2026-11-24T20-26-17-314Z/report.json",
+      "source_report_status": "PASS",
+      "source_report_scenarios": 18
+    },
+    {
+      "path": "deep_learning_20261125/assets/comparison-kk-1280.png",
+      "sha256": "9fd42be05d054de0f7532f5810d016d55eec2429f581b51354010641b8f2b0d6",
+      "source_browser_report": "webapp/.cache/browser-2026-11-24T20-22-08-311Z/report.json",
+      "source_report_status": "PASS",
+      "source_report_scenarios": 18
+    }
+  ],
+  "source_and_build_sha256": {
+    "frontend/dist/index.html": "c2c646eb580185d19c7c9557f5f1a1ad9f4a585e1872c41af96488c467668be9",
+    "frontend/dist/assets/index-CwW76w1l.js": "e3981b79dc1099f364a9469c1fbc643b9e162e9239b4ac113d22ec4f1808e96d",
+    "frontend/dist/assets/index-BZIyGC8N.css": "20be06c02e742ec601f9073398a77c2b1b812f00eabc0a57b029ece8e1a6c44c",
+    "frontend/src/App.tsx": "48bc143205db4c2e0db7d56ad616368db13d6cb19b4ebeb49d2a55e100a33014",
+    "frontend/src/DeepResearch.tsx": "e88ce930afbcbfc9cb9d15bc9e80d13d5178ebd31c7f28583cb0ca0c5adbf12f",
+    "tests/test_api.py": "22cc8b7c9f8941e46255dcb16da37ed91f20b820be1605277ec4530c9a9b87a4",
+    "tests/test_deep_api.py": "4f6bde48cb13cb15e8058bcf7cb4d5fdab5bbb4770ff5c438701ea6b2ef722d5",
+    "tests/browser.mjs": "64fa4bec34875821f0493d6656b1e4aca5901c895fd797be806aaf3771fd52c3",
+    "active_model.json": "eebab6573d1c943cbf3520a58e15fde98f7e9ec31c00e0676380d9b4680adde8"
+  },
+  "frozen_scientific_sources_unchanged": {
+    "ml/deep_models.py": "90c4b3df6f38cc250eb65653ad6f9add6c6ed44e01c249c776c60d8c68503e27",
+    "ml/deep_train.py": "d889d68668f972dea86d162f74b379d30893a9b2bb3bb2eb2d85ac5d44d6a6e6",
+    "ml/predictor.py": "034a87e72e4477c3a81fdb7a9be8cb17e9688d0f58447d31f410d37526fa2707",
+    "ml/deep_cv.py": "9dc7371884051158b83ea6b4f5c91ccbf1bcfa0640eb4f3103f7d0c5af310489",
+    "ml/deep_predictor.py": "419ed472b639129ada97de6a04cc48205d99abb9710df521e05b5f496953da18"
+  },
+  "isolation": {
+    "api": "TemporaryDirectory SQLite per test",
+    "browser": "own localhost8766 and .cache e2e SQLite",
+    "user_server_8765_manipulated": false,
+    "user_database_accessed": false
+  },
+  "not_tested": [
+    "Fresh dependency installation on another machine",
+    "Public production deployment"
+  ]
+}

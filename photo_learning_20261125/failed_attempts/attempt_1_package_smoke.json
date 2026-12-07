@@ -1,0 +1,7 @@
+{
+  "status": "FAIL",
+  "archive": "Baspana_Photo_CNN_20261125.zip",
+  "archive_sha256": "0806178f292afa7c35336f9401a4e959660097f8e76871caa010a51585b2e8fd",
+  "checked_at_utc": "2026-11-25T04:35:04.756663+00:00",
+  "error": "Private/generated state is forbidden: photo_learning_20261125/qa_v1/page-1.png"
+}

@@ -1,0 +1,337 @@
+{
+  "status": "PASS",
+  "started_at_utc": "2026-11-25T06:09:33.454795+00:00",
+  "actual_retrieved_sources": true,
+  "cases": [
+    {
+      "question": "Как CNN использует фотографию квартиры?",
+      "language": "ru",
+      "market": "bishkek",
+      "source_ids": [
+        "K01"
+      ],
+      "source_text": [
+        "Фото-модель использует предварительно обученную MobileNetV3-Small (ImageNet). CNN заморожена: 927008 параметров. Она преобразует пиксели в 576 признаков. Обученная регрессионная сеть с 40225 параметрами объединяет их с площадью, комнатами, этажом и этажностью и выдаёт USD. Это transfer learning: ценовая часть обучена на парах фото/цена, вся CNN на квартирных ценах заново не обучалась."
+      ],
+      "response": {
+        "text": "Фото-модель использует предварительно обученную MobileNetV3-Small (ImageNet). [K01]\n\nЭто transfer learning: ценовая часть обучена на парах фото/цена, вся CNN на квартирных ценах заново не обучалась. [K01]",
+        "model": "Qwen3-1.7B-Q8_0",
+        "elapsed_ms": 20306,
+        "usage": {
+          "completion_tokens": 86,
+          "prompt_tokens": 362,
+          "total_tokens": 448,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish_reason": "stop",
+        "local": true,
+        "generated": true,
+        "backend": "llama.cpp / Vulkan",
+        "sources_provided": [
+          "K01"
+        ],
+        "style": "extractive",
+        "selected_excerpts": [
+          "Фото-модель использует предварительно обученную MobileNetV3-Small (ImageNet). [K01]",
+          "Это transfer learning: ценовая часть обучена на парах фото/цена, вся CNN на квартирных ценах заново не обучалась. [K01]"
+        ],
+        "raw_generation": "{\n  \"sentences\": [\n    \"Фото-модель использует предварительно обученную MobileNetV3-Small (ImageNet). [K01]\",\n    \"Это transfer learning: ценовая часть обучена на парах фото/цена, вся CNN на квартирных ценах заново не обучалась. [K01]\"\n  ]\n}",
+        "constraint": "JSON-schema enum of complete source sentences; exact membership verified"
+      },
+      "seconds": 20.308,
+      "citations_known_and_complete": true,
+      "manual_semantic_review": {
+        "status": "PASS",
+        "reviewer": "generator agent",
+        "note": "Exact excerpts identify pretrained MobileNet and training only the price head; they preserve the negation that the entire CNN was not retrained. Brief architectural answer."
+      }
+    },
+    {
+      "question": "CNN пәтердің суретін қалай қолданады?",
+      "language": "kk",
+      "market": "bishkek",
+      "source_ids": [
+        "K02"
+      ],
+      "source_text": [
+        "Фото-модельде ImageNet арқылы алдын ала үйретілген MobileNetV3-Small қолданылады. CNN-нің 927008 параметрі бекітілген. Ол сурет пиксельдерінен 576 белгі шығарады. 40225 параметрі бар регрессиялық желі кескін белгілерін аудан, бөлме саны, қабат және үй қабаттарымен біріктіріп, USD бағасын есептейді. Бұл transfer learning: бағалау басы фото–баға жұптарымен үйретілген; CNN түгелдей пәтер бағасымен қайта оқытылмаған."
+      ],
+      "response": {
+        "text": "Фото-модельде ImageNet арқылы алдын ала үйретілген MobileNetV3-Small қолданылады. [K02]\n\nБұл transfer learning: бағалау басы фото–баға жұптарымен үйретілген; CNN түгелдей пәтер бағасымен қайта оқытылмаған. [K02]",
+        "model": "Qwen3-1.7B-Q8_0",
+        "elapsed_ms": 3411,
+        "usage": {
+          "completion_tokens": 131,
+          "prompt_tokens": 473,
+          "total_tokens": 604,
+          "prompt_tokens_details": {
+            "cached_tokens": 159
+          }
+        },
+        "finish_reason": "stop",
+        "local": true,
+        "generated": true,
+        "backend": "llama.cpp / Vulkan",
+        "sources_provided": [
+          "K02"
+        ],
+        "style": "extractive",
+        "selected_excerpts": [
+          "Фото-модельде ImageNet арқылы алдын ала үйретілген MobileNetV3-Small қолданылады. [K02]",
+          "Бұл transfer learning: бағалау басы фото–баға жұптарымен үйретілген; CNN түгелдей пәтер бағасымен қайта оқытылмаған. [K02]"
+        ],
+        "raw_generation": "{\n  \"sentences\": [\n    \"Фото-модельде ImageNet арқылы алдын ала үйретілген MobileNetV3-Small қолданылады. [K02]\",\n    \"Бұл transfer learning: бағалау басы фото–баға жұптарымен үйретілген; CNN түгелдей пәтер бағасымен қайта оқытылмаған. [K02]\"\n  ]\n}",
+        "constraint": "JSON-schema enum of complete source sentences; exact membership verified"
+      },
+      "seconds": 3.411,
+      "citations_known_and_complete": true,
+      "manual_semantic_review": {
+        "status": "PASS",
+        "reviewer": "generator agent",
+        "note": "Exact Kazakh excerpts identify pretrained MobileNet and price-head training while retaining the CNN negation. No whole-model freeze claim."
+      }
+    },
+    {
+      "question": "Какая ошибка MAE у модели с фото?",
+      "language": "ru",
+      "market": "bishkek",
+      "source_ids": [
+        "K03"
+      ],
+      "source_text": [
+        "На 273 одинаковых тестовых объектах Бишкека фото + характеристики: MAE 21407.83 USD, RMSE 34556.10 USD, R² 0.8084. Модель только по характеристикам: MAE 24213.79 USD. Показаны модели, выбранные по validation. Размеры двух регрессионных сетей различаются. Этот результат не гарантирует улучшения на другом рынке; R² не является процентом точности."
+      ],
+      "response": {
+        "text": "На 273 одинаковых тестовых объектах Бишкека фото + характеристики: MAE 21407.83 USD, RMSE 34556.10 USD, R² 0.8084. [K03]\n\nМодель только по характеристикам: MAE 24213.79 USD. [K03]",
+        "model": "Qwen3-1.7B-Q8_0",
+        "elapsed_ms": 2835,
+        "usage": {
+          "completion_tokens": 108,
+          "prompt_tokens": 360,
+          "total_tokens": 468,
+          "prompt_tokens_details": {
+            "cached_tokens": 160
+          }
+        },
+        "finish_reason": "stop",
+        "local": true,
+        "generated": true,
+        "backend": "llama.cpp / Vulkan",
+        "sources_provided": [
+          "K03"
+        ],
+        "style": "extractive",
+        "selected_excerpts": [
+          "На 273 одинаковых тестовых объектах Бишкека фото + характеристики: MAE 21407.83 USD, RMSE 34556.10 USD, R² 0.8084. [K03]",
+          "Модель только по характеристикам: MAE 24213.79 USD. [K03]"
+        ],
+        "raw_generation": "{\n  \"sentences\": [\n    \"На 273 одинаковых тестовых объектах Бишкека фото + характеристики: MAE 21407.83 USD, RMSE 34556.10 USD, R² 0.8084. [K03]\",\n    \"Модель только по характеристикам: MAE 24213.79 USD. [K03]\"\n  ]\n}",
+        "constraint": "JSON-schema enum of complete source sentences; exact membership verified"
+      },
+      "seconds": 2.835,
+      "citations_known_and_complete": true,
+      "manual_semantic_review": {
+        "status": "PASS",
+        "reviewer": "generator agent",
+        "note": "Exact excerpts contain the measured multimodal and tabular MAE values and the common273-object test set."
+      }
+    },
+    {
+      "question": "Фото моделі қандай деректермен оқытылған?",
+      "language": "kk",
+      "market": "bishkek",
+      "source_ids": [
+        "K06"
+      ],
+      "source_text": [
+        "Дереккөзі — Murat Raimbekov жариялаған Bishkek Real Estate Dataset. 1797 фото–сипаттама–баға жұбы және 1767 ықтимал қайталану тобы бар. Train 1255, validation 269, test 273. Кезеңі: 2025 жылғы желтоқсан — 2026 жылғы қаңтар. Баға — сатушы ұсынған USD сомасы, расталған мәміле емес. Автор CC-BY-4.0 лицензиясын көрсеткен; бастапқы фото иелерінің құқықтары бөлек расталмаған."
+      ],
+      "response": {
+        "text": "Дереккөзі — Murat Raimbekov жариялаған Bishkek Real Estate Dataset. [K06]\n\nБаға — сатушы ұсынған USD сомасы, расталған мәміле емес. [K06]",
+        "model": "Qwen3-1.7B-Q8_0",
+        "elapsed_ms": 2646,
+        "usage": {
+          "completion_tokens": 79,
+          "prompt_tokens": 459,
+          "total_tokens": 538,
+          "prompt_tokens_details": {
+            "cached_tokens": 159
+          }
+        },
+        "finish_reason": "stop",
+        "local": true,
+        "generated": true,
+        "backend": "llama.cpp / Vulkan",
+        "sources_provided": [
+          "K06"
+        ],
+        "style": "extractive",
+        "selected_excerpts": [
+          "Дереккөзі — Murat Raimbekov жариялаған Bishkek Real Estate Dataset. [K06]",
+          "Баға — сатушы ұсынған USD сомасы, расталған мәміле емес. [K06]"
+        ],
+        "raw_generation": "{\"sentences\": [\"Дереккөзі — Murat Raimbekov жариялаған Bishkek Real Estate Dataset. [K06]\", \"Баға — сатушы ұсынған USD сомасы, расталған мәміле емес. [K06]\"]}",
+        "constraint": "JSON-schema enum of complete source sentences; exact membership verified"
+      },
+      "seconds": 2.646,
+      "citations_known_and_complete": true,
+      "manual_semantic_review": {
+        "status": "PASS",
+        "reviewer": "generator agent",
+        "note": "Exact excerpts identify the Bishkek dataset and clarify USD asking prices rather than verified transactions."
+      }
+    },
+    {
+      "question": "Что делает DALE в проекте?",
+      "language": "ru",
+      "market": "astana",
+      "source_ids": [
+        "K19"
+      ],
+      "source_text": [
+        "DALE — Derivative-based Accumulated Local Effects. В Baspana вычисляются производные цены по числовым признакам модели Астаны в исходных единицах. На train производные усредняются по интервалам, интегрируются и центрируются. Кривая описывает среднюю зависимость предсказания от признака. DALE не является причинным эффектом или разложением цены отдельной квартиры. Это объяснение уже обученной сети; DALE не обучает модель и сам по себе не улучшает MAE."
+      ],
+      "response": {
+        "text": "DALE — Derivative-based Accumulated Local Effects. [K19]\n\nВ Baspana вычисляются производные цены по числовым признакам модели Астаны в исходных единицах. [K19]",
+        "model": "Qwen3-1.7B-Q8_0",
+        "elapsed_ms": 2253,
+        "usage": {
+          "completion_tokens": 60,
+          "prompt_tokens": 370,
+          "total_tokens": 430,
+          "prompt_tokens_details": {
+            "cached_tokens": 159
+          }
+        },
+        "finish_reason": "stop",
+        "local": true,
+        "generated": true,
+        "backend": "llama.cpp / Vulkan",
+        "sources_provided": [
+          "K19"
+        ],
+        "style": "extractive",
+        "selected_excerpts": [
+          "DALE — Derivative-based Accumulated Local Effects. [K19]",
+          "В Baspana вычисляются производные цены по числовым признакам модели Астаны в исходных единицах. [K19]"
+        ],
+        "raw_generation": "{\"sentences\": [\"DALE — Derivative-based Accumulated Local Effects. [K19]\", \"В Baspana вычисляются производные цены по числовым признакам модели Астаны в исходных единицах. [K19]\"]}",
+        "constraint": "JSON-schema enum of complete source sentences; exact membership verified"
+      },
+      "seconds": 2.253,
+      "citations_known_and_complete": true,
+      "manual_semantic_review": {
+        "status": "PASS",
+        "reviewer": "generator agent",
+        "note": "Exact excerpts name DALE and explain derivatives of numerical Astana features in original units. Full methodological caveats remain visible in the source."
+      }
+    },
+    {
+      "question": "DALE әдісі нені түсіндіреді?",
+      "language": "kk",
+      "market": "astana",
+      "source_ids": [
+        "K20"
+      ],
+      "source_text": [
+        "DALE — Derivative-based Accumulated Local Effects. Baspana-да Астана моделі бағасының сандық белгілер бойынша бастапқы өлшемдегі туындылары есептеледі. Train бөлігінде туындылар аралықтарда орташаланып, интегралданып, центрленеді. Қисық болжамның белгіге орташа тәуелділігін көрсетеді. DALE себептік әсер немесе жеке пәтер бағасының жіктелуі емес. Ол үйретілген желіні түсіндіреді; модельді оқытпайды және MAE-ні өздігінен жақсартпайды."
+      ],
+      "response": {
+        "text": "DALE — Derivative-based Accumulated Local Effects. [K20]\n\nBaspana-да Астана моделі бағасының сандық белгілер бойынша бастапқы өлшемдегі туындылары есептеледі. [K20]",
+        "model": "Qwen3-1.7B-Q8_0",
+        "elapsed_ms": 2762,
+        "usage": {
+          "completion_tokens": 86,
+          "prompt_tokens": 483,
+          "total_tokens": 569,
+          "prompt_tokens_details": {
+            "cached_tokens": 159
+          }
+        },
+        "finish_reason": "stop",
+        "local": true,
+        "generated": true,
+        "backend": "llama.cpp / Vulkan",
+        "sources_provided": [
+          "K20"
+        ],
+        "style": "extractive",
+        "selected_excerpts": [
+          "DALE — Derivative-based Accumulated Local Effects. [K20]",
+          "Baspana-да Астана моделі бағасының сандық белгілер бойынша бастапқы өлшемдегі туындылары есептеледі. [K20]"
+        ],
+        "raw_generation": "{\"sentences\": [\"DALE — Derivative-based Accumulated Local Effects. [K20]\", \"Baspana-да Астана моделі бағасының сандық белгілер бойынша бастапқы өлшемдегі туындылары есептеледі. [K20]\"]}",
+        "constraint": "JSON-schema enum of complete source sentences; exact membership verified"
+      },
+      "seconds": 2.762,
+      "citations_known_and_complete": true,
+      "manual_semantic_review": {
+        "status": "PASS",
+        "reviewer": "generator agent",
+        "note": "Exact Kazakh excerpts name DALE and describe derivatives in original units. Brief rather than exhaustive explanation."
+      }
+    }
+  ],
+  "before": {
+    "installed": true,
+    "loaded": false,
+    "ready": true,
+    "model": "Qwen3-1.7B-Q8_0",
+    "backend": "llama.cpp / Vulkan",
+    "device": null,
+    "local": true,
+    "max_output_tokens": 256,
+    "status": "installed"
+  },
+  "loaded": {
+    "installed": true,
+    "loaded": true,
+    "ready": true,
+    "model": "Qwen3-1.7B-Q8_0",
+    "backend": "llama.cpp / Vulkan",
+    "device": "Vulkan0",
+    "local": true,
+    "max_output_tokens": 256,
+    "status": "loaded"
+  },
+  "after_close": {
+    "installed": true,
+    "loaded": false,
+    "ready": true,
+    "model": "Qwen3-1.7B-Q8_0",
+    "backend": "llama.cpp / Vulkan",
+    "device": null,
+    "local": true,
+    "max_output_tokens": 256,
+    "status": "installed"
+  },
+  "source_sha256": {
+    "rag_generation.py": "9a50e817688c2deb372766a56ffc1887b887a78f9f6f1b0f11ee0afd21c91bd1",
+    "rag_setup.py": "de15cf23195f516a16196ba662663a5b5599f1b13b59abe96ce63dccda33473d"
+  },
+  "completed_at_utc": "2026-11-25T06:10:08.320904+00:00",
+  "limits": [
+    "Six development probes, not a held-out estimate of factuality",
+    "Citation-ID and stop checks do not prove semantic support; manual answer review required"
+  ],
+  "manual_review_summary": {
+    "status": "PASS",
+    "supported_responses": 6,
+    "cases": 6,
+    "method": "Every selected excerpt compared verbatim with its actual retrieved source and reviewed for relevance",
+    "limits": [
+      "Six development questions, not a held-out relevance estimate",
+      "Exact excerpt membership prevents new wording or numbers but does not guarantee relevance or completeness",
+      "Answers may omit useful details; full retrieved sources remain visible"
+    ]
+  },
+  "generation_style": "extractive",
+  "warm_median_ms": 2762,
+  "preserved_attempts": [
+    "generator_probe_attempt1.json",
+    "generator_probe_attempt2.json",
+    "generator_probe_attempt3.json"
+  ]
+}

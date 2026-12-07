@@ -1,0 +1,9 @@
+{
+  "protocol_hash": "228745ff1218cc93ce464ce12393acd6950bceef5678589b8c7b7f60a7591685",
+  "selection_sha256": "cead20d876bf5d2b0ee95a79865fbb1c59cc48c7715bce57094a675871d6c7f6",
+  "selected_family": "transformer3_cls",
+  "selected_seed": 44,
+  "model_id": "astana-ft-d26f1542605195dd",
+  "results_sha256": "7ed768d05de76a76c3dcc4bf848c879f195cea77a291e7b32406b3831834e955",
+  "completed_at_utc": "2026-11-24T20:02:44.578899+00:00"
+}

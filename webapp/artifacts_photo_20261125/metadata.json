@@ -1,0 +1,106 @@
+{
+  "model_id": "bishkek-photo-935fa45f7974f9fa",
+  "model_name": "MobileNetV3 + multimodal MLP",
+  "dataset": {
+    "city": "Bishkek",
+    "currency": "USD",
+    "source_url": "https://huggingface.co/datasets/raimbekovm/bishkek-real-estate",
+    "license": "CC-BY-4.0 declared by dataset author; underlying listing-photo rights retained by owners",
+    "rows": 1797,
+    "period": "December 2025 – January 2026"
+  },
+  "features": [
+    {
+      "name": "area_m2",
+      "label_kk": "Ауданы",
+      "label_ru": "Площадь",
+      "type": "number",
+      "required": true,
+      "min": 15,
+      "max": 500,
+      "default": 65,
+      "step": 0.1,
+      "unit": "м²"
+    },
+    {
+      "name": "rooms",
+      "label_kk": "Бөлме саны",
+      "label_ru": "Комнаты",
+      "type": "number",
+      "required": true,
+      "min": 1,
+      "max": 6,
+      "default": 2,
+      "step": 1,
+      "unit": ""
+    },
+    {
+      "name": "floor",
+      "label_kk": "Қабат",
+      "label_ru": "Этаж",
+      "type": "number",
+      "required": true,
+      "min": 1,
+      "max": 40,
+      "default": 4,
+      "step": 1,
+      "unit": ""
+    },
+    {
+      "name": "total_floors",
+      "label_kk": "Үйдегі қабат саны",
+      "label_ru": "Этажность",
+      "type": "number",
+      "required": true,
+      "min": 1,
+      "max": 50,
+      "default": 9,
+      "step": 1,
+      "unit": ""
+    }
+  ],
+  "examples": [
+    {
+      "id": "example-1",
+      "label_kk": "Тест нысаны 1",
+      "label_ru": "Тестовый объект 1",
+      "features": {
+        "area_m2": 69.0,
+        "rooms": 3.0,
+        "floor": 1.0,
+        "total_floors": 2.0
+      },
+      "source_record_id": "1a4ad0ffa66452e9"
+    },
+    {
+      "id": "example-2",
+      "label_kk": "Тест нысаны 2",
+      "label_ru": "Тестовый объект 2",
+      "features": {
+        "area_m2": 58.0,
+        "rooms": 2.0,
+        "floor": 12.0,
+        "total_floors": 14.0
+      },
+      "source_record_id": "329e8ea2ac3dbd2b"
+    }
+  ],
+  "cnn": {
+    "name": "MobileNetV3-Small / ImageNet-1K",
+    "frozen": true,
+    "frozen_parameters": 927008,
+    "trainable_parameters": 40225
+  },
+  "notes_kk": [
+    "Фото мен сипаттамалар бір нысанның хабарландыруымен байланыстырылған.",
+    "Баға USD валютасында; деректер Бішкекке қатысты, Астанаға емес.",
+    "CNN алдын ала ImageNet-те үйретілген және бекітілген; баға басы нақты жұптарда үйретілді.",
+    "Фото болжамға әсер етеді, бірақ жақсаруға кепілдік бермейді. Фото ауыстыру айырмасы себептік баға үстемесі емес."
+  ],
+  "notes_ru": [
+    "Фотография и характеристики связаны с ценой одного объявления.",
+    "Цены в USD; данные Бишкека, а не Астаны.",
+    "CNN предобучена на ImageNet и заморожена; ценовая голова обучена на реальных парах.",
+    "Фото влияет на прогноз, но не гарантирует улучшения. Разница при замене фото не является причинной надбавкой к цене."
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "status": "PASS",
+  "recorded_at_utc": "2026-11-25T06:21:48.075918+00:00",
+  "command": "node tests/rag_browser.mjs",
+  "exit_code": 0,
+  "browser_channel": "installed msedge headless, isolated context",
+  "browser_scenarios": 11,
+  "tests": [
+    {
+      "name": "Kazakh assistant has explicit separate city and currency, no Astana header",
+      "status": "PASS",
+      "milliseconds": 274
+    },
+    {
+      "name": "Russian translation and real generated answer with source citations",
+      "status": "PASS",
+      "milliseconds": 17428
+    },
+    {
+      "name": "Citation opens the actual retrieved evidence, not arbitrary model HTML",
+      "status": "PASS",
+      "milliseconds": 164
+    },
+    {
+      "name": "Editing a question clears the previous answer",
+      "status": "PASS",
+      "milliseconds": 144
+    },
+    {
+      "name": "Late actual generation cannot overwrite edited question",
+      "status": "PASS",
+      "milliseconds": 1709
+    },
+    {
+      "name": "Unrelated question reports insufficient evidence without invented sources",
+      "status": "PASS",
+      "milliseconds": 67
+    },
+    {
+      "name": "Market and language changes clear stale answers",
+      "status": "PASS",
+      "milliseconds": 76
+    },
+    {
+      "name": "Actual analogs use training-only Bishkek records, prices and photographs",
+      "status": "PASS",
+      "milliseconds": 7156
+    },
+    {
+      "name": "Mobile390 analog cards and sources have no horizontal overflow",
+      "status": "PASS",
+      "milliseconds": 604
+    },
+    {
+      "name": "Generation unavailable is explicit while actual retrieved analog cards remain visible",
+      "status": "PASS",
+      "milliseconds": 54
+    },
+    {
+      "name": "Kazakh generation and mobile question/source layout",
+      "status": "PASS",
+      "milliseconds": 3703
+    }
+  ],
+  "unexpected_console_or_page_errors": 0,
+  "actual_answers": [
+    {
+      "question": "Как CNN использует фотографию квартиры?",
+      "answer_mode": "generated",
+      "answer": "Фото-модель использует предварительно обученную MobileNetV3-Small (ImageNet). [K01]\n\nЭто transfer learning: ценовая часть обучена на парах фото/цена, вся CNN на квартирных ценах заново не обучалась. [K01]",
+      "source_ids": [
+        "K01"
+      ],
+      "generator": {
+        "model": "Qwen3-1.7B-Q8_0",
+        "elapsed_ms": 16611,
+        "style": "extractive"
+      }
+    },
+    {
+      "question": "Кто выиграл чемпионат мира по футболу в 2030 году?",
+      "answer_mode": "insufficient_evidence",
+      "answer": "В базе не найдено достаточно сведений для ответа на этот вопрос.",
+      "source_ids": [],
+      "generator": {
+        "model": null,
+        "elapsed_ms": 0
+      }
+    },
+    {
+      "question": "CNN суретті қалай пайдаланады?",
+      "answer_mode": "generated",
+      "answer": "Фото-модельде ImageNet арқылы алдын ала үйретілген MobileNetV3-Small қолданылады. [K02]\n\n40225 параметрі бар регрессиялық желі кескін белгілерін аудан, бөлме саны, қабат және үй қабаттарымен біріктіріп, USD бағасын есептейді. [K02]",
+      "source_ids": [
+        "K02"
+      ],
+      "generator": {
+        "model": "Qwen3-1.7B-Q8_0",
+        "elapsed_ms": 3533,
+        "style": "extractive"
+      }
+    }
+  ],
+  "analogs": {
+    "answer_mode": "generated",
+    "ids": [
+      "B-2f4341596421e305",
+      "B-84a96882487dea61",
+      "B-4ef4481251d0ca38"
+    ],
+    "prices": [
+      105000,
+      95000,
+      90480
+    ],
+    "summary": "Мұрағат хабарландыруы: 64 м², 2 бөлме, 9 қабатты үйдің 4-қабаты. [B-2f4341596421e305]\n\nМұрағат хабарландыруы: 68 м², 2 бөлме, 9 қабатты үйдің 4-қабаты. [B-84a96882487dea61]\n\nМұрағат хабарландыруы: 70 м², 2 бөлме, 9 қабатты үйдің 4-қабаты. [B-4ef4481251d0ca38]",
+    "generator": {
+      "model": "Qwen3-1.7B-Q8_0",
+      "elapsed_ms": 6701,
+      "style": "extractive"
+    },
+    "validation": {
+      "citations_and_numbers_checked": true,
+      "rejection_reason": null,
+      "semantic_entailment_guaranteed": false
+    }
+  },
+  "generator": {
+    "ready": true,
+    "model": "Qwen3-1.7B-Q8_0",
+    "loaded": false,
+    "backend": "llama.cpp / Vulkan"
+  },
+  "corpus": {
+    "documents": 28,
+    "method": "word_char_tfidf",
+    "sha256": "54c365456460f93c73b73bfb533e1d28985d73e5afe8577c2c62a6c692a51ab6"
+  },
+  "build": {
+    "status": "PASS",
+    "command": "npm run build",
+    "modules": 1751,
+    "vite_seconds": 3.75,
+    "javascript": "index-D701f8gh.js",
+    "stylesheet": "index-Coq5isJo.css"
+  },
+  "source_report": "webapp/.cache/rag-browser-2026-11-25T06-20-08-663Z/report.json",
+  "source_report_sha256": "8e5d1cbaf86a80b3b1a5cdb457c7e78d8e65cf82d66d65e0d207f01fffa15c08",
+  "source_and_build_sha256": {
+    "frontend/src/App.tsx": "708c68cbd350c26bb8e3341366df778409e4574ea45fbae16922b4ca72a6b32a",
+    "frontend/src/RagWorkspace.tsx": "fe50956d5781b0e8e2c1adcff6648dfda7a53c79aa554f466606bcd186ab46b0",
+    "frontend/src/rag.css": "db692bccee90df80f84e136844e19a5fb7b2224683af6206cd452b2d17d2bb73",
+    "tests/rag_browser.mjs": "dbd62bd7c4fde3e2e1b3feeaa94e3dffe2df2bf0e4577736006319816d50b43b",
+    "frontend/dist/index.html": "d66f57b4b21768d081171d0872d6eb0a445ca9dcb6106153dd2ad6f930bd3bbb",
+    "frontend/dist/assets/index-D701f8gh.js": "f36be8d45d14ee80a7cffb9424abf9dfe29c344ad1fea040ef116a256962389a",
+    "frontend/dist/assets/index-Coq5isJo.css": "b1a08225693be30fbf4bc5cc2f54619205c3d86b5caa85495ecccb350eda2283",
+    "rag_api.py": "de624133ba7a400851e0462d0eb905544c09106657e9b3966b8b8a7d30cca682",
+    "ml/rag_retrieval.py": "7814ce929909a7277a165cd3b1976a03afe1dab0932d7234cf55183391b9a461",
+    "ml/rag_generation.py": "e847a1ca15616b3c6becf9a7b79c2a6650f14a7334554c119e873ef2cc9aa88b",
+    "artifacts_rag_20261125/corpus.json": "54c365456460f93c73b73bfb533e1d28985d73e5afe8577c2c62a6c692a51ab6"
+  },
+  "screenshots": [
+    {
+      "path": "rag_20261125/assets/rag-answer-ru-1280.png",
+      "sha256": "51777cc9328586325a29179087f01fa6b91731acde8b9eecad8a7f80b3a13289",
+      "visual_review": "PASS; full PNG inspected, readable text and source citations, no horizontal overflow, clipping or overlay"
+    },
+    {
+      "path": "rag_20261125/assets/rag-analogs-kk-1280.png",
+      "sha256": "0df9d146f472d21643dd9a5f728b7c1e209afe9212002f7bd9dbaee125fc3200",
+      "visual_review": "PASS; full PNG inspected, readable text and source citations, no horizontal overflow, clipping or overlay"
+    },
+    {
+      "path": "rag_20261125/assets/rag-analogs-kk-390.png",
+      "sha256": "0b41c0f6a95f0af0966cdb91a3a3db0f565cf7ade8452a06e3d60a0c1d3d3f3d",
+      "visual_review": "PASS; full PNG inspected, readable text and source citations, no horizontal overflow, clipping or overlay"
+    },
+    {
+      "path": "rag_20261125/assets/rag-answer-kk-390.png",
+      "sha256": "42fb17c0bd5f4e035d6300e3c225ebfd38edadf6c4ab3a1ae36e87a7ed7dcb79",
+      "visual_review": "PASS; full PNG inspected, readable text and source citations, no horizontal overflow, clipping or overlay"
+    }
+  ],
+  "manual_answer_review": "RU exact sentences preserve pretrained CNN/not retrained on apartment prices and trained price head; KK exact sentences correctly name MobileNetV3 and40225-parameter fusion. KK analogs quote all three real train records. Extractive style explicitly visible.",
+  "earlier_attempts": [
+    {
+      "report": "webapp/.cache/rag-browser-2026-11-25T06-15-11-131Z/report.json",
+      "status": "FUNCTIONAL_PASS_INCOMPLETE_KK_ANALOG_GENERATION",
+      "passed_scenarios": 11,
+      "reason": "Original analog test checked cards but did not require real generated summary; actual KK3-source output exceeded256token bound and returned explicit evidence_only. Strengthened assertion to generated/extractive/all3IDs; generator agent raised analog-only cap512; full affected browser run passed."
+    },
+    {
+      "scope": "harness syntax preflight",
+      "reason": "Extra closing parenthesis corrected before first browser run; final node --check passed."
+    }
+  ],
+  "fault_injection": "One separate UI fallback scenario replays previously measured real analog records for identical65/2/4/9 input with summary:null and RAG_MODEL_UNAVAILABLE; no fabricated generation or inference claim. All Q&A and successful analogy scenarios used actual localLLM.",
+  "isolation": {
+    "server": "own127.0.0.1:8768",
+    "database": "temporary .cache SQLite",
+    "user_server_8765_touched": false,
+    "personal_history_touched": false,
+    "cleanup": "Edge/ownAPI closed; post-run CIM query found no llama-server.exe or Python command with8768"
+  },
+  "not_tested": [
+    "Public deployment",
+    "Fresh-machine setup",
+    "Open-ended question accuracy beyond stated scenarios",
+    "Astana analog browser generation (retriever/API tested separately by root)"
+  ]
+}

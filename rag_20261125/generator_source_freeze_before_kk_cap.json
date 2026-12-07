@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "source_sha256": {
+    "rag_generation.py": "13215f0123dbea7584f5da0d57cf813643df0941dc70c966ded628cb006ae1f8",
+    "rag_setup.py": "de15cf23195f516a16196ba662663a5b5599f1b13b59abe96ce63dccda33473d"
+  },
+  "qa_evidence": "generator_verification.json",
+  "analog_evidence": "generator_analog_verification.json",
+  "scope": "Final source differs from six-question QA run only by train_listing-specific schema/coverage branch; final branch exercised by actual three-analog test. All generation processes closed before browser handoff.",
+  "style": "extractive",
+  "semantic_guarantee": "Returned sentences must be exact allowed source excerpts with canonical citations. This verifies source membership, not universal relevance/completeness or source truth."
+}

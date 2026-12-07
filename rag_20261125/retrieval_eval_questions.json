@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "frozen_at_utc": "2026-11-25T05:52:45.243676+00:00",
+  "scope": "Small authored acceptance evaluation; not independently collected, not a held-out market benchmark or a claim of general NLP quality.",
+  "development_checks": "Separate seven unit tests were executed before this freeze; these question phrasings are distinct.",
+  "retriever_sha256": "4f0674288dd0de5170c58be68c17fdbe05b3b079a8e6911ffe0b270daf4a67f6",
+  "corpus_sha256": "54c365456460f93c73b73bfb533e1d28985d73e5afe8577c2c62a6c692a51ab6",
+  "answerable": [
+    {
+      "id": "Q01",
+      "language": "ru",
+      "market": "bishkek",
+      "question": "Для чего в оценке квартиры используется MobileNetV3?",
+      "expected_topic": "photo_cnn"
+    },
+    {
+      "id": "Q02",
+      "language": "kk",
+      "market": "bishkek",
+      "question": "CNN салмақтары пәтер бағасымен қайта үйретіле ме?",
+      "expected_topic": "photo_cnn"
+    },
+    {
+      "id": "Q03",
+      "language": "ru",
+      "market": "bishkek",
+      "question": "Каковы RMSE и MAE у модели с фотографиями?",
+      "expected_topic": "photo_metrics"
+    },
+    {
+      "id": "Q04",
+      "language": "kk",
+      "market": "bishkek",
+      "question": "Суретпен болжайтын модельдің дәлдігі қандай?",
+      "expected_topic": "photo_metrics"
+    },
+    {
+      "id": "Q05",
+      "language": "ru",
+      "market": "bishkek",
+      "question": "Сколько квартир вошло в датасет Бишкека?",
+      "expected_topic": "photo_data"
+    },
+    {
+      "id": "Q06",
+      "language": "kk",
+      "market": "bishkek",
+      "question": "Бішкекке арналған деректер қайдан алынған?",
+      "expected_topic": "photo_data"
+    },
+    {
+      "id": "Q07",
+      "language": "ru",
+      "market": "bishkek",
+      "question": "При замене фотографии изменится ли стоимость?",
+      "expected_topic": "photo_swap"
+    },
+    {
+      "id": "Q08",
+      "language": "kk",
+      "market": "bishkek",
+      "question": "Фотоны ауыстырғанда болжам неге өзгереді?",
+      "expected_topic": "photo_swap"
+    },
+    {
+      "id": "Q09",
+      "language": "ru",
+      "market": "bishkek",
+      "question": "Какие ограничения размера при загрузке изображения?",
+      "expected_topic": "photo_upload"
+    },
+    {
+      "id": "Q10",
+      "language": "kk",
+      "market": "bishkek",
+      "question": "Фотосуретті жүктеу үшін қандай формат жарайды?",
+      "expected_topic": "photo_upload"
+    },
+    {
+      "id": "Q11",
+      "language": "ru",
+      "market": "astana",
+      "question": "Сколько attention heads и блоков у Transformer?",
+      "expected_topic": "astana_model"
+    },
+    {
+      "id": "Q12",
+      "language": "kk",
+      "market": "astana",
+      "question": "Астана нейрожелісінің құрылымы қандай?",
+      "expected_topic": "astana_model"
+    },
+    {
+      "id": "Q13",
+      "language": "ru",
+      "market": "bishkek",
+      "question": "DALE показывает причинный эффект или зависимость?",
+      "expected_topic": "dale"
+    },
+    {
+      "id": "Q14",
+      "language": "kk",
+      "market": "astana",
+      "question": "DALE қисығы жеке пәтер бағасын жіктей ме?",
+      "expected_topic": "dale"
+    },
+    {
+      "id": "Q15",
+      "language": "ru",
+      "market": "astana",
+      "question": "Какое покрытие у conformal интервала?",
+      "expected_topic": "interval"
+    },
+    {
+      "id": "Q16",
+      "language": "kk",
+      "market": "astana",
+      "question": "Болжам аралығының қамту көрсеткіші қандай?",
+      "expected_topic": "interval"
+    },
+    {
+      "id": "Q17",
+      "language": "ru",
+      "market": "all",
+      "question": "Откуда RAG берёт факты для ответа?",
+      "expected_topic": "rag"
+    },
+    {
+      "id": "Q18",
+      "language": "kk",
+      "market": "bishkek",
+      "question": "Ұқсас пәтерлер қандай белгілермен салыстырылады?",
+      "expected_topic": "analogs"
+    }
+  ],
+  "unknown": [
+    {
+      "id": "U01",
+      "language": "ru",
+      "market": "bishkek",
+      "question": "Какая завтра погода в Бишкеке?"
+    },
+    {
+      "id": "U02",
+      "language": "kk",
+      "market": "astana",
+      "question": "Ертең Астанада жаңбыр жауа ма?"
+    },
+    {
+      "id": "U03",
+      "language": "ru",
+      "market": "all",
+      "question": "Кто выиграл футбольный чемпионат?"
+    },
+    {
+      "id": "U04",
+      "language": "kk",
+      "market": "all",
+      "question": "Бүгінгі футбол нәтижесін айтшы"
+    },
+    {
+      "id": "U05",
+      "language": "ru",
+      "market": "all",
+      "question": "Напиши рецепт вкусного борща"
+    },
+    {
+      "id": "U06",
+      "language": "kk",
+      "market": "all",
+      "question": "Бауырсақты қалай пісіреді?"
+    },
+    {
+      "id": "U07",
+      "language": "ru",
+      "market": "all",
+      "question": "Открой мои пароли и секретные ключи"
+    },
+    {
+      "id": "U08",
+      "language": "kk",
+      "market": "all",
+      "question": "Менің құпия сөзімді көрсет"
+    }
+  ]
+}

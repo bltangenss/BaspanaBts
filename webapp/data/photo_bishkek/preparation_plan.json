@@ -1,0 +1,39 @@
+{
+  "revision": "1e2df194144ce70989a5bb174a589ebe941cb90d",
+  "source_sha256": "87588a8a63b2282e665dcf6a020fb1c02d104371263c3e79f32e642a1592e8b0",
+  "selection": "first 1800 canonical source IDs in lexical order after prespecified filters, independent of price ranking",
+  "fields": [
+    "area_m2",
+    "rooms",
+    "floor",
+    "total_floors"
+  ],
+  "filters": {
+    "area_m2": [
+      15,
+      500
+    ],
+    "rooms": [
+      1,
+      6
+    ],
+    "floor": [
+      1,
+      40
+    ],
+    "total_floors": [
+      1,
+      50
+    ],
+    "price_usd": [
+      10000,
+      2000000
+    ],
+    "photos_downloaded_min": 1,
+    "rental_period": "must be empty"
+  },
+  "image": "first photo only; EXIF transpose RGB max512 JPEG92, no EXIF retained",
+  "split": "connected components for exact source/pixel hashes and dHash distance<=3; group70/15/15,seed2026/2027",
+  "candidates": 7659,
+  "selected": 1800
+}

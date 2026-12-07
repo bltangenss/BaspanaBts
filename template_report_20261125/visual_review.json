@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "review_date": "2026-11-25",
+  "output": "C:/Users/ASUS/Desktop/Diplomwork/docs/coursework/real-estate-dale-20261121/deliverables/Курстық_жұмыс_Baspana_үлгі_бойынша_20261125.docx",
+  "output_sha256": "75365b2e52995ef64e6fab98d35ad75151e93a7a69656a43fe9f3327c7d370fa",
+  "render_source": "final_render_v3; identical copies in template_fidelity_final/b_render",
+  "review_method": "Every final page PNG viewed at native 120 dpi; page geometry and TOC also checked against the reference and final PDF.",
+  "pages_reviewed": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50],
+  "checks": {
+    "title_and_assignment_follow_reference": "PASS",
+    "toc_readable_and_page_numbers_match": "PASS",
+    "headings_formulas_and_captions_readable": "PASS",
+    "tables_fit_and_long_table_header_repeats": "PASS",
+    "charts_and_photo_rag_screenshots_readable": "PASS",
+    "no_blank_or_clipped_content_pages": "PASS",
+    "page_numbers_and_margins_consistent": "PASS"
+  },
+  "resolved_before_final_render": [
+    "Restored a populated functional TOC with 41 entries.",
+    "Fitted the introduction on one page.",
+    "Enlarged important photo and RAG screenshot regions through native Word cropping.",
+    "Preserved original package parts by transplanting only refreshed TOC content and heading bookmarks before the final read-only render."
+  ],
+  "unresolved_layout_issues": [],
+  "scope": "Document layout and preservation only; no new model training, application regression, plagiarism or grading claim."
+}

@@ -1,0 +1,27 @@
+{
+  "features": {
+    "area_m2": 64.5,
+    "rooms": 2,
+    "current_floor": 6,
+    "total_floors": 10,
+    "year_of_construction": 2021,
+    "district": "Астана, Нура р-н",
+    "building_type": "монолитный",
+    "apartment_condition": "Не указано"
+  },
+  "prediction": {
+    "price_kzt": 43010448.11202123,
+    "interval80_low_kzt": 30814962.936250255,
+    "interval80_high_kzt": 55205933.287792206,
+    "warnings": [],
+    "supported": true,
+    "model_id": "astana-ft-d26f1542605195dd",
+    "currency": "KZT",
+    "target": "asking_price",
+    "nominal_coverage": 0.8,
+    "empirical_coverage": 0.8547486033519553
+  },
+  "model_version": "astana-ft-d26f1542605195dd",
+  "computation": "Direct inference from verified checkpoint; illustrative input, not a saved valuation or transaction",
+  "checkpoint_sha256": "602d5ef1d5f42b18ba68dea0adde04387560928b9c871d28907d4a48c26193d1"
+}

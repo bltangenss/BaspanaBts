@@ -1,0 +1,296 @@
+{
+  "experiment": "fixed California Housing MLP + first-order DALE coursework experiment",
+  "executed_at_utc": "2026-11-20T20:40:56.478374+00:00",
+  "seed": 42,
+  "dataset": {
+    "name": "California Housing",
+    "origin": "public_observational_benchmark",
+    "geography": "California, United States",
+    "source_year": 1990,
+    "unit_of_observation": "census block group; not an individual property transaction",
+    "rows": 20640,
+    "features": [
+      "MedInc",
+      "HouseAge",
+      "AveRooms",
+      "AveBedrms",
+      "Population",
+      "AveOccup",
+      "Latitude",
+      "Longitude"
+    ],
+    "feature_ranges_train": {
+      "MedInc": {
+        "min": 0.4999,
+        "max": 15.0001,
+        "q01": 1.056664,
+        "q99": 10.477275,
+        "median": 3.5521,
+        "kk": "Топтағы үй шаруашылықтарының медианалық табысы",
+        "ru": "Медианный доход домохозяйств в группе",
+        "unit": "10,000 USD/year (dataset units)"
+      },
+      "HouseAge": {
+        "min": 1.0,
+        "max": 52.0,
+        "q01": 4.0,
+        "q99": 52.0,
+        "median": 29.0,
+        "kk": "Тұрғын үйлердің медианалық жасы",
+        "ru": "Медианный возраст домов",
+        "unit": "years"
+      },
+      "AveRooms": {
+        "min": 0.8888888888888888,
+        "max": 61.8125,
+        "q01": 2.567444981213097,
+        "q99": 10.19370420452779,
+        "median": 5.223122788625345,
+        "kk": "Бір үй шаруашылығына шаққандағы орташа бөлме саны",
+        "ru": "Среднее число комнат на домохозяйство",
+        "unit": "rooms/household"
+      },
+      "AveBedrms": {
+        "min": 0.375,
+        "max": 11.410714285714286,
+        "q01": 0.8642157816005984,
+        "q99": 2.0879275754126354,
+        "median": 1.0496277915632755,
+        "kk": "Бір үй шаруашылығына шаққандағы орташа жатын бөлме саны",
+        "ru": "Среднее число спален на домохозяйство",
+        "unit": "bedrooms/household"
+      },
+      "Population": {
+        "min": 3.0,
+        "max": 35682.0,
+        "q01": 95.83,
+        "q99": 5675.360000000001,
+        "median": 1170.0,
+        "kk": "Санақ тобының халқы",
+        "ru": "Население группы переписи",
+        "unit": "persons"
+      },
+      "AveOccup": {
+        "min": 0.6923076923076923,
+        "max": 599.7142857142857,
+        "q01": 1.5554312865497075,
+        "q99": 5.45736248696559,
+        "median": 2.8162154437746834,
+        "kk": "Бір үй шаруашылығына шаққандағы орташа тұрғын саны",
+        "ru": "Среднее число жителей на домохозяйство",
+        "unit": "persons/household"
+      },
+      "Latitude": {
+        "min": 32.56,
+        "max": 41.95,
+        "q01": 32.68,
+        "q99": 40.61,
+        "median": 34.26,
+        "kk": "Географиялық ендік",
+        "ru": "Географическая широта",
+        "unit": "degrees"
+      },
+      "Longitude": {
+        "min": -124.35,
+        "max": -114.31,
+        "q01": -123.21,
+        "q99": -116.3066,
+        "median": -118.5,
+        "kk": "Географиялық бойлық",
+        "ru": "Географическая долгота",
+        "unit": "degrees"
+      }
+    },
+    "target": "median house value of census block group",
+    "target_unit": "USD",
+    "target_conversion": "sklearn target multiplied by 100000",
+    "target_max_usd": 500000.99999999994,
+    "target_at_max_count": 965,
+    "target_at_max_share": 0.04675387596899225,
+    "missing_values": 0,
+    "duplicate_feature_rows": 0,
+    "sha256": "bf3fe651ccd7a8b5e5a057cd7d054e78ec0f203c98ea0e4d9b00f6f9dcc478d4",
+    "hash_definition": "SHA256 of C-order little-endian float64 [8 feature columns, target_USD] in original sklearn row order",
+    "source_url": "https://www.dcc.fc.up.pt/~ltorgo/Regression/cal_housing.html",
+    "download_url": "https://ndownloader.figshare.com/files/5976036",
+    "loader_documentation": "https://scikit-learn.org/stable/datasets/real_world.html#california-housing-dataset"
+  },
+  "split": {
+    "method": "IID random 60/20/20; sklearn train_test_split(test_size=.2, seed), then test_size=.25 on remaining rows with same seed",
+    "temporal_validation": false,
+    "spatial_holdout": false,
+    "train": {
+      "n": 12384,
+      "index_sha256": "22bb825ca68eb525d0d99d8aaa61c50c9e826940302d7650af1050efdaec476e"
+    },
+    "validation": {
+      "n": 4128,
+      "index_sha256": "214775af0bfee2472935adc0cd04c8a789172e0f3e078c0482a7acddeed181b0"
+    },
+    "test": {
+      "n": 4128,
+      "index_sha256": "f49325648bbdaa9a1dc074fd542a395a2a3210ad1ab424da7883ac039636af9a"
+    }
+  },
+  "model_parameters": {
+    "mlp": {
+      "architecture": [
+        8,
+        64,
+        32,
+        16,
+        1
+      ],
+      "hidden_activation": "ReLU",
+      "output_activation": "linear",
+      "optimizer": "Adam",
+      "learning_rate": 0.001,
+      "weight_decay": 0.0,
+      "adam_betas": [
+        0.9,
+        0.999
+      ],
+      "adam_eps": 1e-08,
+      "batch_size": 256,
+      "max_epochs": 300,
+      "patience": 25,
+      "min_delta": 1e-06,
+      "loss": "MSE on standardized target",
+      "train_dtype": "float32",
+      "inference_dtype": "float64",
+      "standardization_fit": "training subset only",
+      "prediction_clipping": false
+    },
+    "mean": {
+      "constant": "training target mean"
+    },
+    "ridge": {
+      "alpha": 1.0,
+      "fit_intercept": true,
+      "solver": "auto",
+      "standardization_fit": "training subset only"
+    },
+    "hgb": {
+      "max_iter": 200,
+      "learning_rate": 0.1,
+      "max_leaf_nodes": 31,
+      "l2_regularization": 0.0,
+      "max_depth": null,
+      "max_bins": 255,
+      "min_samples_leaf": 20,
+      "early_stopping": false,
+      "random_state": 42
+    }
+  },
+  "training": {
+    "best_epoch": 142,
+    "epochs_executed": 167,
+    "early_stopped": true,
+    "best_validation_mse_standardized": 0.20018672943115234,
+    "elapsed_seconds": 25.84588380000787,
+    "checkpoint_selection": "minimum validation MSE with min_delta=1e-6; test never used",
+    "validation_metrics": {
+      "mae_usd": 35018.08698348959,
+      "rmse_usd": 51494.512431671494,
+      "r2": 0.806885617309452
+    },
+    "parameter_count": 3201
+  },
+  "metrics": {
+    "mean": {
+      "mae_usd": 90529.56864008072,
+      "rmse_usd": 114480.56237506811,
+      "r2": -0.00013044624474112254
+    },
+    "ridge": {
+      "mae_usd": 53329.001482775246,
+      "rmse_usd": 74948.70808622926,
+      "r2": 0.5713316272195024
+    },
+    "hgb": {
+      "mae_usd": 29881.308080033657,
+      "rmse_usd": 45039.918656865106,
+      "r2": 0.8451938054224704
+    },
+    "mlp": {
+      "mae_usd": 34926.75719061065,
+      "rmse_usd": 51766.92062053085,
+      "r2": 0.795497885390732
+    }
+  },
+  "dale": {
+    "reference": "training subset only",
+    "bins": 20,
+    "binning": "equal width on training min/max",
+    "integration": "piecewise linear integral of within-bin average derivatives",
+    "centering": "mean integrated effect at actual training observations",
+    "derivative_units": "USD per original feature unit",
+    "empty_bin_policy": "full centered effect unavailable; no interpolation across empty bins",
+    "feature_status": {
+      "MedInc": "ok",
+      "HouseAge": "ok",
+      "AveRooms": "empty_bins",
+      "AveBedrms": "empty_bins",
+      "Population": "empty_bins",
+      "AveOccup": "empty_bins",
+      "Latitude": "ok",
+      "Longitude": "ok"
+    },
+    "source": "https://proceedings.mlr.press/v189/gkolemis23a.html",
+    "prediction_interval": null
+  },
+  "runtime": {
+    "python": "3.13.9",
+    "numpy": "2.4.2",
+    "sklearn": "1.8.0",
+    "torch": "2.10.0+cpu",
+    "matplotlib": "3.10.8",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "device": "CPU",
+    "torch_threads": 2,
+    "deterministic_algorithms": true,
+    "elapsed_seconds": 29.156251099979272
+  },
+  "limitations": [
+    "1990 California census block group values are not current Kazakhstan individual-property prices.",
+    "The target is capped at 500001 USD; target censoring limits interpretation at the upper end.",
+    "A single IID random split does not establish performance on future dates or unseen geographic regions.",
+    "A single training seed does not quantify initialization variability.",
+    "DALE explains the fitted model globally; it does not prove causation or improve forecast accuracy by itself.",
+    "No prediction interval or individual confidence level is estimated.",
+    "Empty bins prevent a complete DALE curve for some sparse features; extreme ratios are retained, not silently removed.",
+    "In-range marginal features can still form unsupported joint combinations."
+  ],
+  "source_sha256": {
+    "model.py": "cc242f0a3477794523b97631322fc75467866d3723d87481319d52c111081327",
+    "train.py": "61b243602730a26f27e6a2b33b026470589d5f68f352b91d823416b8f83de28a"
+  },
+  "artifact_sha256": {
+    "model.pt": "eecbc770ed2f60a3d40e9d1789b190db8358e85cf9306d3d0923ef01f4d7988b",
+    "predictions.csv": "41d7160fe8c95c89b532d2628212795d9300fc7538a7057bf10e0794b9631e78",
+    "dale.json": "df11d37075ea687bac2e86b56a69ca9dad332c22a1f1dc21830440a377ff94f3",
+    "split_indices.json": "d49ae56480a09148b858a08f98687559eb60ea7661a80cb5c2d15ce3f1427152"
+  },
+  "training_source_sha256": {
+    "model.py": "cc242f0a3477794523b97631322fc75467866d3723d87481319d52c111081327",
+    "train.py": "b19f1dc7a53eb02401d1c7f8664d3b3148beb7b49488eb2e9bb953be4cf29397"
+  },
+  "postprocessing": {
+    "revision": "Kazakh figure labels; portable dataset cache default and explicit --data-home override",
+    "training_repeated_for_this_revision": false,
+    "predictions_and_metrics_unchanged": true,
+    "executed_training_source_snapshot": "training_source_snapshot.py",
+    "executed_training_source_snapshot_sha256": "b19f1dc7a53eb02401d1c7f8664d3b3148beb7b49488eb2e9bb953be4cf29397",
+    "code_only_revision": {
+      "change": "Training data cache defaults to prototype/.cache/california; run(data_home=...) and CLI --data-home override",
+      "training_repeated": false,
+      "reason": "I/O path only; data loader, source URL, preprocessing, split, training, weights and numerical results unchanged"
+    }
+  },
+  "figure_sha256": {
+    "learning_curve.png": "c0d93d86770fa98b92b074a419b8526e36673f621d7ac82007e003517e6f1470",
+    "model_comparison.png": "2d9612b6f0708b71d492f5f3f70e2dd8aeb3deb277b69307b7b44a7d098b622e",
+    "prediction_scatter.png": "7f31d06a7e04249accde4b996091859cc236da94b652f0fa745ddf99addd6b9a",
+    "dale_effects.png": "2b80ba066574fd1ab813bc1a69b300317c729244914e859e50d309dea6151b1d"
+  }
+}

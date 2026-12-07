@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "experiment": "Astana deep learning 20261125",
+  "mode": "main",
+  "data_sha256": "2d571de1b29c60efd16e5fcfc22e9befe8b862176ea819d777b670450d29757c",
+  "split_sha256": "82e71634d8f24d8120dc01772df5040b7a36f3d5ef0fdf2df53a6024f396fc8e",
+  "source_sha256": {
+    "deep_models.py": "90c4b3df6f38cc250eb65653ad6f9add6c6ed44e01c249c776c60d8c68503e27",
+    "deep_train.py": "d889d68668f972dea86d162f74b379d30893a9b2bb3bb2eb2d85ac5d44d6a6e6",
+    "predictor.py": "034a87e72e4477c3a81fdb7a9be8cb17e9688d0f58447d31f410d37526fa2707"
+  },
+  "runtime": {
+    "python": "3.13.9",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.4.2",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "device": "CPU",
+    "threads": 2,
+    "interop_threads": 1,
+    "deterministic_algorithms": true
+  },
+  "features": [
+    "area_m2",
+    "rooms",
+    "current_floor",
+    "total_floors",
+    "year_of_construction",
+    "district",
+    "building_type",
+    "apartment_condition"
+  ],
+  "input_dim": 23,
+  "category_sizes": [
+    7,
+    5,
+    6
+  ],
+  "preprocessor_sha256": "38fc218ff186cc2e7ebf1bc17e51800e51dfce79a5a38ae4034031179443d78c",
+  "split_counts": {
+    "train": {
+      "rows": 2143,
+      "groups": 2140
+    },
+    "validation": {
+      "rows": 535,
+      "groups": 535
+    },
+    "calibration": {
+      "rows": 359,
+      "groups": 357
+    },
+    "test": {
+      "rows": 537,
+      "groups": 536
+    }
+  },
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "families": {
+    "original_mlp": {
+      "model_config": {
+        "kind": "original_mlp"
+      },
+      "training_config": {
+        "batch_size": 128,
+        "max_epochs": 300,
+        "patience": 25,
+        "min_delta": 1e-06,
+        "optimizer": "Adam",
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "decay_parameter_groups": "all parameters including biases, normalization and embeddings",
+        "scheduler": null,
+        "gradient_clipping": null,
+        "loss": "MSE train-standardized log1p KZT"
+      }
+    },
+    "residual_mlp": {
+      "model_config": {
+        "kind": "residual_mlp",
+        "width": 96,
+        "blocks": 3,
+        "dropout": 0.1
+      },
+      "training_config": {
+        "batch_size": 128,
+        "max_epochs": 300,
+        "patience": 35,
+        "min_delta": 1e-06,
+        "optimizer": "AdamW",
+        "lr": 0.001,
+        "weight_decay": 0.001,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "decay_parameter_groups": "all parameters including biases, normalization and embeddings",
+        "scheduler": null,
+        "gradient_clipping": null,
+        "loss": "MSE train-standardized log1p KZT"
+      }
+    },
+    "transformer3_cls": {
+      "model_config": {
+        "kind": "ft_transformer",
+        "d_token": 32,
+        "heads": 4,
+        "blocks": 3,
+        "ffn_dim": 64,
+        "dropout": 0.1,
+        "attention": true,
+        "pooling": "cls"
+      },
+      "training_config": {
+        "batch_size": 128,
+        "max_epochs": 300,
+        "patience": 35,
+        "min_delta": 1e-06,
+        "optimizer": "AdamW",
+        "lr": 0.0003,
+        "weight_decay": 0.001,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "decay_parameter_groups": "all parameters including biases, normalization and embeddings",
+        "scheduler": null,
+        "gradient_clipping": null,
+        "loss": "MSE train-standardized log1p KZT"
+      }
+    },
+    "transformer1_cls": {
+      "model_config": {
+        "kind": "ft_transformer",
+        "d_token": 32,
+        "heads": 4,
+        "blocks": 1,
+        "ffn_dim": 64,
+        "dropout": 0.1,
+        "attention": true,
+        "pooling": "cls"
+      },
+      "training_config": {
+        "batch_size": 128,
+        "max_epochs": 300,
+        "patience": 35,
+        "min_delta": 1e-06,
+        "optimizer": "AdamW",
+        "lr": 0.0003,
+        "weight_decay": 0.001,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "decay_parameter_groups": "all parameters including biases, normalization and embeddings",
+        "scheduler": null,
+        "gradient_clipping": null,
+        "loss": "MSE train-standardized log1p KZT"
+      }
+    },
+    "transformer3_mean_attention": {
+      "model_config": {
+        "kind": "ft_transformer",
+        "d_token": 32,
+        "heads": 4,
+        "blocks": 3,
+        "ffn_dim": 64,
+        "dropout": 0.1,
+        "attention": true,
+        "pooling": "mean"
+      },
+      "training_config": {
+        "batch_size": 128,
+        "max_epochs": 300,
+        "patience": 35,
+        "min_delta": 1e-06,
+        "optimizer": "AdamW",
+        "lr": 0.0003,
+        "weight_decay": 0.001,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "decay_parameter_groups": "all parameters including biases, normalization and embeddings",
+        "scheduler": null,
+        "gradient_clipping": null,
+        "loss": "MSE train-standardized log1p KZT"
+      }
+    },
+    "transformer3_mean_noattention": {
+      "model_config": {
+        "kind": "ft_transformer",
+        "d_token": 32,
+        "heads": 4,
+        "blocks": 3,
+        "ffn_dim": 64,
+        "dropout": 0.1,
+        "attention": false,
+        "pooling": "mean"
+      },
+      "training_config": {
+        "batch_size": 128,
+        "max_epochs": 300,
+        "patience": 35,
+        "min_delta": 1e-06,
+        "optimizer": "AdamW",
+        "lr": 0.0003,
+        "weight_decay": 0.001,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "decay_parameter_groups": "all parameters including biases, normalization and embeddings",
+        "scheduler": null,
+        "gradient_clipping": null,
+        "loss": "MSE train-standardized log1p KZT"
+      }
+    }
+  },
+  "primary_family": "transformer3_cls",
+  "selection": {
+    "family": "predeclared transformer3_cls only",
+    "epoch_metric": "validation MSE of train-standardized log1p KZT",
+    "seed_rule": "lowest best validation MSE in primary family; exact ties choose lower seed",
+    "test_used_for_selection": false,
+    "ensemble": false
+  },
+  "data_policy": "Exact original group-disjoint split; preprocessing train only; calibration/test numeric fields not parsed by trainer",
+  "limitations": [
+    "The original holdout was examined in earlier coursework; this is a reused holdout, not a fresh prospective test.",
+    "Five seeds quantify initialization/training variability on one fixed split, not a confidence interval for future data.",
+    "Original MLP preserves Adam/patience25; other families use AdamW/patience35. Family comparison includes this recipe difference.",
+    "Depth/attention ablations are not parameter-count matched. Matched mean pooling isolates removal of self-attention, not all interactions.",
+    "FT-Transformer-inspired architecture; not an exact paper reproduction or a claim of state-of-the-art accuracy."
+  ],
+  "frozen_at_utc": "2026-11-24T19:29:40.250536+00:00"
+}

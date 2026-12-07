@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "command": "python -X utf8 -m unittest ml.tests.test_photo_model -v",
+  "tests": 7,
+  "seconds": 4.229,
+  "scope": "Decoder/feature constraints, image gradient and batch independence, tabular baseline photo independence, frozen/offline encoder, weights-only inference roundtrip and checksum guard; random-init tests are not trained-model evaluation",
+  "test_source_sha256": "29071a7eeea7748a6e39571d883cb2925876e6762e4881bd1a7ec9e1f32aaac5"
+}

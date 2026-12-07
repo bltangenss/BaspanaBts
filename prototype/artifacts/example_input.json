@@ -1,0 +1,17 @@
+{
+  "source": "first row in fixed held-out test index order; not selected by error",
+  "source_index": 20046,
+  "features": {
+    "MedInc": 1.6812,
+    "HouseAge": 25.0,
+    "AveRooms": 4.192200557103064,
+    "AveBedrms": 1.0222841225626742,
+    "Population": 1392.0,
+    "AveOccup": 3.8774373259052926,
+    "Latitude": 36.06,
+    "Longitude": -119.01
+  },
+  "observed_target_usd": 47700.0,
+  "predicted_mlp_usd": 40986.53646631041,
+  "unit_of_observation": "census block group; not an individual property transaction"
+}

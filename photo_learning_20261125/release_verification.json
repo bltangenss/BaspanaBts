@@ -1,0 +1,137 @@
+{
+  "status": "PASS",
+  "verified_at_utc": "2026-11-25T04:37:59.820502+00:00",
+  "package": {
+    "archive": "Baspana_Photo_CNN_20261125_v2.zip",
+    "bytes": 131348217,
+    "sha256": "ae57a649429eb8b28151e72652f3fc6ec7bd8d282d603dde1b02f04c5f29a523",
+    "entries": 4142,
+    "model_id": "bishkek-photo-935fa45f7974f9fa"
+  },
+  "smoke": {
+    "status": "PASS",
+    "archive": "Baspana_Photo_CNN_20261125_v2.zip",
+    "archive_sha256": "ae57a649429eb8b28151e72652f3fc6ec7bd8d282d603dde1b02f04c5f29a523",
+    "checked_at_utc": "2026-11-25T04:36:20.837100+00:00",
+    "manifest_entries_verified": 4141,
+    "legacy_runtime": {
+      "status": "PASS",
+      "http_server": "real localhost subprocess",
+      "isolated_database": true,
+      "compiled_assets": 2,
+      "dataset_rows": 3574,
+      "model_id": "astana-ft-d26f1542605195dd",
+      "selected_seed": 44,
+      "main_runs": 30,
+      "cv_runs": 30,
+      "prediction_kzt": 40136689.9808545,
+      "checks": [
+        "manifest",
+        "frontend assets",
+        "API version/research/CV",
+        "prediction",
+        "idempotent retry",
+        "save",
+        "export",
+        "immutable provenance",
+        "KK/RU printable report",
+        "standalone model inference",
+        "standalone dataset identity"
+      ],
+      "elapsed_seconds": 8.49
+    },
+    "photo_integration": {
+      "status": "PASS",
+      "real_tests": 3,
+      "output_sha256": "6feabb8f16206ad2f35b90e84704d4181c2d74468886a7a7c14c24108c4be437",
+      "scope": [
+        "actual pixel swap with fixed tabular features",
+        "filename invariance",
+        "real decoder and invalid fields",
+        "Bishkek USD metadata",
+        "no skips"
+      ]
+    },
+    "not_tested": [
+      "Fresh dependency installation on another machine",
+      "Public hosting",
+      "Future-market accuracy"
+    ]
+  },
+  "current_source_files_matching_manifest": 4120,
+  "paired_images_in_archive": 1797,
+  "unchanged_history": {
+    "rows": 6,
+    "saved_rows": 2,
+    "row_sha256": "ab0726364e5c768728b991f177423e271275dd956845107be16ff2aa89eb37a6"
+  },
+  "prior_artifacts_preserved": {
+    "releases/Baspana_Deep_Learning_20261125.zip": "386f8ac0776e6cb0e18e52ad7f38aab438dd1b2d9e09658416e276bd779924e6",
+    "deliverables/Курстық_жұмыс_Baspana_Deep_Learning_20261125.docx": "33019d20d25dee3b0709a7756caace8570c5f3dd7643caf48fe779926eeb2536",
+    "deliverables/Қорғау_Baspana_Deep_Learning_20261125.docx": "d4bf3cdbb06b8aea52d78fea7042a7830dca4b88eaa9301f1b9a0ad3c444af09"
+  },
+  "live_health": {
+    "status": "ready",
+    "model": "astana-ft-d26f1542605195dd"
+  },
+  "live_photo_model": "bishkek-photo-935fa45f7974f9fa",
+  "url": "http://127.0.0.1:8765/#photo",
+  "prepackage_evidence_sha256": "313814dfbf459f8fd6fc5cecc8882d88626d1e7f05fda5eb8c83ca9b89726efd",
+  "documents": {
+    "status": "PASS",
+    "checked_at_utc": "2026-11-25T04:33:36.920314+00:00",
+    "command": "bundled Python -X utf8 photo_learning_20261125/verify_photo_documents.py",
+    "docx_sha256": "27fea146e0772b9d121ce36b71ef3440e18d785d7274d95710b51ffd6a9a3934",
+    "pdf_sha256": "b16ccdf584bd83f2d0d6926b9d4c4cd31b199f75f5cc86f103f982e835e86b1e",
+    "pages": 4,
+    "tables": 2,
+    "figures": 1,
+    "page_text_lengths": [
+      1394,
+      1472,
+      1057,
+      1712
+    ],
+    "checks": [
+      "DOCX CRC",
+      "no hidden or tracked content",
+      "no unresolved markers",
+      "reported cohort and rounded metrics",
+      "4 nonblank rendered pages"
+    ],
+    "render": "Word COM through render_word.py and Documents render_docx.py; runtime26.1123",
+    "visual_review": {
+      "status": "PASS",
+      "reviewer": "root assistant",
+      "method": "Every final full-page PNG opened and inspected before this structural check",
+      "observed": "No clipping, overlapping text, broken glyphs or unintended blank pages",
+      "pages": [
+        {
+          "path": "photo_learning_20261125/qa_v1/page-1.png",
+          "sha256": "9a1599fa87cab21622ec6100b2d5a408293d320c05476e00b688499db6cd3118"
+        },
+        {
+          "path": "photo_learning_20261125/qa_v1/page-2.png",
+          "sha256": "6da919d9dc9dc14acba8c9af3190dd55518eb4c63e1ae5f9a67635a044b2401c"
+        },
+        {
+          "path": "photo_learning_20261125/qa_v1/page-3.png",
+          "sha256": "2fcae5d4c73409aa6d7e15fca06c70a0969fa07d8af4f918c98a9a6ace5f7c54"
+        },
+        {
+          "path": "photo_learning_20261125/qa_v1/page-4.png",
+          "sha256": "87003b36f831accac1a9aab81f16289a9c6a070fb386ffcf71edbbecb3ce77e8"
+        }
+      ]
+    },
+    "preserved_prior_reports": true
+  },
+  "note": "Post-build evidence kept outside the immutable ZIP to avoid self-referential hashes. First archive attempt retained but superseded by verified v2.",
+  "postbuild_check_correction": "First counting assertion included per-image JSON metadata; corrected to count JPEG files only. No artifact changes.",
+  "not_tested": [
+    "Fresh-machine installation",
+    "Public deployment",
+    "Future-market or other-city generalization",
+    "Grade or plagiarism score"
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "verified_on": "2026-11-21",
+  "verification_method": "Primary publisher, author preprint and official software documentation pages inspected with web tools.",
+  "topic_kk": "Терең оқыту және DALE алгоритмі негізінде жылжымайтын мүлік бағасын болжау жүйесін әзірлеу",
+  "dale_interpretation": "Differential Accumulated Local Effects; an explanation of a differentiable predictive model, not a replacement predictor or training optimizer. This interpretation remains subject to the supervisor's intended expansion of the acronym.",
+  "sources": [
+    {
+      "id": 1,
+      "authors": "Gkolemis, V.; Dalamagas, T.; Diou, C.",
+      "year": 2023,
+      "title": "DALE: Differential Accumulated Local Effects for efficient and accurate global explanations",
+      "venue": "Proceedings of the 14th Asian Conference on Machine Learning, Proceedings of Machine Learning Research 189",
+      "pages": "375–390",
+      "url": "https://proceedings.mlr.press/v189/gkolemis23a.html",
+      "full_text_url": "https://proceedings.mlr.press/v189/gkolemis23a/gkolemis23a.pdf",
+      "note": "Use the publisher's 2023 bibliographic year; conference and PDF header identify ACML 2022. Eq. 7 defines first-order DALE; Section 4.4 states assumptions for unbiasedness and uncentered variance."
+    },
+    {
+      "id": 2,
+      "authors": "Apley, D. W.; Zhu, J.",
+      "year": 2020,
+      "title": "Visualizing the Effects of Predictor Variables in Black Box Supervised Learning Models",
+      "venue": "Journal of the Royal Statistical Society Series B: Statistical Methodology, 82(4)",
+      "pages": "1059–1086",
+      "doi": "10.1111/rssb.12377",
+      "url": "https://doi.org/10.1111/rssb.12377",
+      "full_text_url": "https://arxiv.org/abs/1612.08468",
+      "note": "ALE definition, finite-difference estimator, centering, interpretation limitations with correlated features; arXiv first submission is 2016, journal version is 2020."
+    },
+    {
+      "id": 3,
+      "authors": "Pace, R. K.; Barry, R.",
+      "year": 1997,
+      "title": "Sparse spatial autoregressions",
+      "venue": "Statistics & Probability Letters, 33(3)",
+      "pages": "291–297",
+      "doi": "10.1016/S0167-7152(96)00140-X",
+      "url": "https://www.sciencedirect.com/science/article/pii/S016771529600140X",
+      "full_text_url": "https://www.spatial-statistics.com/pace_manuscripts/spletters_ms_dir/statistics_prob_lets/html/ms_sp_lets1.html",
+      "note": "Historical California housing analysis and spatial dependence context. Its reported computation is not a result of this coursework."
+    },
+    {
+      "id": 4,
+      "authors": "scikit-learn developers",
+      "year": null,
+      "title": "California Housing dataset",
+      "venue": "scikit-learn official documentation, Real world datasets",
+      "url": "https://scikit-learn.org/stable/datasets/real_world.html#california-housing-dataset",
+      "loader_url": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_california_housing.html",
+      "note": "20,640 census block groups, 1990 U.S. census, 8 numeric features, target median house value in units of USD 100,000; no missing attribute values in this processed dataset."
+    },
+    {
+      "id": 5,
+      "authors": "Gorishniy, Y.; Rubachev, I.; Khrulkov, V.; Babenko, A.",
+      "year": 2021,
+      "title": "Revisiting Deep Learning Models for Tabular Data",
+      "venue": "Advances in Neural Information Processing Systems 34",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/9d86d83f925f2149e9edb0ac3b49229c-Abstract.html",
+      "note": "Motivates comparable training/tuning protocols and strong tabular baselines; does not establish universal neural-network superiority."
+    },
+    {
+      "id": 6,
+      "authors": "Grinsztajn, L.; Oyallon, E.; Varoquaux, G.",
+      "year": 2022,
+      "title": "Why do tree-based models still outperform deep learning on typical tabular data?",
+      "venue": "Advances in Neural Information Processing Systems 35, Datasets and Benchmarks Track",
+      "url": "https://papers.nips.cc/paper_files/paper/2022/hash/0378c7692da36807bdec87ab043cdadc-Abstract.html",
+      "note": "45-dataset benchmark supporting a tree-based comparison for medium-sized tabular data. Coursework must report its measured model ranking rather than assume a neural network wins."
+    },
+    {
+      "id": 7,
+      "authors": "Kingma, D. P.; Ba, J.",
+      "year": 2014,
+      "title": "Adam: A Method for Stochastic Optimization",
+      "venue": "arXiv:1412.6980",
+      "url": "https://arxiv.org/abs/1412.6980",
+      "note": "Cited as the 2014 preprint; gradient-based optimization with adaptive moment estimates. Do not confuse Adam with DALE."
+    },
+    {
+      "id": 8,
+      "authors": "Pedregosa, F.; Varoquaux, G.; Gramfort, A.; et al.",
+      "year": 2011,
+      "title": "Scikit-learn: Machine Learning in Python",
+      "venue": "Journal of Machine Learning Research 12(85)",
+      "pages": "2825–2830",
+      "url": "https://jmlr.org/papers/v12/pedregosa11a.html",
+      "note": "Library citation. Actual installed runtime versions must be recorded separately in experiment output."
+    },
+    {
+      "id": 9,
+      "authors": "Goodfellow, I.; Bengio, Y.; Courville, A.",
+      "year": 2016,
+      "title": "Deep Learning",
+      "venue": "MIT Press",
+      "url": "https://www.deeplearningbook.org/",
+      "chapter_url": "https://www.deeplearningbook.org/contents/mlp.html",
+      "note": "Official freely readable author website; Chapter 6 covers deep feedforward networks. Bibliography verified against the authors' BibTeX entry."
+    },
+    {
+      "id": 10,
+      "authors": "PyTorch contributors",
+      "year": null,
+      "title": "Automatic differentiation package — torch.autograd",
+      "venue": "PyTorch official documentation",
+      "url": "https://docs.pytorch.org/docs/stable/autograd.html",
+      "resolved_url_on_access": "https://docs.pytorch.org/docs/2.15/autograd.html",
+      "note": "Automatic differentiation and input-gradient API reference. The stable documentation URL can change versions; this is not evidence that PyTorch 2.15 was installed or executed in the coursework. Record the actual runtime independently."
+    }
+  ],
+  "implementation_guidance": {
+    "dale_gradient": "g_ij = partial f(x_i) / partial x_j, evaluated at observed reference samples.",
+    "bin_mean": "mu_k = mean(g_ij for x_ij in [z_(k-1), z_k)); include the maximum in the final bin.",
+    "accumulation": "A_j(z_m) = sum_(k=1..m) ((z_k-z_(k-1)) * mu_k). Equal-width bins reproduce Eq. 7; unequal-width quantile bins are an explicit implementation adaptation.",
+    "within_bin": "For a continuous piecewise-linear plot, A_j(x) = sum of completed-bin effects + (x-z_(m-1))*mu_m. Document this interpolation rather than silently assigning full-bin effect at the left edge.",
+    "centering": "F_j(x) = A_j(x) - mean_i A_j(x_ij), using the same reference distribution and interpolation convention. The empirical mean of centered reference effects should be approximately zero.",
+    "chain_rule": "If z_j=(x_j-mean_j)/scale_j and f(x)=target_mean+target_scale*h(z), then df/dx_j = (target_scale/scale_j)*dh/dz_j. If y was not standardized, target_scale=1. Explain plots in original target units.",
+    "empty_bins": "Do not silently substitute zero gradient in an empty bin. Merge bins, reduce K, or report the region unsupported. Deduplicate quantile edges and handle constant features explicitly.",
+    "uncertainty": "The paper's variance sum is for the uncentered cumulative estimator under sampling assumptions. Centering introduces covariance. Do not draw a centered confidence band using the unadjusted formula, and do not label any explanation band as a predictive interval.",
+    "interpretation": "Global model effect, not a causal intervention or exact attribution for one individual prediction. Reference distribution, binning and sparse support affect the result. DALE itself does not alter predictions or improve prediction metrics."
+  },
+  "suggested_checks": [
+    "Constant predictor: all input gradients and centered effects equal zero.",
+    "Linear predictor: slopes equal known coefficients; continuous centered effect equals coefficient*(x-reference_mean).",
+    "Quadratic additive predictor: gradients match 2*x; approximation converges as bins become sufficiently narrow with adequate support.",
+    "Finite-difference gradient check away from ReLU kinks, including the full preprocessing and target inverse transform.",
+    "Reference effects have mean approximately zero; last boundary sample is included; every reference row has one bin.",
+    "Constant features, duplicate quantiles, empty/sparse bins and nonfinite inputs are handled explicitly.",
+    "Training-only scalers and bin reference data; same held-out rows and original-unit metrics for every prediction model.",
+    "Persist split seed and row indices, dataset hash, package versions, architecture, hyperparameters, validation stopping rule and actual runtime."
+  ],
+  "coursework_boundaries": [
+    "California Housing is a historical aggregate regression benchmark, not current Kazakhstan listings or individual apartment prices.",
+    "Random holdout measures within-dataset generalization; it does not establish future or geographic transfer. Add spatial holdout if implemented, otherwise state this limit.",
+    "Only independently executed coursework metrics may be presented as experiment results.",
+    "A predicted value is a model estimate, not a licensed valuation or a guaranteed sale price."
+  ]
+}

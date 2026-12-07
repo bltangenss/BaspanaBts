@@ -1,0 +1,46 @@
+{
+  "scope": "Astana asking-price ML pipeline and persisted numerical artifacts",
+  "model_id": "astana-mlp-1c393c73692a5b4a",
+  "tests": {
+    "working_directory": "webapp",
+    "command": "python -X utf8 -m unittest discover -s ml/tests -p test_*.py -v",
+    "run": 18,
+    "passed": 18,
+    "failed": 0,
+    "skipped": 0,
+    "unittest_elapsed_seconds": 0.133
+  },
+  "training": {
+    "command": "python -X utf8 -m ml.train",
+    "runs": 2,
+    "second_run_reason": "Bind API model ID to actual weights, preprocessing and calibration instead of experiment recipe alone; numerical training unchanged",
+    "seed": 42,
+    "best_epoch": 22,
+    "epochs_executed": 47,
+    "final_train_elapsed_seconds": 2.0915037999802735,
+    "final_pipeline_elapsed_seconds": 6.873876700003166,
+    "reproducibility_evidence": "reproducibility_check.json"
+  },
+  "visual_review": {
+    "individually_opened": [
+      "learning_curve.png",
+      "model_comparison.png",
+      "prediction_scatter.png",
+      "dale_area_m2.png",
+      "dale_rooms.png",
+      "dale_current_floor.png",
+      "dale_total_floors.png",
+      "dale_year_of_construction.png"
+    ],
+    "kazakh_glyphs_readable": true,
+    "visible_clipping_or_overlap": false
+  },
+  "not_tested": [
+    "Other operating systems",
+    "GPU",
+    "Future market periods",
+    "Other cities",
+    "Verified transaction prices",
+    "Individual conformal coverage guarantee"
+  ]
+}

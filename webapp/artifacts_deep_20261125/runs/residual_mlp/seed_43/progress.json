@@ -1,0 +1,41 @@
+{
+  "family": "residual_mlp",
+  "seed": 43,
+  "protocol_hash": "228745ff1218cc93ce464ce12393acd6950bceef5678589b8c7b7f60a7591685",
+  "model_config": {
+    "kind": "residual_mlp",
+    "width": 96,
+    "blocks": 3,
+    "dropout": 0.1
+  },
+  "training_config": {
+    "batch_size": 128,
+    "max_epochs": 300,
+    "patience": 35,
+    "min_delta": 1e-06,
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "decay_parameter_groups": "all parameters including biases, normalization and embeddings",
+    "scheduler": null,
+    "gradient_clipping": null,
+    "loss": "MSE train-standardized log1p KZT"
+  },
+  "parameter_count": 59041,
+  "best_epoch": 10,
+  "epochs_executed": 45,
+  "early_stopped": true,
+  "best_validation_mse_standardized_log": 0.14455370604991913,
+  "restored_validation_mse_standardized_log": 0.14455370604991913,
+  "train_mse_at_best_epoch": 0.13963228464126587,
+  "elapsed_seconds": 10.484856099999888,
+  "test_evaluated": false,
+  "best_checkpoint_sha256": "44a28f36b4e65a5dc38946724d64ae7972c5cf0fb2f569c915080cf4b94a5e71",
+  "history_sha256": "e503382fb411c51e691fc08b2441968ce3e3fe37c47ae6b388aa8e0771c30132",
+  "state": "complete"
+}

@@ -1,0 +1,66 @@
+{
+  "family": "transformer3_cls",
+  "seed": 43,
+  "outer_fold": 0,
+  "protocol_hash": "0a8ad54c4efb5f1e7eb57257d3bb90b6fb396dca86740b97f4c81abbd697e1f1",
+  "fold_protocol_hash": "4eb529adf4f06f4277efe663978f1290afc5cf5cb4afcd6f4af509263a95db22",
+  "metrics": {
+    "mae_kzt": 7553010.015563589,
+    "rmse_kzt": 13307480.505640743,
+    "r2": 0.7739470938344377
+  },
+  "outer_rows": 893,
+  "training": {
+    "family": "transformer3_cls",
+    "seed": 43,
+    "protocol_hash": "4eb529adf4f06f4277efe663978f1290afc5cf5cb4afcd6f4af509263a95db22",
+    "model_config": {
+      "kind": "ft_transformer",
+      "d_token": 32,
+      "heads": 4,
+      "blocks": 3,
+      "ffn_dim": 64,
+      "dropout": 0.1,
+      "attention": true,
+      "pooling": "cls"
+    },
+    "training_config": {
+      "batch_size": 128,
+      "max_epochs": 300,
+      "patience": 35,
+      "min_delta": 1e-06,
+      "optimizer": "AdamW",
+      "lr": 0.0003,
+      "weight_decay": 0.001,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "decay_parameter_groups": "all parameters including biases, normalization and embeddings",
+      "scheduler": null,
+      "gradient_clipping": null,
+      "loss": "MSE train-standardized log1p KZT"
+    },
+    "parameter_count": 26753,
+    "best_epoch": 107,
+    "epochs_executed": 142,
+    "early_stopped": true,
+    "best_validation_mse_standardized_log": 0.14887548983097076,
+    "restored_validation_mse_standardized_log": 0.14887548983097076,
+    "train_mse_at_best_epoch": 0.13980509340763092,
+    "elapsed_seconds": 101.698418699998,
+    "test_evaluated": false,
+    "best_checkpoint_sha256": "0dab8e5db22770b6fc9e0453aa98aa69c10d41fa6d11489f1554895bf37f2910",
+    "history_sha256": "26b96493a8da128d9a7cd45f7d1e39fb084524adf7eebe874fa3c438dddb634a"
+  },
+  "checkpoint_sha256": "0dab8e5db22770b6fc9e0453aa98aa69c10d41fa6d11489f1554895bf37f2910",
+  "preprocessor_sha256": "ae2bca506de8015b1eb64f6ae141be433835e90d4bbef7b473fc97feaab72bc0",
+  "unseen_outer_category_counts": {
+    "district": 0,
+    "building_type": 0,
+    "apartment_condition": 0
+  },
+  "predictions_sha256": "eb480ddb6a23f413ab82ef6ab0d7b95e27dd16f5bdabe772729ad3c636e0a014",
+  "outer_results_used_for_selection": false
+}

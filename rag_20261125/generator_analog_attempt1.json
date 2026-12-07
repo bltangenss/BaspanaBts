@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-11-25T06:11:32.844246+00:00",
+  "question": "Кратко сравни эти похожие квартиры по указанным характеристикам и ценам объявлений.",
+  "features": {
+    "area_m2": 69,
+    "rooms": 3,
+    "floor": 1,
+    "total_floors": 2
+  },
+  "sources": [
+    {
+      "id": "B-94558b24d137ce5a",
+      "title": "Аналог Бишкека · 94558b24d137ce5a",
+      "text": "Архивное объявление: 65 м², 3 комнат, этаж 1 из 2. Цена предложения 160000 USD. Объект только из train. Это не подтверждённая сделка и не новая оценка.",
+      "source_type": "train_listing",
+      "source_ref": "webapp/data/photo_bishkek/records.json#id=94558b24d137ce5a",
+      "market": "bishkek",
+      "language": "ru",
+      "topic": "analogs",
+      "source_url": null
+    },
+    {
+      "id": "B-8c8a0440e46d91ab",
+      "title": "Аналог Бишкека · 8c8a0440e46d91ab",
+      "text": "Архивное объявление: 68 м², 3 комнат, этаж 1 из 3. Цена предложения 95000 USD. Объект только из train. Это не подтверждённая сделка и не новая оценка.",
+      "source_type": "train_listing",
+      "source_ref": "webapp/data/photo_bishkek/records.json#id=8c8a0440e46d91ab",
+      "market": "bishkek",
+      "language": "ru",
+      "topic": "analogs",
+      "source_url": null
+    },
+    {
+      "id": "B-eaf89dfa41c0fb9f",
+      "title": "Аналог Бишкека · eaf89dfa41c0fb9f",
+      "text": "Архивное объявление: 78 м², 3 комнат, этаж 2 из 2. Цена предложения 72000 USD. Объект только из train. Это не подтверждённая сделка и не новая оценка.",
+      "source_type": "train_listing",
+      "source_ref": "webapp/data/photo_bishkek/records.json#id=eaf89dfa41c0fb9f",
+      "market": "bishkek",
+      "language": "ru",
+      "topic": "analogs",
+      "source_url": null
+    }
+  ],
+  "response": {
+    "text": "Архивное объявление: 65 м², 3 комнат, этаж 1 из 2. [B-94558b24d137ce5a]\n\nЦена предложения 160000 USD. [B-94558b24d137ce5a]\n\nОбъект только из train. [B-94558b24d137ce5a]",
+    "model": "Qwen3-1.7B-Q8_0",
+    "elapsed_ms": 24336,
+    "usage": {
+      "completion_tokens": 118,
+      "prompt_tokens": 627,
+      "total_tokens": 745,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "local": true,
+    "generated": true,
+    "backend": "llama.cpp / Vulkan",
+    "sources_provided": [
+      "B-94558b24d137ce5a",
+      "B-8c8a0440e46d91ab",
+      "B-eaf89dfa41c0fb9f"
+    ],
+    "style": "extractive",
+    "selected_excerpts": [
+      "Архивное объявление: 65 м², 3 комнат, этаж 1 из 2. [B-94558b24d137ce5a]",
+      "Цена предложения 160000 USD. [B-94558b24d137ce5a]",
+      "Объект только из train. [B-94558b24d137ce5a]"
+    ],
+    "raw_generation": "{\n  \"sentences\": [\n    \"Архивное объявление: 65 м², 3 комнат, этаж 1 из 2. [B-94558b24d137ce5a]\",\n    \"Цена предложения 160000 USD. [B-94558b24d137ce5a]\",\n    \"Объект только из train. [B-94558b24d137ce5a]\"]\n}",
+    "constraint": "JSON-schema enum of complete source sentences; exact membership verified"
+  },
+  "scope": "Actual train-only numeric analog retrieval followed by actual constrained local neural selection",
+  "engine_closed": true
+}

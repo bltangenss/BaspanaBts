@@ -1,0 +1,445 @@
+{
+  "created_at_utc": "2026-11-22T19:03:30.940561+00:00",
+  "entries": [
+    {
+      "path": "webapp/.gitignore",
+      "bytes": 84,
+      "sha256": "8d9e812410b609706ef8fc3149aca67ee7b48d0b1d874103c84560565ab90b25"
+    },
+    {
+      "path": "webapp/artifacts/api_review.json",
+      "bytes": 3972,
+      "sha256": "359961c22aa0577a12ab26c893772eee58772558dff769c120dda60abddaeee3"
+    },
+    {
+      "path": "webapp/artifacts/browser_verification.json",
+      "bytes": 2962,
+      "sha256": "780bf76b56a4a2d692228330ef5d9d74266545522fa69f66681a8c27014e20e8"
+    },
+    {
+      "path": "webapp/artifacts/calibration_predictions.csv",
+      "bytes": 27973,
+      "sha256": "18cc6d7044bfcd1c322ff0588b722b3c6545f128f43e830712d1a00fb85dd484"
+    },
+    {
+      "path": "webapp/artifacts/dale.json",
+      "bytes": 19693,
+      "sha256": "69d1cbd2bbee233df659b2263426ce5522a9486f621e214631cb0bc691bd400c"
+    },
+    {
+      "path": "webapp/artifacts/dale_area_m2.png",
+      "bytes": 35488,
+      "sha256": "f5497b41fe322abecfcc1bdf4b238a028905647d37aab0b7c178e1a45c185a68"
+    },
+    {
+      "path": "webapp/artifacts/dale_current_floor.png",
+      "bytes": 37254,
+      "sha256": "f1b7f64fe15209a5efb93cfd25f0bbf2baff8c655fbc6cade7927d53d5d3f36c"
+    },
+    {
+      "path": "webapp/artifacts/dale_rooms.png",
+      "bytes": 32824,
+      "sha256": "6cca4ac2bfa78fe5a5c832e77e3d9a7e21ab5a38ee14be9f6382d1a2d753b258"
+    },
+    {
+      "path": "webapp/artifacts/dale_total_floors.png",
+      "bytes": 38375,
+      "sha256": "498712dbe677a8a67ea0428c017f03fe0deeaad734721ab5f918cd6a16754f5f"
+    },
+    {
+      "path": "webapp/artifacts/dale_year_of_construction.png",
+      "bytes": 33802,
+      "sha256": "492fa492c790c4d9d3e4bb201dee48a3b6893b8cf0955d0393d82087536030d1"
+    },
+    {
+      "path": "webapp/artifacts/data_preparation_verification.json",
+      "bytes": 4420,
+      "sha256": "18eb42fa15527932d40b78d0b34bc573c03e4d7248c7ba2f3267fc16018d1a51"
+    },
+    {
+      "path": "webapp/artifacts/example_input.json",
+      "bytes": 765,
+      "sha256": "05154790d0572e8825d05ea01003ed96ef60e7c59c4d89442ccadc0d5f11569f"
+    },
+    {
+      "path": "webapp/artifacts/learning_curve.png",
+      "bytes": 44462,
+      "sha256": "0a6b478b64c1fd496198eb5251d35c5830772cc7249add342830ddf38ce6422b"
+    },
+    {
+      "path": "webapp/artifacts/metadata.json",
+      "bytes": 95706,
+      "sha256": "c59453c7d2dd8787bbdfc9d9a54b05f08db5774e5b8eb19862f441a21fdc79a5"
+    },
+    {
+      "path": "webapp/artifacts/metrics.json",
+      "bytes": 3310,
+      "sha256": "8244ce5a9f31a664bb4815f476fbacaa79bedf08de7a6107e7d514d73d4d9762"
+    },
+    {
+      "path": "webapp/artifacts/ml_verification.json",
+      "bytes": 1423,
+      "sha256": "4a75834edc6a402ce9d2da5bcf4f94358cde31355360375fe9bed65bf0bd1717"
+    },
+    {
+      "path": "webapp/artifacts/model.pt",
+      "bytes": 205809,
+      "sha256": "c5a9ea734bccd12f2d1957d4822ce5cca44feae4bed498ee88800d79da8ad923"
+    },
+    {
+      "path": "webapp/artifacts/model_comparison.png",
+      "bytes": 22662,
+      "sha256": "c8fd1d94ea24c683f86a2e29bc72317087e39d15fc3b38860fe5a0e72760fc38"
+    },
+    {
+      "path": "webapp/artifacts/prediction_scatter.png",
+      "bytes": 50018,
+      "sha256": "60aaa11955f9bc44c302fcd9eb1f7dbd42d1fb2702f08d9ee9c9f218199bb35b"
+    },
+    {
+      "path": "webapp/artifacts/predictions.csv",
+      "bytes": 91645,
+      "sha256": "e9007bf0e80434d36b36142b235fd7127bd6f53f8fdac6795366eef3c4099744"
+    },
+    {
+      "path": "webapp/artifacts/reproducibility_check.json",
+      "bytes": 144,
+      "sha256": "46e21defae8f8fd9520c261e5f7a7f2c66acbf6c799baf24464046587a75345f"
+    },
+    {
+      "path": "webapp/artifacts/results.json",
+      "bytes": 14872,
+      "sha256": "dc5108d2b1ff72a1a0d74c1343571093b8a8d1d77d4a70e256b94fcbbd9a1672"
+    },
+    {
+      "path": "webapp/artifacts/split_indices.json",
+      "bytes": 317359,
+      "sha256": "82e71634d8f24d8120dc01772df5040b7a36f3d5ef0fdf2df53a6024f396fc8e"
+    },
+    {
+      "path": "webapp/artifacts/training_history.csv",
+      "bytes": 2099,
+      "sha256": "ceb2ad8b29dd9bb146ced5671495b2d144f6bc337c4aa65062ef13ddccf848fc"
+    },
+    {
+      "path": "webapp/artifacts/web_comparison_20261122.jpg",
+      "bytes": 60667,
+      "sha256": "fd683b3e6acf6822f5397d14e2f050e4a9421f3691012ec704994ff91d65b5f0"
+    },
+    {
+      "path": "webapp/artifacts/web_estimate.jpg",
+      "bytes": 66744,
+      "sha256": "e178ac7eb789ba3004072112e7f71c9e6b28c3768a738481ce0f2ab18611c23f"
+    },
+    {
+      "path": "webapp/data/data.csv",
+      "bytes": 694932,
+      "sha256": "2d571de1b29c60efd16e5fcfc22e9befe8b862176ea819d777b670450d29757c"
+    },
+    {
+      "path": "webapp/data/metadata.json",
+      "bytes": 7060,
+      "sha256": "1a9c3b72c77561241c21b2276ed4dea4ddabbc99bdb21bbacaba81ea898b36a7"
+    },
+    {
+      "path": "webapp/data/PREPARATION.txt",
+      "bytes": 8224,
+      "sha256": "aa09d2bb1b8a8939994e687130e43dae7a6f215bfc105a7886f770da8393ceff"
+    },
+    {
+      "path": "webapp/data/prepare_data.py",
+      "bytes": 8781,
+      "sha256": "91b6330e301c35d223b0aa1487958899e3b530b3f3a8f0af864cc1a6714766f7"
+    },
+    {
+      "path": "webapp/data/research.json",
+      "bytes": 5931,
+      "sha256": "5fb20dad1e1eda14ac0e193c7befe1405bf4fa0f3290d7509508775d580ba3fb"
+    },
+    {
+      "path": "webapp/frontend/dist/assets/index-C0c6nABT.js",
+      "bytes": 270935,
+      "sha256": "755657cfa108f43cda48fd0a52a5b6113dfb4879bbcc98732b5b839bd882a0a3"
+    },
+    {
+      "path": "webapp/frontend/dist/assets/index-Dwv19YrP.css",
+      "bytes": 38195,
+      "sha256": "5ed59076ad58c2da5b5f93526bd1b3a4aeefaa56633dcd0b20b6da84b5ffa40a"
+    },
+    {
+      "path": "webapp/frontend/dist/assets/onest-cyrillic-ext-wght-normal-DOFToQv1.woff2",
+      "bytes": 10540,
+      "sha256": "268f03691b3d06e57abcf20f9277e314ea8784298983aab5b40c1b91965027e1"
+    },
+    {
+      "path": "webapp/frontend/dist/assets/onest-cyrillic-wght-normal-DayYxulF.woff2",
+      "bytes": 15860,
+      "sha256": "68e5e01d6265bd68967746d4f5a9d18d0e6cbb5d15583c7082d6384ab1229b27"
+    },
+    {
+      "path": "webapp/frontend/dist/assets/onest-latin-ext-wght-normal-QAhDxQuo.woff2",
+      "bytes": 28452,
+      "sha256": "14e7d3079b75860e2ab50efc6c318c398fdb46ede9b56e625f12ae70a3c5d9a4"
+    },
+    {
+      "path": "webapp/frontend/dist/assets/onest-latin-wght-normal-Dun_Rd-l.woff2",
+      "bytes": 33760,
+      "sha256": "052df74533250c2e0ca0c4bdd32de594e107d99c1648e63820ef9c6142067828"
+    },
+    {
+      "path": "webapp/frontend/dist/assets/onest-math-wght-normal-Bl4ZGkZl.woff2",
+      "bytes": 25480,
+      "sha256": "c74952a8c0c8c558c4f879f83773cf529d11350609f7073f5b2c5999dec46041"
+    },
+    {
+      "path": "webapp/frontend/dist/assets/onest-symbols-wght-normal-DxQzqQfC.woff2",
+      "bytes": 18168,
+      "sha256": "2ec2d45d2ec0770e2c18cba2dba5126cf2dcff181d23ad192e9fffeb4af4b0b6"
+    },
+    {
+      "path": "webapp/frontend/dist/assets/onest-vietnamese-wght-normal-BBxOatbv.woff2",
+      "bytes": 12400,
+      "sha256": "d852d4d094a3a46d701d16245deb7ca83b16b5bd69e20aa0aba089392ad69474"
+    },
+    {
+      "path": "webapp/frontend/dist/favicon.svg",
+      "bytes": 320,
+      "sha256": "9f71e5687b028cf958deadad743a8b5155e120206500c02b5c31c1c6518370e4"
+    },
+    {
+      "path": "webapp/frontend/dist/index.html",
+      "bytes": 723,
+      "sha256": "22df82696066af854823ba965e6290860c7a76ec2d22b787a92338de90ceb280"
+    },
+    {
+      "path": "webapp/frontend/dist/Onest-OFL.txt",
+      "bytes": 4378,
+      "sha256": "a2a09da98a3d0d1ec79fc2d6deeac748b20a8153e26699552e7b59b5a40b63a3"
+    },
+    {
+      "path": "webapp/frontend/index.html",
+      "bytes": 625,
+      "sha256": "bec1b3d4fb9603440634cf076c4b13b8b938221371ddfce733df80615138d891"
+    },
+    {
+      "path": "webapp/frontend/package-lock.json",
+      "bytes": 67344,
+      "sha256": "9c89875c12ae67cb2f9d7949a72c6742fb81de8850ba74854cbb6e63318e08e5"
+    },
+    {
+      "path": "webapp/frontend/package.json",
+      "bytes": 723,
+      "sha256": "8ef9ddc7605a34ae6d81ab573c46e9aca1ae4598ba8baa048eed94a1012fc547"
+    },
+    {
+      "path": "webapp/frontend/public/favicon.svg",
+      "bytes": 320,
+      "sha256": "9f71e5687b028cf958deadad743a8b5155e120206500c02b5c31c1c6518370e4"
+    },
+    {
+      "path": "webapp/frontend/public/Onest-OFL.txt",
+      "bytes": 4378,
+      "sha256": "a2a09da98a3d0d1ec79fc2d6deeac748b20a8153e26699552e7b59b5a40b63a3"
+    },
+    {
+      "path": "webapp/frontend/README.md",
+      "bytes": 4422,
+      "sha256": "dcae7c7d581168ab1b509dc81d13cc567a938aacb74d01329786659e45f02d37"
+    },
+    {
+      "path": "webapp/frontend/src/api.ts",
+      "bytes": 7625,
+      "sha256": "4074c26bf69b48c457baacfc5ad0b2db663ac86620698132d41e6100287fc135"
+    },
+    {
+      "path": "webapp/frontend/src/App.tsx",
+      "bytes": 85153,
+      "sha256": "6556b16e24d7dcc3237413917d1e42f039cc6b2563c2dae7bfd441f5e14e81df"
+    },
+    {
+      "path": "webapp/frontend/src/formState.ts",
+      "bytes": 4017,
+      "sha256": "aa28864d36d21e81539ee933943474d37cbc56f45deb197482a018e41d38fdd5"
+    },
+    {
+      "path": "webapp/frontend/src/main.tsx",
+      "bytes": 275,
+      "sha256": "944b8c430e4fbb9a620d68c550ca0c6610dce4db238745237be54f5ff1fa2f5e"
+    },
+    {
+      "path": "webapp/frontend/src/SavedWorkspace.tsx",
+      "bytes": 19127,
+      "sha256": "6246a5e213e88d3f960b226d5deac65dcf67fe260f4f6c84660ee9f5f27e2f68"
+    },
+    {
+      "path": "webapp/frontend/src/styles.css",
+      "bytes": 44935,
+      "sha256": "5be86a7dac8849721022d60a4ed4f6975e0bf9a5e913bd3c40c0dfac8e55eb15"
+    },
+    {
+      "path": "webapp/frontend/tsconfig.json",
+      "bytes": 379,
+      "sha256": "bebe702b9adbc00a54d78160d060ada5335428325e0210eb2fed767d77ac9f7b"
+    },
+    {
+      "path": "webapp/frontend/vite.config.ts",
+      "bytes": 406,
+      "sha256": "20258aa710bc72d1d2d254971f927eef05cb36cc05dfb3fa1a726544b2770de6"
+    },
+    {
+      "path": "webapp/install.cmd",
+      "bytes": 468,
+      "sha256": "634249689fb17f774ec992670b50661ef10aeed09a14c39bc59576ebbb9e7a52"
+    },
+    {
+      "path": "webapp/ml/__init__.py",
+      "bytes": 148,
+      "sha256": "08e9d84b8e0da9b2abc09da551f07e2c357c1c7c723d1edd18a38a71fa894847"
+    },
+    {
+      "path": "webapp/ml/dale.py",
+      "bytes": 3300,
+      "sha256": "6ac9a4bedf6e249138f99cb94e3ef80eaed3333d55255aeb0f611415ac00c982"
+    },
+    {
+      "path": "webapp/ml/predictor.py",
+      "bytes": 12579,
+      "sha256": "034a87e72e4477c3a81fdb7a9be8cb17e9688d0f58447d31f410d37526fa2707"
+    },
+    {
+      "path": "webapp/ml/README.md",
+      "bytes": 10211,
+      "sha256": "0fe8067d178c0e0db686876243041cd26e264b13794fce299a33de92fd53bbfa"
+    },
+    {
+      "path": "webapp/ml/requirements.txt",
+      "bytes": 80,
+      "sha256": "169e37c68b681a163dc78c00a5c750cc2366b6f42a1f7755a8a7b595f69aaf6d"
+    },
+    {
+      "path": "webapp/ml/tests/test_artifacts.py",
+      "bytes": 4699,
+      "sha256": "ffcdf68a7a66991070340815d6744bf106942b573efd5b0ed47af6b496e88d02"
+    },
+    {
+      "path": "webapp/ml/tests/test_model.py",
+      "bytes": 8331,
+      "sha256": "079741ff4d152e90e9e9ee4e307e1b9642c16171d1713fa2ee447b404d2433d0"
+    },
+    {
+      "path": "webapp/ml/train.py",
+      "bytes": 25151,
+      "sha256": "5c372e4b1cc586f58f964db5d2904235acc6561b77c81093f186c7fde29e9e40"
+    },
+    {
+      "path": "webapp/README.txt",
+      "bytes": 10454,
+      "sha256": "70debe0a769b02d0f4443a2faa5a1685584032574667d5f7d7db962557582b63"
+    },
+    {
+      "path": "webapp/requirements.txt",
+      "bytes": 144,
+      "sha256": "9a0e5702c1f535b8a5fadd6da8d8bbc2ececdaba64635954c613fd69f609329a"
+    },
+    {
+      "path": "webapp/run.py",
+      "bytes": 1403,
+      "sha256": "294b44aafbeda1242a810dbdb8db1612b999aa6c4b7b3dce719eac4160d2ff33"
+    },
+    {
+      "path": "webapp/server.py",
+      "bytes": 46671,
+      "sha256": "72bafa3b399b3d96edd18713e2ede211fdd4617ab560ff3e23eeeb1bb4e85b9c"
+    },
+    {
+      "path": "webapp/start.cmd",
+      "bytes": 168,
+      "sha256": "d1e133efcf5e2f5c7d290135b3a627563df1327ca5af7cede9855db112518bb3"
+    },
+    {
+      "path": "webapp/tests/browser.mjs",
+      "bytes": 30151,
+      "sha256": "22cf04e8d5d4d16f7fcfe125fc9dd0e2e68131b279c094a3711d148aeba98139"
+    },
+    {
+      "path": "webapp/tests/test_api.py",
+      "bytes": 21445,
+      "sha256": "c0bb456748ab3126116b498d691dff551fd2d6201a705924f523d4ef2c38e7d7"
+    },
+    {
+      "path": "Baspana.cmd",
+      "bytes": 39,
+      "sha256": "a6576232703a799b80c02449f677b5017389e5df1496598051df453f502c3d90"
+    },
+    {
+      "path": "manuscript_web.json",
+      "bytes": 79275,
+      "sha256": "2ed7290d2c4eb43510653fbe81afa137f7c3ae50cd85f048e5b2d4005dbcb221"
+    },
+    {
+      "path": "defense_web_kk.json",
+      "bytes": 23437,
+      "sha256": "79736d6a1b53a036c56f445420e98e2e3f958727dfad448adb72f43cd390e591"
+    },
+    {
+      "path": "build_web_documents.py",
+      "bytes": 17414,
+      "sha256": "b66b6ebaf7bd19819157edcbf5cc31368182e541a4a3a805c3d1204dbb27864e"
+    },
+    {
+      "path": "build_documents.py",
+      "bytes": 22740,
+      "sha256": "4b3944807cb3e226d2ee684e841b63003ac3a580a2e45aecd5c2e4d803d4cf0a"
+    },
+    {
+      "path": "research_sources.json",
+      "bytes": 9669,
+      "sha256": "de2c0fffed330882b398bef36bee17215f78ccab2d5c18872923146032ae2983"
+    },
+    {
+      "path": "verification_web.json",
+      "bytes": 2877,
+      "sha256": "54f60cbf92e333b3e3cfcbec3a2a50c2148f613fd2f7fa99ba4607f172d5f7c3"
+    },
+    {
+      "path": "verification_web_20261122.json",
+      "bytes": 5155,
+      "sha256": "275207f5c01a615e71618bf784408b4f4e7113989e6bc2bad2bdd025e404613d"
+    },
+    {
+      "path": "README_BASPANA.txt",
+      "bytes": 5133,
+      "sha256": "45b45541f6a0734b057d4b863c064f396c624982e39f98e33f6df8e7fe81e4b6"
+    },
+    {
+      "path": "Жаңартулар_20261122.txt",
+      "bytes": 10805,
+      "sha256": "2bf6b151feacbb2c2bcc580febcfea01d85a652b222516b2e7cd08b64f46dc47"
+    },
+    {
+      "path": "requirements-documents.txt",
+      "bytes": 19,
+      "sha256": "deedabb4d330d1bf0a213c0bc594ad765f91248be7e7ed0d3cae8f8a80286db5"
+    },
+    {
+      "path": "package_web.py",
+      "bytes": 2902,
+      "sha256": "d4a693969d89185d9f999aa38f09b0d44b149279acae15fabc911ab1cda2505d"
+    },
+    {
+      "path": "smoke_package.py",
+      "bytes": 4196,
+      "sha256": "dbb9aad5ba9dc4e0c400d65c233449caff80ebb816395aff5a49f52850be0d8f"
+    },
+    {
+      "path": "deliverables/Курстық_жұмыс_Baspana_Астана_DALE.docx",
+      "bytes": 315339,
+      "sha256": "04594cede471e1b69a47915b1d1a2d34ed160585118c36fa3096c149398721a7"
+    },
+    {
+      "path": "deliverables/Қорғау_Baspana_Астана_DALE.docx",
+      "bytes": 44324,
+      "sha256": "cf187127d7caf214c583829f118ad9dd5e394d38f766c965b2128da2372c091d"
+    }
+  ]
+}

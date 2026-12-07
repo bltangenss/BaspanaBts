@@ -1,0 +1,19 @@
+{
+  "protocol_hash": "228745ff1218cc93ce464ce12393acd6950bceef5678589b8c7b7f60a7591685",
+  "state": "selection_frozen_before_finalization",
+  "mode": "main",
+  "family": "transformer3_cls",
+  "seed": 44,
+  "best_checkpoint": "runs/transformer3_cls/seed_44/best.pt",
+  "best_checkpoint_sha256": "017ab795f3cb6facaaec345128fd80be9554d9379d2be68545f81c6138ee7ea6",
+  "best_validation_mse_standardized_log": 0.13467270135879517,
+  "rule": {
+    "family": "predeclared transformer3_cls only",
+    "epoch_metric": "validation MSE of train-standardized log1p KZT",
+    "seed_rule": "lowest best validation MSE in primary family; exact ties choose lower seed",
+    "test_used_for_selection": false,
+    "ensemble": false
+  },
+  "frozen_at_utc": "2026-11-24T20:01:57.472791+00:00",
+  "test_evaluated": false
+}

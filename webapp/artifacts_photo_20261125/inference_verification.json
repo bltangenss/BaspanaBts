@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "model_id": "bishkek-photo-935fa45f7974f9fa",
+  "threads": 2,
+  "load_seconds": 0.49594059999799356,
+  "warm_inference_seconds": [
+    0.049595300006330945,
+    0.04832889999670442,
+    0.04925769999681506,
+    0.046849799997289665,
+    0.044025700000929646
+  ],
+  "median_warm_inference_seconds": 0.04832889999670442,
+  "features_fixed": {
+    "area_m2": 69.0,
+    "rooms": 3.0,
+    "floor": 1.0,
+    "total_floors": 2.0
+  },
+  "photo_one": {
+    "model_id": "bishkek-photo-935fa45f7974f9fa",
+    "price_usd": 87268.1171875,
+    "tabular_price_usd": 98905.125,
+    "photo_sha256": "85402576d7c441cff88c59705ac8ebc9708809023a89a825b88326af5a7ce98d",
+    "currency": "USD",
+    "warnings_kk": [
+      "Бұл Бішкек хабарландырулары бойынша зерттеу моделі; Астана бағасы емес. Фотоның жарамдылығы автоматты түрде расталмайды."
+    ],
+    "warnings_ru": [
+      "Исследовательская модель объявлений Бишкека, не оценка Астаны. Пригодность фотографии автоматически не подтверждается."
+    ]
+  },
+  "photo_two": {
+    "model_id": "bishkek-photo-935fa45f7974f9fa",
+    "price_usd": 89965.203125,
+    "tabular_price_usd": 98905.125,
+    "photo_sha256": "c0295d77b32ac5068101db8c3b3409b3753dfd5b47eedc92e90d2ba99e289c32",
+    "currency": "USD",
+    "warnings_kk": [
+      "Бұл Бішкек хабарландырулары бойынша зерттеу моделі; Астана бағасы емес. Фотоның жарамдылығы автоматты түрде расталмайды."
+    ],
+    "warnings_ru": [
+      "Исследовательская модель объявлений Бишкека, не оценка Астаны. Пригодность фотографии автоматически не подтверждается."
+    ]
+  },
+  "photo_change_usd": 2697.0859375,
+  "tabular_baseline_unchanged": true,
+  "deterministic_repeat": true,
+  "cnn": {
+    "name": "MobileNetV3-Small / ImageNet-1K",
+    "frozen": true,
+    "frozen_parameters": 927008,
+    "trainable_parameters": 40225
+  },
+  "bundle_sha256": "8dba181f76cacb79387562870f2b1f74ed7ebdbf54b0f5d3e54d0d3152df440e",
+  "not_claimed": [
+    "causal renovation premium",
+    "Astana valuation",
+    "image suitability classifier"
+  ]
+}

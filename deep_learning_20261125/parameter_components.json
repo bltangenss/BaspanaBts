@@ -1,0 +1,43 @@
+{
+  "model_id": "astana-ft-d26f1542605195dd",
+  "checkpoint_sha256": "602d5ef1d5f42b18ba68dea0adde04387560928b9c871d28907d4a48c26193d1",
+  "method": "sum(parameter.numel()) on loaded deployed checkpoint modules",
+  "components": [
+    {
+      "component": "tokenizer",
+      "label_kk": "Сегіз белгінің токенизаторы",
+      "parameters": 992
+    },
+    {
+      "component": "cls_token",
+      "label_kk": "CLS векторы",
+      "parameters": 32
+    },
+    {
+      "component": "block_1",
+      "label_kk": "Назар блогы 1",
+      "parameters": 8544
+    },
+    {
+      "component": "block_2",
+      "label_kk": "Назар блогы 2",
+      "parameters": 8544
+    },
+    {
+      "component": "block_3",
+      "label_kk": "Назар блогы 3",
+      "parameters": 8544
+    },
+    {
+      "component": "final_norm",
+      "label_kk": "Шығыс LayerNorm",
+      "parameters": 64
+    },
+    {
+      "component": "head",
+      "label_kk": "Сызықтық шығыс",
+      "parameters": 33
+    }
+  ],
+  "total_parameters": 26753
+}

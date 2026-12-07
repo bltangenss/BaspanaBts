@@ -1,0 +1,80 @@
+{
+  "checked_at_utc": "2026-11-24T20:40:38.782185+00:00",
+  "archive_name": "Baspana_Deep_Learning_20261125.zip",
+  "archive_sha256": "386f8ac0776e6cb0e18e52ad7f38aab438dd1b2d9e09658416e276bd779924e6",
+  "status": "PASS",
+  "not_tested": [
+    "Installing dependencies on a different computer",
+    "Public deployment"
+  ],
+  "manifest_entries_verified": 477,
+  "checks": {
+    "status": "PASS",
+    "http_server": "real localhost subprocess",
+    "isolated_database": true,
+    "compiled_assets": 2,
+    "dataset_rows": 3574,
+    "model_id": "astana-ft-d26f1542605195dd",
+    "selected_seed": 44,
+    "main_runs": 30,
+    "cv_runs": 30,
+    "prediction_kzt": 40136689.9808545,
+    "checks": [
+      "manifest",
+      "frontend assets",
+      "API version/research/CV",
+      "prediction",
+      "idempotent retry",
+      "save",
+      "export",
+      "immutable provenance",
+      "KK/RU printable report",
+      "standalone model inference",
+      "standalone dataset identity"
+    ],
+    "elapsed_seconds": 9.975
+  },
+  "own_server_terminated": true,
+  "notebook": {
+    "status": "PASS",
+    "command": "python -X utf8 execute_notebook.py --require-results",
+    "passed_cells": 16,
+    "failed_cells": 0,
+    "guards": {
+      "completed_main_runs": 30,
+      "final_results_loaded": true,
+      "deployment_checkpoint_loaded": true,
+      "finite_difference_checked": true,
+      "dale_status": "ok",
+      "cv_summary_loaded": true
+    },
+    "seconds": 10.52635750000627,
+    "model_id": "astana-ft-d26f1542605195dd",
+    "source_notebook_sha256": "0c4108ed4c1d1c780b18e7e8d986d46efce4757d224bf375186a1f7432480eca",
+    "executed_notebook_sha256": "0585292110a575c98af0f0c94cc12dd855158c4f01174fe89e4b7fe8c6f3ffc5",
+    "protected_inputs_unchanged": {
+      "data/data.csv": "2d571de1b29c60efd16e5fcfc22e9befe8b862176ea819d777b670450d29757c",
+      "artifacts/split_indices.json": "82e71634d8f24d8120dc01772df5040b7a36f3d5ef0fdf2df53a6024f396fc8e",
+      "artifacts_deep_20261125/protocol.json": "0aba858421119d9eaa103a9eaa0f61fb36774a6c605bcdef7e658d01588d42c5",
+      "artifacts_deep_20261125/deploy/model.pt": "602d5ef1d5f42b18ba68dea0adde04387560928b9c871d28907d4a48c26193d1",
+      "artifacts_deep_20261125/deploy/results.json": "7ed768d05de76a76c3dcc4bf848c879f195cea77a291e7b32406b3831834e955",
+      "artifacts_deep_20261125/cross_validation/results.json": "77b3655372f54b6ae7215701e7d8dbc377c025b90e49981ce315313674f1954f"
+    },
+    "outputs_written_only_to_extracted_temporary_copy": true,
+    "full_training_invoked": false,
+    "test_predictions_recomputed": false
+  },
+  "document_inputs": {
+    "status": "PASS",
+    "command": "python -X utf8 build_deep_documents.py --require-cv",
+    "missing": [],
+    "protected_outputs_unchanged": {
+      "deliverables/Курстық_жұмыс_Baspana_Deep_Learning_20261125.docx": "33019d20d25dee3b0709a7756caace8570c5f3dd7643caf48fe779926eeb2536",
+      "deliverables/Қорғау_Baspana_Deep_Learning_20261125.docx": "d4bf3cdbb06b8aea52d78fea7042a7830dca4b88eaa9301f1b9a0ad3c444af09",
+      "deep_learning_20261125/manuscript_deep.json": "a4d9d8d822f01ae5cab09d511d8ffe68a3cea156bab35f119c3abc9ca51ea1bc",
+      "deep_learning_20261125/build_result.json": "9432f5094429ace97921ecebce1e9fafb9afe38797a02e4968334e1fdfa56ebf"
+    },
+    "documents_rebuilt": false,
+    "runtime": "explicitly supplied document Python"
+  }
+}

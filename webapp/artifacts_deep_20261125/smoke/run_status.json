@@ -1,0 +1,7 @@
+{
+  "state": "training_complete_awaiting_separate_finalizer",
+  "completed_runs": 6,
+  "total_runs": 6,
+  "protocol_hash": "a4962aaa55d827cf0854906158cc7270e7b10ea5d709742003eb8ccea7dcda3e",
+  "test_evaluated": false
+}

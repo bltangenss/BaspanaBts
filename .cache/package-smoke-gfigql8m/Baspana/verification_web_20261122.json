@@ -1,0 +1,159 @@
+{
+  "project": "Baspana coursework enhancement",
+  "release_version": "20261122",
+  "completed_local_date": "2026-11-23",
+  "verified_at_utc": "2026-11-22T19:02:03.675474+00:00",
+  "scope": "Local single-user application; existing model/data and DOCX preserved",
+  "changes": [
+    "Compare up to three saved valuations with ID-only restoration",
+    "Literal Unicode history search, stable sorts and pagination",
+    "Saved HTML report with A4 print CSS and immutable provenance",
+    "Versioned local draft and inline bilingual validation",
+    "Late save/predict response guards; DALE version guard"
+  ],
+  "tests": {
+    "api": {
+      "command": "python -X utf8 -m unittest discover -s tests -p test_api.py -v",
+      "passed": 19,
+      "failed": 0
+    },
+    "ml": {
+      "command": "python -X utf8 -m unittest discover -s ml/tests -p test_*.py -v",
+      "passed": 18,
+      "failed": 0
+    },
+    "browser": {
+      "command": "node tests/browser.mjs",
+      "passed": 17,
+      "failed": 0,
+      "viewports": [
+        1280,
+        390
+      ],
+      "page_errors": [],
+      "unexpected_console_errors": [],
+      "cases": [
+        {
+          "name": "Kazakh default, real metadata and empty history",
+          "status": "PASS",
+          "duration_ms": 1243
+        },
+        {
+          "name": "Russian toggle preserves form and persists on reload",
+          "status": "PASS",
+          "duration_ms": 270
+        },
+        {
+          "name": "estimate uses the real neural model and calibrated interval",
+          "status": "PASS",
+          "duration_ms": 618
+        },
+        {
+          "name": "prediction lost-response retry is idempotent",
+          "status": "PASS",
+          "duration_ms": 306
+        },
+        {
+          "name": "save lost-response retry and immutable history",
+          "status": "PASS",
+          "duration_ms": 1228
+        },
+        {
+          "name": "catalog pagination, actual filters and detail-to-form",
+          "status": "PASS",
+          "duration_ms": 693
+        },
+        {
+          "name": "outside-training input has no invented interval",
+          "status": "PASS",
+          "duration_ms": 381
+        },
+        {
+          "name": "invalid floors are refused safely",
+          "status": "PASS",
+          "duration_ms": 156
+        },
+        {
+          "name": "research shows actual metrics, DALE and support counts",
+          "status": "PASS",
+          "duration_ms": 407
+        },
+        {
+          "name": "catalog filters expose an honest empty state",
+          "status": "PASS",
+          "duration_ms": 116
+        },
+        {
+          "name": "catalog request failure is recoverable",
+          "status": "PASS",
+          "duration_ms": 328
+        },
+        {
+          "name": "late save response cannot mark another prediction as saved",
+          "status": "PASS",
+          "duration_ms": 847
+        },
+        {
+          "name": "history search, sorting and pagination use real saved data",
+          "status": "PASS",
+          "duration_ms": 2156
+        },
+        {
+          "name": "three saved comparisons restore, preserve missing intervals and reopen",
+          "status": "PASS",
+          "duration_ms": 3210
+        },
+        {
+          "name": "missing comparison records are disclosed without invented replacements",
+          "status": "PASS",
+          "duration_ms": 275
+        },
+        {
+          "name": "responsive 390px, keyboard drawer and language switch",
+          "status": "PASS",
+          "duration_ms": 2334
+        },
+        {
+          "name": "no unexpected browser console or runtime errors",
+          "status": "PASS",
+          "duration_ms": 0
+        }
+      ]
+    },
+    "build": {
+      "command": "cd frontend && npm run build",
+      "status": "PASS",
+      "js": "index-C0c6nABT.js",
+      "css": "index-Dwv19YrP.css"
+    },
+    "secrets": {
+      "command": "python scripts/check_secrets.py --no-report",
+      "checked_files": 682,
+      "findings": 0
+    }
+  },
+  "print_review": {
+    "source": "Real saved out-of-range valuation; Russian report, Kazakh title",
+    "pages": 3,
+    "format": "A4",
+    "all_pages_visually_inspected": true,
+    "tool": "Chromium PDF; Poppler PNG rendering",
+    "result": "PASS: inputs/warnings, three comparables, provenance and limits readable"
+  },
+  "model_version": "astana-mlp-1c393c73692a5b4a",
+  "dataset_count": 3574,
+  "model_retrained": false,
+  "documents": {
+    "coursework_pages": 35,
+    "defense_pages": 8,
+    "rebuild": false,
+    "ui_addendum": "Жаңартулар_20261122.txt"
+  },
+  "local_demo": "Two clearly named Оқу мысалы saved valuations (60 and 75 m2) added through the UI for demonstration; local database excluded from ZIP",
+  "not_tested": [
+    "Fresh Python installation on another computer",
+    "Production/cloud or multi-user deployment",
+    "Current-market or future-period predictive quality",
+    "Unrelated AsBoljam full regression"
+  ]
+}

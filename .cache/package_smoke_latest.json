@@ -1,0 +1,15 @@
+{
+  "checked_at_utc": "2026-11-22T19:03:37.847103+00:00",
+  "archive_sha256": "260913fa60a7be12b172f84185ba255389b46da9b0f2b6aaebff1611272515e6",
+  "manifest_entries_verified": 88,
+  "isolated_extracted_package": true,
+  "checks": {
+    "status": "PASS",
+    "assets": 2,
+    "catalog_count": 3574,
+    "model": "astana-mlp-1c393c73692a5b4a",
+    "prediction_kzt": 41756970.1419642,
+    "save_search_sort_detail_export_report_provenance": "PASS"
+  },
+  "not_tested": "Fresh Python dependency installation on another computer"
+}

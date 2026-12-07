@@ -1,0 +1,147 @@
+{
+  "status": "PASS",
+  "recorded_at_utc": "2026-11-25T04:30:20.492774+00:00",
+  "command": "node tests/photo_browser.mjs",
+  "exit_code": 0,
+  "browser_channel": "msedge; headless isolated context",
+  "browser_scenarios": 12,
+  "tests": [
+    {
+      "name": "Kazakh photo workspace uses Bishkek and USD, no Astana header",
+      "status": "PASS",
+      "milliseconds": 289
+    },
+    {
+      "name": "Russian translation and explicit market limitation",
+      "status": "PASS",
+      "milliseconds": 293
+    },
+    {
+      "name": "Displayed research metrics match the measured backend results",
+      "status": "PASS",
+      "milliseconds": 39
+    },
+    {
+      "name": "Public example fills actual file and apartment fields",
+      "status": "PASS",
+      "milliseconds": 57
+    },
+    {
+      "name": "Uploaded photograph participates in real CNN price inference",
+      "status": "PASS",
+      "milliseconds": 271
+    },
+    {
+      "name": "Changing only photo changes multimodal price, tabular baseline stays identical",
+      "status": "PASS",
+      "milliseconds": 76
+    },
+    {
+      "name": "Editing a field invalidates displayed result",
+      "status": "PASS",
+      "milliseconds": 30
+    },
+    {
+      "name": "Late real inference response cannot overwrite edited input",
+      "status": "PASS",
+      "milliseconds": 118
+    },
+    {
+      "name": "Unsupported upload type is refused with explicit feedback",
+      "status": "PASS",
+      "milliseconds": 32
+    },
+    {
+      "name": "Files exceeding 8 MiB are refused before upload",
+      "status": "PASS",
+      "milliseconds": 1160
+    },
+    {
+      "name": "Mobile390 layout retains upload, results and readable metrics",
+      "status": "PASS",
+      "milliseconds": 766
+    },
+    {
+      "name": "Clearing photo clears prediction and restores upload control",
+      "status": "PASS",
+      "milliseconds": 32
+    }
+  ],
+  "unexpected_console_or_page_errors": 0,
+  "model_id": "bishkek-photo-935fa45f7974f9fa",
+  "fixed_fields_photo_swap": {
+    "first_usd": 87268.1171875,
+    "second_usd": 89965.203125,
+    "unchanged_tabular_usd": 98905.125,
+    "same_features": true
+  },
+  "source_report": "webapp/.cache/photo-browser-2026-11-25T04-29-09-356Z/report.json",
+  "source_report_sha256": "081b6248f6a2443b53207d906f74fa9b7fef45c315ab80e436b82fb10fadd80a",
+  "build": {
+    "status": "PASS",
+    "command": "npm run build",
+    "modules": 1749,
+    "vite_seconds": 3.37,
+    "javascript": "index-ueuiMW8h.js",
+    "stylesheet": "index-CL0ngyfJ.css"
+  },
+  "source_and_build_sha256": {
+    "frontend/src/App.tsx": "39268b31d9d388dd34a7d1bd9da58e21a2c74bdc20ea52192bbe3598177a9427",
+    "frontend/src/PhotoWorkspace.tsx": "4bcc0c38e1c35ec763cfe75b19a457760e6a04e8c3555ff4143a6e55e1b45331",
+    "frontend/src/photo.css": "36c30778b1c5d93fe6f80fb3314f52d24272dfbd2a200711f0b0956945d945ad",
+    "tests/photo_browser.mjs": "2c9c8e184abd701c39fbb3aaf7e272891a307eecd9c451a6bc6d6f527fc24483",
+    "frontend/dist/index.html": "f97207e727b3757425e73d6077a8fa6d97754d4ddeac28c23201329eb2eba878",
+    "frontend/dist/assets/index-ueuiMW8h.js": "d3ffe9eb76efbb528eee6e89c71a7908d5ee6c6fc0fd0dad1f8a1c837192a1df",
+    "frontend/dist/assets/index-CL0ngyfJ.css": "c8209f646b8c92e90364e30a96b70dced3a8b9cfe739b176fdd2d8f1b8f9afde"
+  },
+  "screenshots": [
+    {
+      "path": "photo_learning_20261125/assets/photo-result-kk-1280.png",
+      "sha256": "7e110a64612acb05172ea222a029fb0782f871363fe7842371353d567ca7a653",
+      "visual_review": "PASS; no clipping, overlap, broken glyphs or mobile sidebar overlay; full-page image inspected"
+    },
+    {
+      "path": "photo_learning_20261125/assets/photo-result-kk-390.png",
+      "sha256": "4088e6420c6f072d235577610ea756d5b99f77df024f49a01697f357007bc048",
+      "visual_review": "PASS; no clipping, overlap, broken glyphs or mobile sidebar overlay; full-page image inspected"
+    }
+  ],
+  "earlier_attempts": [
+    {
+      "directory": "photo-browser-2026-11-25T04-25-49-824Z",
+      "status": "FAIL",
+      "passed": 0,
+      "reason": "Bundled Chromium not installed; switched to installed Edge without downloading a browser"
+    },
+    {
+      "directory": "photo-browser-2026-11-25T04-26-23-662Z",
+      "status": "FAIL",
+      "passed": 7,
+      "reason": "Harness intercepted multipart omitted file bytes; unhandled route assertion before JSON report"
+    },
+    {
+      "directory": "photo-browser-2026-11-25T04-27-20-808Z",
+      "status": "FAIL",
+      "passed": 7,
+      "reason": "Explicit postDataBuffer still omits browser file upload bytes; corrected delayed-response harness to reconstruct known public fixture multipart and hold real server result"
+    },
+    {
+      "directory": "photo-browser-2026-11-25T04-27-58-811Z",
+      "status": "FUNCTIONAL_PASS_VISUAL_CAPTURE_REPEATED",
+      "passed": 12,
+      "reason": "Full-page screenshots captured current scroll and mobile sidebar transition; added scroll-top, transition completion assertion and animations disabled"
+    }
+  ],
+  "isolation": {
+    "server": "own 127.0.0.1:8767",
+    "database": "temporary .cache SQLite",
+    "user_server_8765_touched": false,
+    "personal_history_touched": false,
+    "predictions": "actual CNN; delayed-response scenario uses actual server result for known dataset photo and current fields"
+  },
+  "not_tested": [
+    "Public deployment",
+    "Arbitrary user-uploaded image relevance or truth",
+    "Fresh dependency installation"
+  ]
+}

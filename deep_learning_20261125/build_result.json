@@ -1,0 +1,368 @@
+{
+  "status": "PASS",
+  "model_id": "astana-ft-d26f1542605195dd",
+  "body_words": 6697,
+  "sections": 27,
+  "references": 17,
+  "tables": 13,
+  "figures": 11,
+  "outputs": [
+    {
+      "path": "C:\\Users\\ASUS\\Desktop\\Diplomwork\\docs\\coursework\\real-estate-dale-20261121\\deliverables\\Курстық_жұмыс_Baspana_Deep_Learning_20261125.docx",
+      "sha256_before_word_field_update": "177eeecf5fd49c4ea2df0312cb613907695dcd4461f233a886d4c937599fe7fb"
+    },
+    {
+      "path": "C:\\Users\\ASUS\\Desktop\\Diplomwork\\docs\\coursework\\real-estate-dale-20261121\\deliverables\\Қорғау_Baspana_Deep_Learning_20261125.docx",
+      "sha256_before_word_field_update": "d4bf3cdbb06b8aea52d78fea7042a7830dca4b88eaa9301f1b9a0ad3c444af09"
+    }
+  ],
+  "finalized_at_utc": "2026-11-24T20:39:49.205631+00:00",
+  "final_docx_sha256": {
+    "deliverables/Курстық_жұмыс_Baspana_Deep_Learning_20261125.docx": "33019d20d25dee3b0709a7756caace8570c5f3dd7643caf48fe779926eeb2536",
+    "deliverables/Қорғау_Baspana_Deep_Learning_20261125.docx": "d4bf3cdbb06b8aea52d78fea7042a7830dca4b88eaa9301f1b9a0ad3c444af09"
+  },
+  "final_pdf_sha256": {
+    "deliverables/Курстық_жұмыс_Baspana_Deep_Learning_20261125.pdf": "717e39e4c07fac8cc50b328532aff18ac85604e7f698ba1adc3c16128b8b46fa",
+    "deliverables/Қорғау_Baspana_Deep_Learning_20261125.pdf": "508e0f288aaee6d45bd5a544fb498f88e8badcdb989c63effcd87469bba31de7"
+  },
+  "visual_qa": {
+    "status": "PASS",
+    "coursework_pages": 50,
+    "defense_pages": 7,
+    "all_pages_inspected": true,
+    "render_version": "qa_v2",
+    "renderer": "documents/26.1123.11515/render_docx.py; Word COM conversion adapter; 120dpi",
+    "reviewers": {
+      "coursework": {
+        "kazakh_text": "v2 pages3,12–23; v1 pages1–11 retained only when byte-identical",
+        "dale_research": "v2 pages24–37",
+        "model_experiment": "v2 pages38–50"
+      },
+      "defense": {
+        "root": "v2 pages3–7; v1 pages1–2 byte-identical"
+      }
+    },
+    "byte_identical_review_reused": {
+      "coursework": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "defense": [
+        1,
+        2
+      ]
+    },
+    "page_evidence": {
+      "coursework": [
+        {
+          "page": 1,
+          "sha256": "1087c182de91486bbbf7ed01f3777579fef210e560bdbb4f0d038c9131860caf",
+          "identical_v1_page": 1
+        },
+        {
+          "page": 2,
+          "sha256": "9bb3346b53a73fd6426603853c4d29ca699d2657fdbaf73e35223f9595fd48b9",
+          "identical_v1_page": 2
+        },
+        {
+          "page": 3,
+          "sha256": "54c706d5e87c9e08eaa6b55ba56e156ed6c24ce9d9a8ce5162db55acf8ef13c3",
+          "identical_v1_page": null
+        },
+        {
+          "page": 4,
+          "sha256": "343becf9156ce98ff25ee700d46a527ff64f38270b4f54cbfa6d4fb9f2af54f1",
+          "identical_v1_page": 4
+        },
+        {
+          "page": 5,
+          "sha256": "72c8bfb507c958b9bd735ea7809866e078c15401908a57fae7a28b6546abe01a",
+          "identical_v1_page": 5
+        },
+        {
+          "page": 6,
+          "sha256": "20a43fd873f8c08952b95c61e38c229146707ec67db3bd06aac9ed8c53f0f36e",
+          "identical_v1_page": 6
+        },
+        {
+          "page": 7,
+          "sha256": "073d4c7eec4ef8f1fd6b92d6134e20d52d5b0b58e2a600b2187f8330fd9e0bbb",
+          "identical_v1_page": 7
+        },
+        {
+          "page": 8,
+          "sha256": "8b079d3b57b2d5a86a821d9b09a3d5dab8952f3a6fd99e3623341ccacf3a0ade",
+          "identical_v1_page": 8
+        },
+        {
+          "page": 9,
+          "sha256": "d0febc39ebd95a5b46c2650f8257d26c88125dbc56cf69f92592d02492b9a5d6",
+          "identical_v1_page": 9
+        },
+        {
+          "page": 10,
+          "sha256": "e7a6962d02c92f3126a6327d80f5e4d7d713c591402ce4c378fbbf9aa85b14a0",
+          "identical_v1_page": 10
+        },
+        {
+          "page": 11,
+          "sha256": "aa38f434abf556f0cdf85880b9a2db2995bffa8b28941597cb5406559920156f",
+          "identical_v1_page": 11
+        },
+        {
+          "page": 12,
+          "sha256": "42ec68f69fae871f8e5715c6b397ea7155d73ef56a3a7b19a372357b81284300",
+          "identical_v1_page": null
+        },
+        {
+          "page": 13,
+          "sha256": "9dbfbcc56ef38b45375965c7964d78dca2442800ec6c5963797903442715c48b",
+          "identical_v1_page": null
+        },
+        {
+          "page": 14,
+          "sha256": "0b2b255291be2af2c2c1a042d99af89742145414bb158c1f60f60ab8bbedbf9e",
+          "identical_v1_page": null
+        },
+        {
+          "page": 15,
+          "sha256": "e453cd5cc498a35d6ab05cdd204420e3f7e998e3559e2ce9c5f78befcb339cbc",
+          "identical_v1_page": null
+        },
+        {
+          "page": 16,
+          "sha256": "d3d2ba851dc10e439520a7c4f5ac152688dd492c2593b9b4ab5b2fee75142b20",
+          "identical_v1_page": null
+        },
+        {
+          "page": 17,
+          "sha256": "ba57a7a27fe7edcfa10553519918e852e77ea3da6f61b847e61086e6de6c55da",
+          "identical_v1_page": null
+        },
+        {
+          "page": 18,
+          "sha256": "f6a93a7587f4b5f7ca2e97d247f169c99847789689724ff0619e552ca4bfc76e",
+          "identical_v1_page": null
+        },
+        {
+          "page": 19,
+          "sha256": "a30a10c908b61a62c99be004c0bada4f8e98bc1d02b7614d8c9832a8509e1b67",
+          "identical_v1_page": null
+        },
+        {
+          "page": 20,
+          "sha256": "750adac9cee8aa0d4b32f00796588b41e64acd8db6de8512a2ab43d57134fd92",
+          "identical_v1_page": null
+        },
+        {
+          "page": 21,
+          "sha256": "76a74eba7037b2b9e174a428b4b87266649b519d407f8f37501f95f279ee7169",
+          "identical_v1_page": null
+        },
+        {
+          "page": 22,
+          "sha256": "23db550cf82e6195166b2657ccb2100731454f44e55e71b3c00bff482b673f59",
+          "identical_v1_page": null
+        },
+        {
+          "page": 23,
+          "sha256": "0ce87c78fc670243ddd4bf1c1a448ee877b87414d9dd6b6c798ca950c32c2d33",
+          "identical_v1_page": null
+        },
+        {
+          "page": 24,
+          "sha256": "dc23d78ef1e2c20e408b50af31dc157eb18e491ce966030cb20ce608201643ed",
+          "identical_v1_page": null
+        },
+        {
+          "page": 25,
+          "sha256": "f4a3e8e8b2ea9c68619102588352f86f8216c94e539dca87b5a7f5b08c14847a",
+          "identical_v1_page": null
+        },
+        {
+          "page": 26,
+          "sha256": "4df8156c5b101d4a9d4ad83378721c5ee640a7ae14995906b76bca641063a76b",
+          "identical_v1_page": null
+        },
+        {
+          "page": 27,
+          "sha256": "6e03dde954355b189a11e20c0ce1500b806363efe7833d1c858c963117fcd28a",
+          "identical_v1_page": null
+        },
+        {
+          "page": 28,
+          "sha256": "f5232e4a99c8c044eb75d48887d7b6ad4ecdb634d773caee106ed7df202ced0a",
+          "identical_v1_page": null
+        },
+        {
+          "page": 29,
+          "sha256": "929f52e6daeb5bbd5d20b44a6bcefde86e7624552b061ed201d7096909c40e22",
+          "identical_v1_page": null
+        },
+        {
+          "page": 30,
+          "sha256": "73e421e50068dba12276991ada40a4817bd04d92de02020cdc8f9fc8418328af",
+          "identical_v1_page": null
+        },
+        {
+          "page": 31,
+          "sha256": "c18367d1961bbe73af4a383f76015f4017d8c4738bf6d14bd9543f147c8f872e",
+          "identical_v1_page": null
+        },
+        {
+          "page": 32,
+          "sha256": "3afd90f19cf4e2f5abfcf9350a253d5b19ed7fd4e473a45dc9260bd67010e33c",
+          "identical_v1_page": null
+        },
+        {
+          "page": 33,
+          "sha256": "b3dd6f519cdc1ab7b84eb8120d8ba657d4d165cdb6bc7589a019d51dbff29236",
+          "identical_v1_page": null
+        },
+        {
+          "page": 34,
+          "sha256": "88bd121abd8248341edf90e665bd66113306947676b200689974eafdffc1146a",
+          "identical_v1_page": null
+        },
+        {
+          "page": 35,
+          "sha256": "8188a5dc14f8bfe5ec669903d2c9dbd8f3d47e2b67583acd75b356975d12342a",
+          "identical_v1_page": null
+        },
+        {
+          "page": 36,
+          "sha256": "45a9cb840ac7c3ccfe0f8d1b15898ba6907bb624ae3ef3c9f23f14838c36bd36",
+          "identical_v1_page": null
+        },
+        {
+          "page": 37,
+          "sha256": "c57f0c62e6425cd45df923d9d5222162c061b82d4955f399477c5e4768986ff3",
+          "identical_v1_page": null
+        },
+        {
+          "page": 38,
+          "sha256": "18b92592ca2332c821f139aac8c7556bb0afea71c49841b4e1d97b6004f9effc",
+          "identical_v1_page": null
+        },
+        {
+          "page": 39,
+          "sha256": "2484c627e52f46f6e2f634cbe453a969f47a282eb59962649e7a4796a21dabb5",
+          "identical_v1_page": null
+        },
+        {
+          "page": 40,
+          "sha256": "b7d9808c8637f9c3a0378471a1e54f508be86acfe1f5fb53bbc8db16dfd26a78",
+          "identical_v1_page": null
+        },
+        {
+          "page": 41,
+          "sha256": "040476f0855b6c10aded0ada608b3878bd8f87ca5c9048114ddf50743d976785",
+          "identical_v1_page": null
+        },
+        {
+          "page": 42,
+          "sha256": "04d8dd4286d4d22cdefb640dbc288b07d2975511ee03adcec3d4ab144d7e7ccf",
+          "identical_v1_page": null
+        },
+        {
+          "page": 43,
+          "sha256": "0ddac4bb74fa6f68e312f90fe8843b0ff2e7c9a13fb9f71af3806570dc23208f",
+          "identical_v1_page": null
+        },
+        {
+          "page": 44,
+          "sha256": "e268b5dbec93442f9c9c958a90b8230d3654db277163eda68ee392d89bb8b4bb",
+          "identical_v1_page": null
+        },
+        {
+          "page": 45,
+          "sha256": "30f932cd336a104a57567496175bfe82bb2a4d73eafecf7440b13d1b1e6e3c98",
+          "identical_v1_page": null
+        },
+        {
+          "page": 46,
+          "sha256": "b8db4630cabaae18fb79af6d199c77ec09bd72e9c103520fb26807b2b02b4daa",
+          "identical_v1_page": null
+        },
+        {
+          "page": 47,
+          "sha256": "b60137aee26ce4657aba8dad9da688c33138eae7ca1d2e8626fdfc271d2298aa",
+          "identical_v1_page": null
+        },
+        {
+          "page": 48,
+          "sha256": "40699ff4efb255bd0ad20010d1936e95b3cc8f57ee09c1cf50650ac77fcd17e7",
+          "identical_v1_page": null
+        },
+        {
+          "page": 49,
+          "sha256": "32215cd44c6c5f9c478864739b587f22a77a1fbf982eb3a2460bb9c8374f526c",
+          "identical_v1_page": null
+        },
+        {
+          "page": 50,
+          "sha256": "9bc712a7757b147cdb7f682ba4b4b83856705bf88d57c741d222d598b57e4015",
+          "identical_v1_page": null
+        }
+      ],
+      "defense": [
+        {
+          "page": 1,
+          "sha256": "d55557824a9d8c41e94dc46a49f8d5f176bbc219965212e8954816233e837442",
+          "identical_v1_page": 1
+        },
+        {
+          "page": 2,
+          "sha256": "6ce9309417bff5e784604553382533bb314b936b0b27f8f3c97fa7dfa7ab2388",
+          "identical_v1_page": 2
+        },
+        {
+          "page": 3,
+          "sha256": "bd5bc6a1c6e84cb6f882a8d4f07c253f555282ec02db4e6fb6ea04821a7de561",
+          "identical_v1_page": null
+        },
+        {
+          "page": 4,
+          "sha256": "d40ba937f074b1ae14ffc2a18e022b72ad7ab4c2c881bbdc20bf597129f0d1a5",
+          "identical_v1_page": null
+        },
+        {
+          "page": 5,
+          "sha256": "8fb93d477a824236a1eb38575f72d37cc7c33aff2f629561a30afc86d7c61189",
+          "identical_v1_page": null
+        },
+        {
+          "page": 6,
+          "sha256": "c9d6560683f6ec438dc209c6584f2e8d470b29b2a05e065ba7f7a901ae0dbdea",
+          "identical_v1_page": null
+        },
+        {
+          "page": 7,
+          "sha256": "0fd93c23c50dc02e7171b3a28e02b562246674760c23d6bed65ce577ad030d8b",
+          "identical_v1_page": null
+        }
+      ]
+    },
+    "unresolved_issues": []
+  },
+  "structural_audit": {
+    "path": "deep_learning_20261125/document_audit.json",
+    "status": "PASS",
+    "checks": 49,
+    "sha256": "21ff25082e1d5efb711af42d8aa91ba9cf05ecbd6a0478be011eaf4b229b4223"
+  },
+  "builder_preflight": {
+    "command": "python -X utf8 build_deep_documents.py --require-cv",
+    "ready": true,
+    "missing": [],
+    "builder_sha256": "a020c6b94bbb14081a2bb5c4127125e70fb317c646d1b0aac4b12689f22b16d3"
+  }
+}

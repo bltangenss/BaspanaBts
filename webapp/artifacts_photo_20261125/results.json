@@ -1,0 +1,198 @@
+{
+  "model_id": "bishkek-photo-935fa45f7974f9fa",
+  "protocol_sha256": "ef6c3e2f0b811ada432ad05cfb316d12ef45f3f48d475d77c5b9fd7385439a04",
+  "selection_sha256": "2b57ebede36d57b861d608fd986d930903874f774037a2525e14ab17117523eb",
+  "dataset_sha256": "f7b94793ab05f8e5c87ad446f72b1043449bba61719994a5501e2c177157ae9e",
+  "metrics": [
+    {
+      "model": "multimodal",
+      "label": "Фото + сипаттамалар / Фото + характеристики",
+      "mae_usd": 21407.833190247253,
+      "rmse_usd": 34556.09856589033,
+      "r2": 0.8084409894392065
+    },
+    {
+      "model": "tabular",
+      "label": "Тек сипаттамалар / Только характеристики",
+      "mae_usd": 24213.787116529304,
+      "rmse_usd": 42570.6672049176,
+      "r2": 0.7092805484017657
+    }
+  ],
+  "runs": [
+    {
+      "model": "multimodal",
+      "seed": 42,
+      "mae_usd": 23338.791695283882,
+      "rmse_usd": 39583.66401706407,
+      "r2": 0.7486463707008463,
+      "predictions_sha256": "799f21f3050270fbf6eb84fb4fd821e8d5d70636e16d7ef7f99e9b9335100689"
+    },
+    {
+      "model": "multimodal",
+      "seed": 43,
+      "mae_usd": 21407.833190247253,
+      "rmse_usd": 34556.09856589033,
+      "r2": 0.8084409894392065,
+      "predictions_sha256": "5cff524064d1cf208082a97c4fd718aa5389ac9dcdbd3df9e5595cfb850e583b"
+    },
+    {
+      "model": "multimodal",
+      "seed": 44,
+      "mae_usd": 22113.184294871793,
+      "rmse_usd": 37563.83530230099,
+      "r2": 0.7736434675178678,
+      "predictions_sha256": "9b3f7d1ef7cea6a1b7b1150a6a22b833289f477ab0982350139842f8450f5f9f"
+    },
+    {
+      "model": "tabular",
+      "seed": 42,
+      "mae_usd": 24118.19089114011,
+      "rmse_usd": 45012.10571381732,
+      "r2": 0.6749786893163497,
+      "predictions_sha256": "645178e0061fc7d2adb0ce7e08c3d463d77f93a59e0f6a7fa3f0b534c5973ca6"
+    },
+    {
+      "model": "tabular",
+      "seed": 43,
+      "mae_usd": 23442.024524954213,
+      "rmse_usd": 39636.40286928523,
+      "r2": 0.7479761481204033,
+      "predictions_sha256": "dc91621761d42b854b78809d359d792b43555d1ededff5ecdf833f743ae0431d"
+    },
+    {
+      "model": "tabular",
+      "seed": 44,
+      "mae_usd": 24213.787116529304,
+      "rmse_usd": 42570.6672049176,
+      "r2": 0.7092805484017657,
+      "predictions_sha256": "b845b1da562d45ac4016080bd568568d92d9638835b90429d923e7feeb405597"
+    }
+  ],
+  "seed_summary": [
+    {
+      "model": "multimodal",
+      "runs": 3,
+      "mae_usd": {
+        "mean": 22286.603060134308,
+        "sd": 977.0904452261344
+      },
+      "rmse_usd": {
+        "mean": 37234.53262841846,
+        "sd": 2529.907859928615
+      },
+      "r2": {
+        "mean": 0.7769102758859736,
+        "sd": 0.030030869704387668
+      }
+    },
+    {
+      "model": "tabular",
+      "runs": 3,
+      "mae_usd": {
+        "mean": 23924.66751087454,
+        "sd": 420.70517999037514
+      },
+      "rmse_usd": {
+        "mean": 42406.39192934005,
+        "sd": 2691.613836121772
+      },
+      "r2": {
+        "mean": 0.7107451286128397,
+        "sd": 0.03652076114155309
+      }
+    }
+  ],
+  "photo_shuffle": {
+    "method": "Permute held-out images across held-out rows with tabular fields unchanged; descriptive reliance test, not causal effect",
+    "runs": [
+      {
+        "permutation_seed": 500,
+        "mae_usd": 26733.746880723444,
+        "rmse_usd": 42665.012342976814,
+        "r2": 0.7079905352758942
+      },
+      {
+        "permutation_seed": 501,
+        "mae_usd": 29250.036572802197,
+        "rmse_usd": 46434.88987970154,
+        "r2": 0.654106805818091
+      },
+      {
+        "permutation_seed": 502,
+        "mae_usd": 29144.760502518315,
+        "rmse_usd": 46194.89263458485,
+        "r2": 0.6576730418028951
+      },
+      {
+        "permutation_seed": 503,
+        "mae_usd": 29392.43339342949,
+        "rmse_usd": 47187.566085247876,
+        "r2": 0.642802565192808
+      },
+      {
+        "permutation_seed": 504,
+        "mae_usd": 29446.280405792124,
+        "rmse_usd": 49103.13674768566,
+        "r2": 0.6132131957242204
+      },
+      {
+        "permutation_seed": 505,
+        "mae_usd": 27869.874284569596,
+        "rmse_usd": 44892.17864911837,
+        "r2": 0.6767083095992663
+      },
+      {
+        "permutation_seed": 506,
+        "mae_usd": 27781.73154904991,
+        "rmse_usd": 43248.53310920393,
+        "r2": 0.6999484044275106
+      },
+      {
+        "permutation_seed": 507,
+        "mae_usd": 28382.687986492674,
+        "rmse_usd": 54404.63038409811,
+        "r2": 0.5251844808807171
+      },
+      {
+        "permutation_seed": 508,
+        "mae_usd": 28240.045372596152,
+        "rmse_usd": 44009.89069778412,
+        "r2": 0.6892910546031519
+      },
+      {
+        "permutation_seed": 509,
+        "mae_usd": 27276.56530448718,
+        "rmse_usd": 42131.122223963685,
+        "r2": 0.7152529511651213
+      }
+    ]
+  },
+  "fixed_fields_photo_swap": {
+    "record_ids": [
+      "1a4ad0ffa66452e9",
+      "329e8ea2ac3dbd2b"
+    ],
+    "features": {
+      "area_m2": 69.0,
+      "rooms": 3.0,
+      "floor": 1.0,
+      "total_floors": 2.0
+    },
+    "prices_usd": [
+      87268.03125,
+      89965.1171875
+    ],
+    "absolute_change_usd": 2697.0859375,
+    "chosen_before_evaluation": "First privacy-suitable test photos selected before training: test ordinals0,2; ordinal1 excluded from public demo only due visible pedestrians/cars. No prediction-based choice."
+  },
+  "test_n": 273,
+  "limitations": [
+    "Frozen ImageNet CNN transfer learning; convolutional weights are not fine-tuned on house prices.",
+    "Tabular and multimodal heads differ in input dimension/parameter count; comparison is not capacity-matched.",
+    "Foreign-city asking prices in USD, not Kazakhstan prices.",
+    "Single first listing image may be exterior, floorplan or watermarked; not a validated room-condition classifier.",
+    "Grouped random split is not future-market validation."
+  ],
+  "evaluated_at_utc": "2026-11-25T04:25:23.618763+00:00"
+}

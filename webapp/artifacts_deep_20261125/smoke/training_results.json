@@ -1,0 +1,289 @@
+{
+  "protocol_hash": "a4962aaa55d827cf0854906158cc7270e7b10ea5d709742003eb8ccea7dcda3e",
+  "mode": "smoke",
+  "test_evaluated": false,
+  "all_runs": [
+    {
+      "family": "original_mlp",
+      "seed": 42,
+      "protocol_hash": "a4962aaa55d827cf0854906158cc7270e7b10ea5d709742003eb8ccea7dcda3e",
+      "model_config": {
+        "kind": "original_mlp"
+      },
+      "training_config": {
+        "batch_size": 128,
+        "max_epochs": 2,
+        "patience": 2,
+        "min_delta": 1e-06,
+        "optimizer": "Adam",
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "decay_parameter_groups": "all parameters including biases, normalization and embeddings",
+        "scheduler": null,
+        "gradient_clipping": null,
+        "loss": "MSE train-standardized log1p KZT"
+      },
+      "parameter_count": 13441,
+      "best_epoch": 2,
+      "epochs_executed": 2,
+      "early_stopped": false,
+      "best_validation_mse_standardized_log": 0.2625672519207001,
+      "restored_validation_mse_standardized_log": 0.2625672519207001,
+      "train_mse_at_best_epoch": 0.27343806624412537,
+      "elapsed_seconds": 0.15056040000126814,
+      "test_evaluated": false,
+      "best_checkpoint_sha256": "609c4f4c47746a8c26aecd275e1e56aa364d87c8684a592f63dd5641687734b5",
+      "history_sha256": "091140154810dbd340b805bebb59f5a704afd66203e70f4ce53bf4f1aecf0834"
+    },
+    {
+      "family": "residual_mlp",
+      "seed": 42,
+      "protocol_hash": "a4962aaa55d827cf0854906158cc7270e7b10ea5d709742003eb8ccea7dcda3e",
+      "model_config": {
+        "kind": "residual_mlp",
+        "width": 96,
+        "blocks": 3,
+        "dropout": 0.1
+      },
+      "training_config": {
+        "batch_size": 128,
+        "max_epochs": 2,
+        "patience": 2,
+        "min_delta": 1e-06,
+        "optimizer": "AdamW",
+        "lr": 0.001,
+        "weight_decay": 0.001,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "decay_parameter_groups": "all parameters including biases, normalization and embeddings",
+        "scheduler": null,
+        "gradient_clipping": null,
+        "loss": "MSE train-standardized log1p KZT"
+      },
+      "parameter_count": 59041,
+      "best_epoch": 2,
+      "epochs_executed": 2,
+      "early_stopped": false,
+      "best_validation_mse_standardized_log": 0.18029232323169708,
+      "restored_validation_mse_standardized_log": 0.18029232323169708,
+      "train_mse_at_best_epoch": 0.19339314103126526,
+      "elapsed_seconds": 0.36682749999818043,
+      "test_evaluated": false,
+      "best_checkpoint_sha256": "9e663ccc23ba9894439b3b22ab6493c9db21739acabb796aa8d47a57238378fc",
+      "history_sha256": "b171b46d6fe1a767c9c0844cebf6eeaca3d42a07159f882e377a0a6e9f89287d"
+    },
+    {
+      "family": "transformer3_cls",
+      "seed": 42,
+      "protocol_hash": "a4962aaa55d827cf0854906158cc7270e7b10ea5d709742003eb8ccea7dcda3e",
+      "model_config": {
+        "kind": "ft_transformer",
+        "d_token": 32,
+        "heads": 4,
+        "blocks": 3,
+        "ffn_dim": 64,
+        "dropout": 0.1,
+        "attention": true,
+        "pooling": "cls"
+      },
+      "training_config": {
+        "batch_size": 128,
+        "max_epochs": 2,
+        "patience": 2,
+        "min_delta": 1e-06,
+        "optimizer": "AdamW",
+        "lr": 0.0003,
+        "weight_decay": 0.001,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "decay_parameter_groups": "all parameters including biases, normalization and embeddings",
+        "scheduler": null,
+        "gradient_clipping": null,
+        "loss": "MSE train-standardized log1p KZT"
+      },
+      "parameter_count": 26753,
+      "best_epoch": 2,
+      "epochs_executed": 2,
+      "early_stopped": false,
+      "best_validation_mse_standardized_log": 0.2861078977584839,
+      "restored_validation_mse_standardized_log": 0.2861078977584839,
+      "train_mse_at_best_epoch": 0.31257298588752747,
+      "elapsed_seconds": 1.9270848999985901,
+      "test_evaluated": false,
+      "best_checkpoint_sha256": "95d22a85296c8bcaf48dda7c0398d86952f8ad869a34838c4f8a4b2ba327f172",
+      "history_sha256": "dcca96204bac0b5e78cf011938acd2ab45dbf2bc03fbe0133856a849974fd031"
+    },
+    {
+      "family": "transformer1_cls",
+      "seed": 42,
+      "protocol_hash": "a4962aaa55d827cf0854906158cc7270e7b10ea5d709742003eb8ccea7dcda3e",
+      "model_config": {
+        "kind": "ft_transformer",
+        "d_token": 32,
+        "heads": 4,
+        "blocks": 1,
+        "ffn_dim": 64,
+        "dropout": 0.1,
+        "attention": true,
+        "pooling": "cls"
+      },
+      "training_config": {
+        "batch_size": 128,
+        "max_epochs": 2,
+        "patience": 2,
+        "min_delta": 1e-06,
+        "optimizer": "AdamW",
+        "lr": 0.0003,
+        "weight_decay": 0.001,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "decay_parameter_groups": "all parameters including biases, normalization and embeddings",
+        "scheduler": null,
+        "gradient_clipping": null,
+        "loss": "MSE train-standardized log1p KZT"
+      },
+      "parameter_count": 9665,
+      "best_epoch": 1,
+      "epochs_executed": 2,
+      "early_stopped": false,
+      "best_validation_mse_standardized_log": 0.3100408911705017,
+      "restored_validation_mse_standardized_log": 0.3100408911705017,
+      "train_mse_at_best_epoch": 0.33493101596832275,
+      "elapsed_seconds": 1.08418950000123,
+      "test_evaluated": false,
+      "best_checkpoint_sha256": "4de922cda05c9b27af565e5aba3da36c220a62990704e8da93a9b7a786f0c0bd",
+      "history_sha256": "612d18ce6f963e7eff3d062443fd7f86749f86d6eed3da51b4e803b62064c7fd"
+    },
+    {
+      "family": "transformer3_mean_attention",
+      "seed": 42,
+      "protocol_hash": "a4962aaa55d827cf0854906158cc7270e7b10ea5d709742003eb8ccea7dcda3e",
+      "model_config": {
+        "kind": "ft_transformer",
+        "d_token": 32,
+        "heads": 4,
+        "blocks": 3,
+        "ffn_dim": 64,
+        "dropout": 0.1,
+        "attention": true,
+        "pooling": "mean"
+      },
+      "training_config": {
+        "batch_size": 128,
+        "max_epochs": 2,
+        "patience": 2,
+        "min_delta": 1e-06,
+        "optimizer": "AdamW",
+        "lr": 0.0003,
+        "weight_decay": 0.001,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "decay_parameter_groups": "all parameters including biases, normalization and embeddings",
+        "scheduler": null,
+        "gradient_clipping": null,
+        "loss": "MSE train-standardized log1p KZT"
+      },
+      "parameter_count": 26721,
+      "best_epoch": 2,
+      "epochs_executed": 2,
+      "early_stopped": false,
+      "best_validation_mse_standardized_log": 0.2629556953907013,
+      "restored_validation_mse_standardized_log": 0.2629556953907013,
+      "train_mse_at_best_epoch": 0.2720975875854492,
+      "elapsed_seconds": 1.6286758000023838,
+      "test_evaluated": false,
+      "best_checkpoint_sha256": "e2bc56fcd45c010b9ee5ce4c9301aefc2b390619ee9357929603ccbcef9a35ee",
+      "history_sha256": "9bb798080645d8f5d2d0aa42f6ff6c6710e3cdadaee1dd8e04b85af02168efac"
+    },
+    {
+      "family": "transformer3_mean_noattention",
+      "seed": 42,
+      "protocol_hash": "a4962aaa55d827cf0854906158cc7270e7b10ea5d709742003eb8ccea7dcda3e",
+      "model_config": {
+        "kind": "ft_transformer",
+        "d_token": 32,
+        "heads": 4,
+        "blocks": 3,
+        "ffn_dim": 64,
+        "dropout": 0.1,
+        "attention": false,
+        "pooling": "mean"
+      },
+      "training_config": {
+        "batch_size": 128,
+        "max_epochs": 2,
+        "patience": 2,
+        "min_delta": 1e-06,
+        "optimizer": "AdamW",
+        "lr": 0.0003,
+        "weight_decay": 0.001,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "decay_parameter_groups": "all parameters including biases, normalization and embeddings",
+        "scheduler": null,
+        "gradient_clipping": null,
+        "loss": "MSE train-standardized log1p KZT"
+      },
+      "parameter_count": 13857,
+      "best_epoch": 2,
+      "epochs_executed": 2,
+      "early_stopped": false,
+      "best_validation_mse_standardized_log": 0.30167892575263977,
+      "restored_validation_mse_standardized_log": 0.30167892575263977,
+      "train_mse_at_best_epoch": 0.3074560761451721,
+      "elapsed_seconds": 0.7105025999990175,
+      "test_evaluated": false,
+      "best_checkpoint_sha256": "baefcb19a7e58f45cee0882ab0334f9cc0703d91b007a4529cf2e457036c033d",
+      "history_sha256": "01d7b14f8fad460b69ba9c6118ee94b1cca9cb8a2ccf6a04d5df63368bef4a9f"
+    }
+  ],
+  "selection": {
+    "protocol_hash": "a4962aaa55d827cf0854906158cc7270e7b10ea5d709742003eb8ccea7dcda3e",
+    "state": "selection_frozen_before_finalization",
+    "mode": "smoke",
+    "family": "transformer3_cls",
+    "seed": 42,
+    "best_checkpoint": "runs/transformer3_cls/seed_42/best.pt",
+    "best_checkpoint_sha256": "95d22a85296c8bcaf48dda7c0398d86952f8ad869a34838c4f8a4b2ba327f172",
+    "best_validation_mse_standardized_log": 0.2861078977584839,
+    "rule": {
+      "family": "predeclared transformer3_cls only",
+      "epoch_metric": "validation MSE of train-standardized log1p KZT",
+      "seed_rule": "lowest best validation MSE in primary family; exact ties choose lower seed",
+      "test_used_for_selection": false,
+      "ensemble": false
+    },
+    "frozen_at_utc": "2026-11-24T19:29:20.860946+00:00",
+    "test_evaluated": false
+  },
+  "runtime": {
+    "python": "3.13.9",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.4.2",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "device": "CPU",
+    "threads": 2,
+    "interop_threads": 1,
+    "deterministic_algorithms": true
+  }
+}
